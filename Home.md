@@ -1,0 +1,52 @@
+# mmCustomSkills26 by BerndiVader
+
+This Addon provides some usefull conditions and mechanics for [MythicMobs](http://www.mythicmobs.net/) it requires MythicMobs 4.1 and Spigot 1.10.2 or higher.
+
+***
+
+### Conditions 
+* Attackable
+* Behind
+* BiomeFix
+* Damageable
+* FactionsFlag
+* hasMeta
+* hasTarget
+* inFront
+* inMobArena
+* isStunned
+* LastDamageCause
+* MobsInRadius
+* vDistance
+* WGDenySpawnFlag
+* WGStateFlag
+***
+
+### Mechanics
+* BlockProjectile
+* CastIf
+* clearThreatTarget
+* CustomDamage
+* CustomParticleline
+* CustomSummon
+* CustomTeleport
+* Cure/RemovePotion
+* DamageArmor
+* delMeta
+* DropMythicItem
+* DropStolenItems
+* EntityProjectile
+* EquipSkull
+* Feed
+* Grenade
+* ItemProjectile
+* MythicOrbitalProjectile
+* MythicProjectile
+* Oxygen
+* setMeta
+* setRandomLevel
+* setThreatTarget
+* Steal
+* Stun
+* Swap
+* unEquip
