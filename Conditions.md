@@ -43,6 +43,6 @@ Use the listed conditions the same way it is discribed on the [conditions manual
 
 ### Compare Conditions:
 >
-* **\- attackable{cause=[\[BuckitEntityDamageEvent\]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html);action=boolean}**
+* **\- attackable{cause=[\[BuckitEntityDamageEvent\]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html);action=[boolean]}**
     + checks if the target is attackable by the caster
     + **example:** - attackable{cause=PROJECTILE;action=false}
