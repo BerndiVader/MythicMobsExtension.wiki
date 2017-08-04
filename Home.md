@@ -4,7 +4,7 @@ This Addon provides some usefull conditions and mechanics for [MythicMobs](http:
 
 ***
 
-### Conditions 
+### [Conditions](https://github.com/BerndiVader/mmCustomSkills26/wiki/Conditions) 
 * Attackable
 * Behind
 * BiomeFix
