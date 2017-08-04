@@ -13,7 +13,7 @@ Use the listed conditions the same way it is discribed on the [conditions manual
 >
 * **\- hastarget{action=[boolean]}**
     + checks if the caster has a target
-    + **NOTE:** *This only works on the caster if you use it in a meta-skill like this* `- skill{s=MySkill} @PIR/@Target/@Location` *it will throw an error!*
+    + **NOTE:** *This only works on the caster if you use it in a meta-skill like this*  `- skill{s=MySkill} @PIR/@Target/@Location` *it will throw an error!*
     + **example:** - hastarget{action=true}
 >
 * **\- inmobarena**
