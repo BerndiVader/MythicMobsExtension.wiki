@@ -1,3 +1,5 @@
+# mmCustomSkills26 by BerndiVader
+
 This Addon provides some usefull conditions and mechanics for [MythicMobs](http://www.mythicmobs.net/) it requires MythicMobs 4.1 and Spigot 1.10.2 or higher.
 
 ***
