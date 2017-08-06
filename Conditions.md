@@ -1,4 +1,3 @@
-# Conditions
 Use the listed conditions the same way it is discribed on the [conditions manual of MythicMobs](http://mythicmobs.net/manual/doku.php/conditions/start#how_do_conditions_work)
 
 ### General Conditions:
