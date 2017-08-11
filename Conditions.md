@@ -40,8 +40,30 @@ Use the listed conditions the same way it is discribed on the [conditions manual
     + checks if the region has set the defined flag
     + **example:** - wgstateflag{flag=mob-spawning;action=false}
 
+***
+
 ### Compare Conditions:
 >
 * **\- attackable{cause=[\[BuckitEntityDamageEvent\]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html);action=[boolean]}**
-    + checks if the target is attackable by the caster
+    + checks if the target is attackable by the caster with this DamageEvent
     + **example:** - attackable{cause=PROJECTILE;action=false}
+>
+* **\- behind{view=[angle_value];action=[boolean]}**
+    + checks if the caster is behind of its target
+    + **example:** - behind
+>
+* **\- damageable{cause=[\[BuckitEntityDamageEvent\]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html);action=[boolean]}**
+    + checks if the target is damageable with this DamageEvent
+    + **example:** - damageable{cause=PROJECTILE;action=true}
+>
+* **\- hasmeta{meta="tag=[tagname];value=[metavalue];type=[boolean/numeric/string]";compareself=[boolean];action=[boolean]}**
+    + compares the meta of 2 entities, can also used on caster itself
+    + **example:** - hasmeta{meta="tag=lastdamagedentity;value=<target.uuid>;type=STRING";cs=true;action=true}
+>
+* **\- infront{view=[angle_value];action=[boolean]}**
+    + checks if the caster is infront of its target
+    + **example:** - infront
+>
+* **\- vdistance{d=[numeric];action=[boolean]}**
+    + checks the height between target and caster
+    + **example:** - vdistance{d=2to3;action=true}
