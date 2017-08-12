@@ -22,7 +22,7 @@ This Addon provides some usefull conditions and mechanics for [MythicMobs](http:
 * WGStateFlag
 ***
 
-### Mechanics
+### [Mechanics](https://github.com/BerndiVader/mmCustomSkills26/wiki/Mechanics)
 * BlockProjectile
 * CastIf
 * clearThreatTarget
