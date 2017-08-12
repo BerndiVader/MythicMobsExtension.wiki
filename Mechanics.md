@@ -21,6 +21,8 @@
 * **unEquip**
     + _unequips casters targeted itemslot_
 
+***
+
 ### Advanced-Originals
 >
 * **CustomDamage**
@@ -31,6 +33,8 @@
     + _summons a mythicmob relativ to targeted entity or location_
 * **CustomTeleport**
     + _teleports target and/or caster at entity, or vanilla targeter_
+
+***
 
 ### Utility
 >
@@ -48,6 +52,8 @@
     + _sets the level on the targeted MythicMob_
 * **setThreatTarget**
     + _Sets the threat value for targeted entity onto casters threat table_
+
+***
 
 ### The Fancy Stuff
 >
