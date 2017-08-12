@@ -7,59 +7,59 @@
 * **DropStolenItems**
     + _drops previously stolen item (requires **steal**)_
 * **EquipSkull**
-    + __fix for MC 1.8.8, equips skull on caster__
+    + _fix for MC 1.8.8, equips skull on caster_
 * **Feed**
-    + __feeds the targeted player__
+    + _feeds the targeted player_
 * **Oxygen**
-    + __refills oxygen level of the targeted player__
+    + _refills oxygen level of the targeted player_
 * **Steal**
-    + __takes item from targeted player__
+    + _takes item from targeted player_
 * **Stun**
-    + __makes targeted player immobile__
+    + _makes targeted player immobile_
 * **Swap**
-    + __target and caster switching positions__
+    + _target and caster switching positions_
 * **unEquip**
-    + __unequips casters targeted itemslot__
+    + _unequips casters targeted itemslot_
 
 ### Advanced-Originals
 >
 * **CustomDamage**
-    + __deals damage at target__
+    + _deals damage at target_
 * **CustomParticleline**
-    + __draws a line of particles between caster and a specific point relativ to the target__
+    + _draws a line of particles between caster and a specific point relativ to the target_
 * **CustomSummon**
-    + __summons a mythicmob relativ to targeted entity or location__
+    + _summons a mythicmob relativ to targeted entity or location_
 * **CustomTeleport**
-    + __teleports target and/or caster at entity, or vanilla targeter__
+    + _teleports target and/or caster at entity, or vanilla targeter_
 
 ### Utility
 >
 * **Castif**
-    + __Compares one, or multiple conditions of the given targeter and executes a skill if condition meets or another skill unless__
+    + _Compares one, or multiple conditions of the given targeter and executes a skill if condition meets or another skill unless_
 * **clearThreatTarget**
-    + __drops combat and clears the casters threat table__
+    + _drops combat and clears the casters threat table_
 * **delMeta**
-    + __removes a metatag from the entity__
+    + _removes a metatag from the entity_
 * **DropMythicItem**
-    + __drops a MythicMob item or droptable at entity__
+    + _drops a MythicMob item or droptable at entity_
 * **setMeta**
-    + __sets a metatag on the entity__
+    + _sets a metatag on the entity_
 * **setRandomLevel**
-    + __sets the level on the targeted MythicMob__
+    + _sets the level on the targeted MythicMob_
 * **setThreatTarget**
-    + __Sets the threat value for targeted entity onto casters threat table__
+    + _Sets the threat value for targeted entity onto casters threat table_
 
 ### The Fancy Stuff
 >
 * **Grenade**
-    + __throws a grenade at the targeter_
+    + _throws a grenade at the targeter_
 * **ItemProjectile**
-    + __shoots an item as projectile at targeter__
+    + _shoots an item as projectile at targeter_
 * **BlockProjectile**
-    + __shoots a block as projectile at targeter__
+    + _shoots a block as projectile at targeter_
 * **EntityProjectile**
-    + __shoots an entity as projectile at targeter__
+    + _shoots an entity as projectile at targeter_
 * **MythicProjectile**
-    + __shoots a MythicMob as projectile at targeter__
+    + _shoots a MythicMob as projectile at targeter_
 * **MythicOrbitalProjectile**
-    + __creates orbital projectiles of a MythicMobs at the entity__
+    + _creates orbital projectiles of a MythicMobs at the entity_
