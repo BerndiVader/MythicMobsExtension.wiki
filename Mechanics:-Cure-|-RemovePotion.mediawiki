@@ -1,5 +1,5 @@
 Use this mechanic to remove all, or a specific potion effect on the targeted entity.
-Its basicly the reverted potion mechenic from MythicMobs.
+Its basicly the reverted potion mechanic from MythicMobs.
 
 Usefull in creative boss fights or a spawn area that auto-debuffs players from negativ effects or npc's doing it on interact.
 
