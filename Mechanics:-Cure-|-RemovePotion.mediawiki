@@ -27,9 +27,16 @@ Usefull in creative boss fights or a spawn area that auto-debuffs players from n
 <pre>UnCripple:
   Skills:
   - cure{t=SLOW}</pre>
-This will cure the slowness effect.
+''This will cure the slowness effect.''  
+<br />
+<br />
 <pre>TheUnbuffable:
   Type: ZOMBIE
   Skills:
   - cure @Self ~onTimer:5</pre>
-This Zombie will clear potion effects from itself every quarter second
+''This Zombie will clear potion effects from itself every quarter second''<br />
+''Alternative: removepotion''
+<pre>TheUnbuffable:
+  Type: ZOMBIE
+  Skills:
+  - removepotion @Self ~onTimer:5</pre>
