@@ -1,0 +1,35 @@
+Use this mechanic to remove all, or a specific potion effect on the targeted entity.
+Its basicly the reverted potion mechenic from MythicMobs.
+
+Usefull in creative boss fights or a spawn area that auto-debuffs players from negativ effects or npc's doing it on interact.
+
+=== Attributes ===
+<table>
+    <thead>
+        <tr>
+          <th>Attribute</th>
+          <th>Aliases</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td>potion</td>
+          <td>p | type | t</td>
+          <td>The type of potion effect to remove</td>
+          <td>All</td>
+        </tr>
+    </tbody>
+</table>
+----
+==== Example ====
+<pre>UnCripple:
+  Skills:
+  - cure{t=SLOW}</pre>
+This will cure the slowness effect.
+<pre>TheUnbuffable:
+  Type: ZOMBIE
+  Skills:
+  - cure @Self ~onTimer:5</pre>
+This Zombie will clear potion effects from itself every quarter second
