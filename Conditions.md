@@ -25,7 +25,7 @@ Use the listed conditions the same way it is discribed on the [conditions manual
     + **example:** - isstunned{action=true}
 >
 * **\- lastdamagecause{cause=[\[BuckitEntityDamageEvent\]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html);damager=[\[BukkitEntityType\]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html);action=[boolean]}**
-    + checks the last damageevent on the caster or target(**Note:** target must be a MythicMob)
+    + checks the last damage event on the caster or target(**Note:** target must be a MythicMob)
     + **example:** - lastdamagecause{cause=PROJECTILE,CONTACT;damager=PLAYER,CHICKEN;action=true}
 >
 * **\- mobsinradius{mobtypes=[single or array];a=[numeric];r=[numeric];action=[boolean]}**
