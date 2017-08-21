@@ -1,0 +1,26 @@
+Use this mechanic to damage all, or a specific armor slot on the targeted entity.
+
+Usefull to do additional damage to a specific armor piece based of what the skill should do.
+Example below.
+
+=== Attributes ===
+<table>
+    <thead>
+        <tr>
+          <th>Attribute</th>
+          <th>Aliases</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td>armor</td>
+          <td>a </td>
+          <td>a single slot, list, or all<br />all | helmet | chest | leggings | boots | hand | offhand</td>
+          <td>All</td>
+        </tr>
+    </tbody>
+</table>
+----
+==== Example ====
