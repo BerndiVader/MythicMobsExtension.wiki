@@ -56,3 +56,5 @@ Same attributes as original with these additions:
 ==== Example ====
 <pre>- customsummon{t=CREEPER;a=1;ax=5;ay=-4;az=3} @Self</pre>
 ''This will summon a creeper like the minecraft summon command would do "/summon ~5 ~-4 ~3 creeper".''<br />
+<pre>- customsummon{t=CREEPER;a=1;ued=true;ifb=-2;setowner=true} @Self</pre>
+''This will summon a creeper 2 blocks behind the caster and sets as its owner.''<br />
