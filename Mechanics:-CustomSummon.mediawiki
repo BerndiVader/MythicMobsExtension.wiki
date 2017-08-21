@@ -54,5 +54,5 @@ Same attributes as original with these additions:
 </table>
 ----
 ==== Example ====
-<pre>- swap{kty=true;kcy=false} @Trigger ~onDamaged 0.1</pre>
-''There is a 10% chance that target and caster will switch postions, while the caster faces the back of his attacker.''<br />
+<pre>- customsummon{t=CREEPER;a=1;ax=5;ay=-4;az=3} @Self</pre>
+''This will summon a creeper like the minecraft summon command would do "/summon ~5 ~-4 ~3 creeper".''<br />
