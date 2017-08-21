@@ -1,7 +1,7 @@
 Use this mechanic to remove all, or a specific potion effect on the targeted entity.
-Its basically the reverted <a href="http://mythicmobs.net/manual/doku.php/skills/mechanics/potion">potion mechanic from MythicMobs</a>.
+It's basically the reverted <a href="http://mythicmobs.net/manual/doku.php/skills/mechanics/potion">potion mechanic from MythicMobs</a>.
 
-Usefull in creative boss fights or a spawn area that auto-debuffs players from negativ effects or npc's doing it on interact.
+Useful in creative boss fights or a spawn area that auto-debuffs players from negative effects or npc's doing it on interact.
 
 === Attributes ===
 <table>
@@ -17,8 +17,8 @@ Usefull in creative boss fights or a spawn area that auto-debuffs players from n
         <tr>
           <td>potion</td>
           <td>p | type | t</td>
-          <td>The type of potion effect to remove</td>
-          <td>All</td>
+          <td>the type of potion effect to remove</td>
+          <td>all</td>
         </tr>
     </tbody>
 </table>
