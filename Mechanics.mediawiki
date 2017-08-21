@@ -5,13 +5,13 @@ Here you will find all skills categorized listed and detailed described each on 
 <table>
     <thead>
         <tr>
-          <th style="background: #a3c9d4">Skill</th>
-          <th style="background: #a3c9d4">Discription</th>
+          <th style="background-color: #a3c9d4;">Skill</th>
+          <th style="background-color: #a3c9d4;">Discription</th>
         </tr>
     </thead>
     <tbody>
         <tr>
-          <td><b>Cure | RemovePotion</b></td>
+          <td><b><a href="https://github.com/BerndiVader/mmCustomSkills26/wiki/Mechanics:-Cure-%7C-RemovePotion" target=self>Cure | RemovePotion</a></b></td>
           <td><i>Removes all, or a specific potion effect of the target</i></td>
         </tr>
         <tr>
