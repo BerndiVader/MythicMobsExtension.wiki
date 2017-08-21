@@ -5,8 +5,8 @@ Here you will find all skills categorized listed and detailed described each on 
 <table>
     <thead>
         <tr>
-          <th style="background-color: #a3c9d4;">Skill</th>
-          <th style="background-color: #a3c9d4;">Discription</th>
+          <th>Skill</th>
+          <th>Discription</th>
         </tr>
     </thead>
     <tbody>
@@ -15,7 +15,7 @@ Here you will find all skills categorized listed and detailed described each on 
           <td><i>Removes all, or a specific potion effect of the target</i></td>
         </tr>
         <tr>
-          <td><b>DamageArmor</b></td>
+          <td><b><a href="https://github.com/BerndiVader/mmCustomSkills26/wiki/Mechanics:-DamageArmor" target=self>DamageArmor</a></b></td>
           <td><i>damages all, or specific armor slot of the target</i></td>
         </tr>
         <tr>
