@@ -16,11 +16,43 @@ Example below.
     <tbody>
         <tr>
           <td>armor</td>
-          <td>a </td>
+          <td>a</td>
           <td>a single slot, list, or all<br />all | helmet | chest | leggings | boots | hand | offhand</td>
           <td>All</td>
+        </tr>
+        <tr>
+          <td>damage</td>
+          <td>d</td>
+          <td>amount of damage dealt</td>
+          <td>0</td>
+        </tr>
+        <tr>
+          <td>signal</td>
+          <td></td>
+          <td>sends a signal to the caster if an armor piece is broken<br /><i>Optional</i></td>
+          <td></td>
         </tr>
     </tbody>
 </table>
 ----
 ==== Example ====
+<pre>BreakChains:
+  Skills:
+  - damagearmor{armor=all;damage=1}
+  - delay 5
+  - damagearmor{armor=all;damage=1}
+  - delay 5
+  - damagearmor{armor=all;damage=1}
+  - delay 5
+  - damagearmor{armor=all;damage=1}
+  - delay 5
+  - damagearmor{armor=all;damage=1}</pre>
+''damages the armor of the target multiple times''  
+<br />
+<br />
+<pre>TheHeadCrusher:
+  Type: ZOMBIE
+  Skills:
+  - damagearmor{a=helmet;d=50;signal=Execute} @Target ~onTimer:100
+  - skill{s=ExecuteTheHelmless} @Target ~onSignal:Execute</pre>
+''This Zombie will execute its finisher move(of your imagination), when it breaks the targets helmet''<br />
