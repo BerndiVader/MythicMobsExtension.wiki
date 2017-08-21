@@ -22,4 +22,4 @@ Use this mechanic to adjust the targeted players oxygen bar.
 ----
 ==== Example ====
 <pre>- oxygen{a=100} @PIR{r=10}</pre>
-''adds 5 bubbles of air to all players in a range of 10''<br />
+''Adds 5 bubbles of air to all players in a range of 10.''<br />
