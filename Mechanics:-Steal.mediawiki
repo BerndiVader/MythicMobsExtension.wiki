@@ -1,4 +1,6 @@
-Use this mechanic to adjust the targeted players oxygen bar.
+Use this mechanic to steal an item from the targeted player.
+
+In addition use the DropStolenItem mechanic.
 
 === Attributes ===
 <table>
