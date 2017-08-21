@@ -67,19 +67,19 @@ Here you will find all skills categorized, listed, and described in detail each 
     <tbody>
         <tr>
           <td><b>CustomDamage</b></td>
-          <td><i>deals damage at target</i></td>
+          <td><i>deals damage to a target</i></td>
         </tr>
         <tr>
           <td><b>CustomParticleline</b></td>
-          <td><i>draws a line of particles between caster and a specific point relativ to the target</i></td>
+          <td><i>draws a line of particles between caster and a specific point relative to the target</i></td>
         </tr>
         <tr>
           <td><b>CustomSummon</b></td>
-          <td><i>summons a mythicmob relativ to targeted entity or location</i></td>
+          <td><i>summons a mythicmob relative to targeted entity or location</i></td>
         </tr>
         <tr>
           <td><b>CustomTeleport</b></td>
-          <td><i>teleports target and/or caster at entity, or vanilla targeter</i></td>
+          <td><i>teleports target and/or caster to an entity, or vanilla targeter</i></td>
         </tr>
     </tbody>
 </table>
@@ -98,7 +98,7 @@ Here you will find all skills categorized, listed, and described in detail each 
     <tbody>
         <tr>
           <td><b>Castif</b></td>
-          <td><i>Compares one, or multiple conditions of the given targeter and executes a skill if condition meets or another skill unless</i></td>
+          <td><i>Compares one, or multiple conditions of the given targeter and executes a skill if conditions r met otherwise another skill if conditions dont met</i></td>
         </tr>
         <tr>
           <td><b>clearThreatTarget</b></td>
