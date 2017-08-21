@@ -7,4 +7,4 @@ Nothing special about it ;)
 ----
 ==== Example ====
 <pre>- dropstolenitems @Self ~onDeath</pre>
-''It is what it is''
+''It is what it is.''
