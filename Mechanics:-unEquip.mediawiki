@@ -28,4 +28,4 @@ Use this mechanic to unequip one specific or all slots of the target.
 ----
 ==== Example ====
 <pre>- unequip{a=helmet} @Self ~onDamaged 0.1</pre>
-''Caster has a 10% chance to take off his helmet when getting hurt''<br />
+''Caster has a 10% chance to take off his helmet when getting hurt.''<br />
