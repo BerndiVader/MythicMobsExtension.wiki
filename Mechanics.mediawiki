@@ -35,19 +35,19 @@ Here you will find all skills categorized listed and detailed described each on 
           <td><i>refills oxygen level of the targeted player</i></td>
         </tr>
         <tr>
-          <td><b>Steal</b></td>
+          <td><b><a href="https://github.com/BerndiVader/mmCustomSkills26/wiki/Mechanics:-Steal" target=self>Steal</a></b></td>
           <td><i>takes item from targeted player</i></td>
         </tr>
         <tr>
-          <td><b>Stun</b></td>
+          <td><b><a href="https://github.com/BerndiVader/mmCustomSkills26/wiki/Mechanics:-Stun" target=self>Stun</a></b></td>
           <td><i>makes targeted player immobile</i></td>
         </tr>
         <tr>
-          <td><b>Swap</b></td>
+          <td><b><a href="https://github.com/BerndiVader/mmCustomSkills26/wiki/Mechanics:-Swap" target=self>Swap</a></b></td>
           <td><i>target and caster switching positions</i></td>
         </tr>
         <tr>
-          <td><b>unEquip</b></td>
+          <td><b><a href="https://github.com/BerndiVader/mmCustomSkills26/wiki/Mechanics:-unEquip" target=self>unEquip</a></b></td>
           <td><i>unequips casters targeted itemslot</i></td>
         </tr>
     </tbody>
