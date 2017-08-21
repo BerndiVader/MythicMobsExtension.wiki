@@ -86,7 +86,7 @@ Here you will find all skills categorized, listed, and described in detail each 
 
 ----
 <br />
-=== Utillity ===
+=== Utility ===
 
 <table>
     <thead>
@@ -98,7 +98,7 @@ Here you will find all skills categorized, listed, and described in detail each 
     <tbody>
         <tr>
           <td><b>Castif</b></td>
-          <td><i>Compares one, or multiple conditions of the given targeter and executes a skill if conditions r met otherwise another skill if conditions dont met</i></td>
+          <td><i>Compares one, or multiple conditions of the given targeter and executes a skill if conditions are met otherwise another skill if conditions dont meet</i></td>
         </tr>
         <tr>
           <td><b>clearThreatTarget</b></td>
