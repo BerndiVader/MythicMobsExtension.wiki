@@ -161,7 +161,7 @@ Here you will find all skills categorized, listed, and described in detail each 
         </tr>
         <tr>
           <td><b>MythicOrbitalProjectile</b></td>
-          <td><i>shoots an entity as projectile at targeter</i></td>
+          <td><i>summons a MythicMob that orbits around the targeted entity</i></td>
         </tr>
     </tbody>
 </table>
