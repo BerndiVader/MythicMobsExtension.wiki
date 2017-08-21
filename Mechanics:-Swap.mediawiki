@@ -28,4 +28,4 @@ Use this mechanic to switch the position of caster and target.
 ----
 ==== Example ====
 <pre>- swap{kty=true;kcy=false} @Trigger ~onDamaged 0.1</pre>
-''target and caster switching postion, while the caster faces the back of his attacker''<br />
+''there is a 10% chance that target and caster switching postion, while the caster faces the back of his attacker''<br />
