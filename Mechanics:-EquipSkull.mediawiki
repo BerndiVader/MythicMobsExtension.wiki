@@ -24,4 +24,4 @@ Mechanic made to fix player skulls for Minecraft 1.8.8 and MM versions past 2.5.
 ----
 ==== Example ====
 <pre>- equipskull{s=MySkullItem} ~onSpawn</pre>
-''Equips the casters head with this item on spawn''<br />
+''Equips the casters head with this item on spawn.''<br />
