@@ -1,0 +1,31 @@
+Use this mechanic to switch the position of caster and target.
+
+=== Attributes ===
+<table>
+    <thead>
+        <tr>
+          <th>Attribute</th>
+          <th>Aliases</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td>keeptargetyaw</td>
+          <td>kty</td>
+          <td>keep the targets view angle or flip it 180°</td>
+          <td>false</td>
+        </tr>
+        <tr>
+          <td>keepcasteryaw</td>
+          <td>kcy</td>
+          <td>keep the casters view angle or flip it 180°</td>
+          <td>true</td>
+        </tr>
+    </tbody>
+</table>
+----
+==== Example ====
+<pre>- swap{kty=true;kcy=false} @Trigger ~onDamaged 0.1</pre>
+''target and caster switching postion, while the caster faces the back of his attacker''<br />
