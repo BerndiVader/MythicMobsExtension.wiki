@@ -34,7 +34,7 @@ Useful in creative boss fights or a spawn area that auto-debuffs players from ne
   Type: ZOMBIE
   Skills:
   - cure @Self ~onTimer:5</pre>
-''This Zombie will clear potion effects from itself every quarter second''<br />
+''This Zombie will clear potion effects from itself every quarter second.''<br />
 ''Alternative: removepotion''
 <pre>TheUnbuffable:
   Type: ZOMBIE
