@@ -22,13 +22,13 @@ In addition use the <a href="https://github.com/BerndiVader/mmCustomSkills26/wik
         <tr>
           <td>failsignal</td>
           <td></td>
-          <td>signal to be send on skill failure<br /><i>Optional</i></td>
+          <td>signal to be sent on skill failure<br /><i>Optional</i></td>
           <td></td>
         </tr>
         <tr>
           <td>oksignal</td>
           <td></td>
-          <td>signal to be send on skill success<br /><i>Optional</i></td>
+          <td>signal to be sent on skill success<br /><i>Optional</i></td>
           <td></td>
         </tr>
     </tbody>
