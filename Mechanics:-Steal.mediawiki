@@ -1,0 +1,37 @@
+Use this mechanic to adjust the targeted players oxygen bar.
+
+=== Attributes ===
+<table>
+    <thead>
+        <tr>
+          <th>Attribute</th>
+          <th>Aliases</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td>items</td>
+          <td>i</td>
+          <td>item name and amount</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>failsignal</td>
+          <td></td>
+          <td>signal to be send on skill failure<br /><i>Optional</i></td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>oksignal</td>
+          <td></td>
+          <td>signal to be send on skill success<br /><i>Optional</i></td>
+          <td></td>
+        </tr>
+    </tbody>
+</table>
+----
+==== Example ====
+<pre>- steal{items=diamond_sword:1} @Target</pre>
+''steals a diamond sword if the target has 1 in his inventory''<br />
