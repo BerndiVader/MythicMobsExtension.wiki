@@ -86,7 +86,7 @@ Here you will find all skills categorized listed and detailed described each on 
 
 ----
 <br />
-=== Utility ===
+=== Utillity ===
 
 <table>
     <thead>
