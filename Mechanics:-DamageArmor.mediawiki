@@ -47,7 +47,7 @@ Example below.
   - damagearmor{armor=all;damage=1}
   - delay 5
   - damagearmor{armor=all;damage=1}</pre>
-''damages the armor of the target multiple times''  
+''Damages the armor of the target multiple times.''  
 <br />
 <br />
 <pre>TheHeadCrusher:
@@ -55,4 +55,4 @@ Example below.
   Skills:
   - damagearmor{a=helmet;d=50;signal=Execute} @Target ~onTimer:100
   - skill{s=ExecuteTheHelmless} @Target ~onSignal:Execute</pre>
-''This Zombie will execute its finishing move (of your imagination), when it breaks the targets helmet''<br />
+''This Zombie will execute its finishing move (of your imagination), when it breaks the targets helmet.''<br />
