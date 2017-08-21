@@ -17,7 +17,7 @@ Example below.
         <tr>
           <td>armor</td>
           <td>a</td>
-          <td>a single slot, list, or all<br />all | helmet | chest | leggings | boots | hand | offhand</td>
+          <td>a single slot, list, or all<br /><i>all | helmet | chest | leggings | boots | hand | offhand</i></td>
           <td>All</td>
         </tr>
         <tr>
