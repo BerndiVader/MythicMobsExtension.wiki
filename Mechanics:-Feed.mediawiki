@@ -22,4 +22,4 @@ Use this mechanic to adjust the targeted players hunger bar.
 ----
 ==== Example ====
 <pre>- feed{a=10} @PIR{r=10}</pre>
-''adds 5 foodbars to all players in a range of 100''<br />
+''adds 5 foodbars to all players in a range of 10''<br />
