@@ -1,0 +1,10 @@
+Use this mechanic to drop the previously stolen item.
+
+Only works in combination with the steal mechanic.
+
+=== Attributes ===
+Nothing special about it ;)
+----
+==== Example ====
+<pre>- dropstolenitems @Self ~onDeath</pre>
+''It is what it is''
