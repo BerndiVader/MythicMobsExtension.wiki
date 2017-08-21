@@ -1,0 +1,58 @@
+Use this mechanic to summon a MythicMob relative to targeted entity or location.
+
+This mechanic works like the original <a href="http://mythicmobs.net/manual/doku.php/skills/mechanics/summon">summon mechanic</a>, with relative positioning.
+
+=== Attributes ===
+Same attributes as original with these additions:
+<table>
+    <thead>
+        <tr>
+          <th>Attribute</th>
+          <th>Aliases</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td>ax</td>
+          <td></td>
+          <td>value relative to x achsis in minecraft</td>
+          <td>0</td>
+        </tr>
+        <tr>
+          <td>ay</td>
+          <td></td>
+          <td>value relative to y achsis in minecraft</td>
+          <td>0</td>
+        </tr>
+        <tr>
+          <td>ax</td>
+          <td></td>
+          <td>value relative to z achsis in minecraft</td>
+          <td>0</td>
+        </tr>
+        <tr>
+          <td>useeyedirection</td>
+          <td>ued | eyedirection</td>
+          <td>uses the current eye direction of the target<br />use with infrontblocks</td>
+          <td>false</td>
+        </tr>
+        <tr>
+          <td>infrontblocks</td>
+          <td>ifb | infront</td>
+          <td>how many blocks infront or behind of the target<br />need to have useeyedirection set to true</td>
+          <td>0</td>
+        </tr>
+        <tr>
+          <td>setowner</td>
+          <td></td>
+          <td>sets the caster as owner of the summoned mob</td>
+          <td>false</td>
+        </tr>
+    </tbody>
+</table>
+----
+==== Example ====
+<pre>- swap{kty=true;kcy=false} @Trigger ~onDamaged 0.1</pre>
+''there is a 10% chance that target and caster switching postion, while the caster faces the back of his attacker''<br />
