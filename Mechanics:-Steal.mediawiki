@@ -1,6 +1,6 @@
 Use this mechanic to steal an item from the targeted player.
 
-In addition use the DropStolenItem mechanic.
+In addition use the <a href="https://github.com/BerndiVader/mmCustomSkills26/wiki/Mechanics:-DropStolenItems" target=self>DropStolenItems</a> mechanic.
 
 === Attributes ===
 <table>
