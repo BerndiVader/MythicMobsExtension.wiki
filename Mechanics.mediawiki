@@ -1,0 +1,167 @@
+Here you will find all skills categorized listed and detailed described each on its own in-depth page.
+<br />
+''**work in progress''
+=== Skills ===
+<table>
+    <thead>
+        <tr>
+          <th style="background: #a3c9d4">Skill</th>
+          <th style="background: #a3c9d4">Discription</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td><b>Cure | RemovePotion</b></td>
+          <td><i>Removes all, or a specific potion effect of the target</i></td>
+        </tr>
+        <tr>
+          <td><b>DamageArmor</b></td>
+          <td><i>damages all, or specific armor slot of the target</i></td>
+        </tr>
+        <tr>
+          <td><b>DropStolenItems</b></td>
+          <td><i>drops previously stolen item (requires <b>steal</b>-mechanic)</i></td>
+        </tr>
+        <tr>
+          <td><b>EquipSkull</b></td>
+          <td><i>fix for MC 1.8.8, equips skull on caster</i></td>
+        </tr>
+        <tr>
+          <td><b>Feed</b></td>
+          <td><i>feeds the targeted player</i></td>
+        </tr>
+        <tr>
+          <td><b>Oxygen</b></td>
+          <td><i>refills oxygen level of the targeted player</i></td>
+        </tr>
+        <tr>
+          <td><b>Steal</b></td>
+          <td><i>takes item from targeted player</i></td>
+        </tr>
+        <tr>
+          <td><b>Stun</b></td>
+          <td><i>makes targeted player immobile</i></td>
+        </tr>
+        <tr>
+          <td><b>Swap</b></td>
+          <td><i>target and caster switching positions</i></td>
+        </tr>
+        <tr>
+          <td><b>unEquip</b></td>
+          <td><i>unequips casters targeted itemslot</i></td>
+        </tr>
+    </tbody>
+</table>
+
+----
+<br />
+=== Advanced-Originals ===
+
+<table>
+    <thead>
+        <tr>
+          <th>Skill</th>
+          <th>Discription</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td><b>CustomDamage</b></td>
+          <td><i>deals damage at target</i></td>
+        </tr>
+        <tr>
+          <td><b>CustomParticleline</b></td>
+          <td><i>draws a line of particles between caster and a specific point relativ to the target</i></td>
+        </tr>
+        <tr>
+          <td><b>CustomSummon</b></td>
+          <td><i>summons a mythicmob relativ to targeted entity or location</i></td>
+        </tr>
+        <tr>
+          <td><b>CustomTeleport</b></td>
+          <td><i>teleports target and/or caster at entity, or vanilla targeter</i></td>
+        </tr>
+    </tbody>
+</table>
+
+----
+<br />
+=== Utility ===
+
+<table>
+    <thead>
+        <tr>
+          <th>Skill</th>
+          <th>Discription</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td><b>Castif</b></td>
+          <td><i>Compares one, or multiple conditions of the given targeter and executes a skill if condition meets or another skill unless</i></td>
+        </tr>
+        <tr>
+          <td><b>clearThreatTarget</b></td>
+          <td><i>drops combat and clears the casters threat table</i></td>
+        </tr>
+        <tr>
+          <td><b>delMeta</b></td>
+          <td><i>removes a metatag from the entity</i></td>
+        </tr>
+        <tr>
+          <td><b>DropMythicItem</b></td>
+          <td><i>drops a MythicMob item or droptable at entity</i></td>
+        </tr>
+        <tr>
+          <td><b>setMeta</b></td>
+          <td><i>sets a metatag on the entity</i></td>
+        </tr>
+        <tr>
+          <td><b>setRandomLevel</b></td>
+          <td><i>sets a random level on the targeted MythicMob</i></td>
+        </tr>
+        <tr>
+          <td><b>setThreatTarget</b></td>
+          <td><i>sets the threat value for targeted entity onto casters threat table</i></td>
+        </tr>
+    </tbody>
+</table>
+
+----
+<br />
+=== The Fancy Stuff ===
+
+<table>
+    <thead>
+        <tr>
+          <th>Skill</th>
+          <th>Discription</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td><b>Grenade</b></td>
+          <td><i>throws a grenade at the targeter</i></td>
+        </tr>
+        <tr>
+          <td><b>ItemProjectile</b></td>
+          <td><i>shoots an item as projectile at targeter</i></td>
+        </tr>
+        <tr>
+          <td><b>BlockProjectile</b></td>
+          <td><i>shoots a block as projectile at targeter</i></td>
+        </tr>
+        <tr>
+          <td><b>EntityProjectile</b></td>
+          <td><i>shoots an entity as projectile at targeter</i></td>
+        </tr>
+        <tr>
+          <td><b>MythicProjectile</b></td>
+          <td><i>shoots a MythicMob as projectile at targeter</i></td>
+        </tr>
+        <tr>
+          <td><b>MythicOrbitalProjectile</b></td>
+          <td><i>shoots an entity as projectile at targeter</i></td>
+        </tr>
+    </tbody>
+</table>
