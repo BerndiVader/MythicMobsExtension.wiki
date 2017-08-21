@@ -55,4 +55,4 @@ Example below.
   Skills:
   - damagearmor{a=helmet;d=50;signal=Execute} @Target ~onTimer:100
   - skill{s=ExecuteTheHelmless} @Target ~onSignal:Execute</pre>
-''This Zombie will execute its finisher move(of your imagination), when it breaks the targets helmet''<br />
+''This Zombie will execute its finishing move (of your imagination), when it breaks the targets helmet''<br />
