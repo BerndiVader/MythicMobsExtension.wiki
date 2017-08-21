@@ -1,6 +1,6 @@
 Use this mechanic to stun the targeted players.
 
-<i>NOTE: Players can get kicked when stunned mid-air if the server has flying disabled<br />force them to the ground before stunning.</i>
+<i>NOTE: Players can get kicked when stunned mid-air if the server has flying disabled.<br />Force them to the ground before stunning.</i>
 
 === Attributes ===
 <table>
