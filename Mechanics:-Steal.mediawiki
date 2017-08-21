@@ -36,4 +36,4 @@ In addition use the <a href="https://github.com/BerndiVader/mmCustomSkills26/wik
 ----
 ==== Example ====
 <pre>- steal{items=diamond_sword:1} @Target</pre>
-''steals a diamond sword if the target has 1 in his inventory''<br />
+''Steals a diamond sword if the target has 1 in his inventory.''<br />
