@@ -1,0 +1,31 @@
+Use this mechanic to unequip one specific or all slots of the target.
+
+=== Attributes ===
+<table>
+    <thead>
+        <tr>
+          <th>Attribute</th>
+          <th>Aliases</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td>armor</td>
+          <td>a</td>
+          <td>slot name, list of slots, or all<br /><i>all | helmet | chest | leggings | boots | hand | offhand</i></td>
+          <td>all</td>
+        </tr>
+        <tr>
+          <td>signal</td>
+          <td></td>
+          <td>sends a signal to the caster after success</td>
+          <td></td>
+        </tr>
+    </tbody>
+</table>
+----
+==== Example ====
+<pre>- unequip{a=helmet} @Self ~onDamaged 0.1</pre>
+''Caster has a 10% chance to take of his helmet''<br />
