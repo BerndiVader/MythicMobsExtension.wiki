@@ -50,6 +50,12 @@ Same attributes as original with these additions:
           <td>sets the caster as owner of the summoned mob</td>
           <td>false</td>
         </tr>
+        <tr>
+          <td>tag</td>
+          <td></td>
+          <td>sets a scoreboardtag to the summoned mob</td>
+          <td></td>
+        </tr>
     </tbody>
 </table>
 ----
