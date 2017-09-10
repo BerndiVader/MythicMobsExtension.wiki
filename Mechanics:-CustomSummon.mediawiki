@@ -3,7 +3,7 @@ Use this mechanic to summon a MythicMob relative to targeted entity or location.
 This mechanic works like the original <a href="http://mythicmobs.net/manual/doku.php/skills/mechanics/summon">summon mechanic</a>, with some additions like relative positioning.
 
 === Attributes ===
-Same attributes as original with these additions:
+Same attributes as the original with these additions:
 <table>
     <thead>
         <tr>
