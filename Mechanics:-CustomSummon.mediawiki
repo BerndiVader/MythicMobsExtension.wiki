@@ -27,7 +27,7 @@ Same attributes as original with these additions:
           <td>0</td>
         </tr>
         <tr>
-          <td>ax</td>
+          <td>az</td>
           <td></td>
           <td>value relative to z axsis in minecraft</td>
           <td>0</td>
