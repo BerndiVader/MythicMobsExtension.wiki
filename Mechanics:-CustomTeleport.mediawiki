@@ -1,0 +1,77 @@
+Use this mechanic to teleport a entity to a targeted entity or location.
+
+=== Attributes ===
+<table>
+    <thead>
+        <tr>
+          <th>Attribute</th>
+          <th>Aliases</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td>destination</td>
+          <td></td>
+          <td>use a MythicMobs targeter in double quotes</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>noise</td>
+          <td>n</td>
+          <td>if used the target will only be teleported to a safe place</td>
+          <td>0</td>
+        </tr>
+        <tr>
+          <td>teleportdelay</td>
+          <td>tdelay | td</td>
+          <td>numeric in ticks between each teleportation if there is more than 1 target</td>
+          <td>0</td>
+        </tr>
+        <tr>
+          <td>infrontof</td>
+          <td>front | f</td>
+          <td>teleports infront of if the target is an entity</td>
+          <td>false</td>
+        </tr>
+        <tr>
+          <td>returntostart</td>
+          <td>return | r</td>
+          <td>teleports the target back to its start position</td>
+          <td>false</td>
+        </tr>
+        <tr>
+          <td>betweenlastentitysignal</td>
+          <td>bls</td>
+          <td>signal to be send to the caster mob when teleporting to the last entity</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>betweennextentitysignal</td>
+          <td>bns</td>
+          <td>signal to be send to the caster mob when teleporting</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>ignoreowner</td>
+          <td>io</td>
+          <td>use this to avoid teleporting to the owner of the mob</td>
+          <td>false</td>
+        </tr>
+        <tr>
+          <td>maxtargets</td>
+          <td>mt</td>
+          <td>maximum number of targets/teleportations</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>targetinsight</td>
+          <td>insight | is</td>
+          <td>if true the next entity must be in in sight</td>
+          <td>false</td>
+        </tr>
+    </tbody>
+</table>
+----
+==== Example ====
