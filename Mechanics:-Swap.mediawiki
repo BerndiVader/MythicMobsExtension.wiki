@@ -21,7 +21,7 @@ Use this mechanic to switch the position of caster and target.
           <td>keepcasteryaw</td>
           <td>kcy</td>
           <td>keep the casters view angle or flip it 180°</td>
-          <td>true</td>
+          <td>false</td>
         </tr>
     </tbody>
 </table>
