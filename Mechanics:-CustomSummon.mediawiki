@@ -15,22 +15,64 @@ Same attributes as the original with these additions:
     </thead>
     <tbody>
         <tr>
-          <td>ax</td>
+          <td>mobtype</td>
+          <td>mob | m | type | t</td>
+          <td>internal mythicmob name<br /><i>required</i></td>
           <td></td>
-          <td>value relative to x axsis in minecraft</td>
+        </tr>
+        <tr>
+          <td>addx</td>
+          <td>ax | relx | rx</td>
+          <td>value relative to x axsis of targeted entity or location</td>
           <td>0</td>
         </tr>
         <tr>
-          <td>ay</td>
-          <td></td>
-          <td>value relative to y axsis in minecraft</td>
+          <td>addy</td>
+          <td>ay | rely | ry</td>
+          <td>value relative to y axsis of targeted entity or location</td>
           <td>0</td>
         </tr>
         <tr>
-          <td>az</td>
-          <td></td>
-          <td>value relative to z axsis in minecraft</td>
+          <td>addz</td>
+          <td>az | relz | rz</td>
+          <td>value relative to z axsis of targeted entity or location</td>
           <td>0</td>
+        </tr>
+        <tr>
+          <td>noise</td>
+          <td>n | radius | r</td>
+          <td>summons the mob on a random spot in the given radius</td>
+          <td>0</td>
+        </tr>
+        <tr>
+          <td>ynoise</td>
+          <td>yn | yradius | yr</td>
+          <td>summons the mob on a random spot in the given radius, inherits noise</td>
+          <td>noise</td>
+        </tr>
+        <tr>
+          <td>ynoiseuponly</td>
+          <td>yradiusuponly | yruo | ynuo | yu</td>
+          <td>sets the noise y value only going upwards</td>
+          <td>false</td>
+        </tr>
+        <tr>
+          <td>onsurface</td>
+          <td>os | s</td>
+          <td>determines if the mob should be spawned on a block</td>
+          <td>true</td>
+        </tr>
+        <tr>
+          <td>copythreattable</td>
+          <td>ctt</td>
+          <td>sets the current threattable onto the summoned mob</td>
+          <td>false</td>
+        </tr>
+        <tr>
+          <td>inherithreattable</td>
+          <td>itt</td>
+          <td>caster and summoned mob share the same threattable</td>
+          <td>false</td>
         </tr>
         <tr>
           <td>useeyedirection</td>
@@ -46,13 +88,13 @@ Same attributes as the original with these additions:
         </tr>
         <tr>
           <td>setowner</td>
-          <td></td>
+          <td>so</td>
           <td>sets the caster as owner of the summoned mob</td>
           <td>false</td>
         </tr>
         <tr>
-          <td>tag</td>
-          <td></td>
+          <td>addtag</td>
+          <td>tag | at</td>
           <td>sets a scoreboardtag to the summoned mob</td>
           <td></td>
         </tr>
