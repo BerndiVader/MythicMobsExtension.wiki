@@ -17,7 +17,7 @@ Use this mechanic to stun the targeted players.
           <td>duration</td>
           <td>d</td>
           <td>duration in ticks the targeted entity is stunned</td>
-          <td>0</td>
+          <td>120</td>
         </tr>
     </tbody>
 </table>
