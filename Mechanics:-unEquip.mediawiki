@@ -1,4 +1,4 @@
-Use this mechanic to unequip one specific or all slots of the target.
+Use this mechanic to unequip one specific, multiple, or all slots of the target.
 
 === Attributes ===
 <table>
@@ -13,7 +13,7 @@ Use this mechanic to unequip one specific or all slots of the target.
     <tbody>
         <tr>
           <td>armor</td>
-          <td>a</td>
+          <td>a | armour</td>
           <td>slot name, list of slots, or all<br /><i>all | helmet | chest | leggings | boots | hand | offhand</i></td>
           <td>all</td>
         </tr>
