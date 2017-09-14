@@ -16,19 +16,19 @@ Example below.
     <tbody>
         <tr>
           <td>armor</td>
-          <td>a</td>
+          <td>a | armour</td>
           <td>a single slot, list, or all<br /><i>all | helmet | chest | leggings | boots | hand | offhand</i></td>
           <td>All</td>
         </tr>
         <tr>
           <td>damage</td>
-          <td>d</td>
+          <td>d | dmg</td>
           <td>amount of damage dealt</td>
           <td>0</td>
         </tr>
         <tr>
           <td>signal</td>
-          <td></td>
+          <td>s</td>
           <td>sends a signal to the caster if an armor piece is broken<br /><i>Optional</i></td>
           <td></td>
         </tr>
