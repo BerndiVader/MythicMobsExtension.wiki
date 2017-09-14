@@ -24,7 +24,7 @@ Example below.
           <td>damage</td>
           <td>d | dmg</td>
           <td>amount of damage dealt</td>
-          <td>0</td>
+          <td>1</td>
         </tr>
         <tr>
           <td>signal</td>
