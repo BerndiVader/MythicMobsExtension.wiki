@@ -15,7 +15,7 @@ Use this mechanic to adjust the targeted players oxygen bar.
           <td>amount</td>
           <td>a</td>
           <td>number value, can be negative</td>
-          <td>0</td>
+          <td>1</td>
         </tr>
     </tbody>
 </table>
