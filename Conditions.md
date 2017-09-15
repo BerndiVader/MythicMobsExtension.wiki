@@ -24,7 +24,7 @@ Use the listed conditions the same way it is discribed on the [conditions manual
     + This works also as TargetConditions: keep in mind to set the right targeter.
     + **example:** - isstunned{action=true}
 >
-* **\- lastdamagecause{cause=[\[BuckitEntityDamageEvent\]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html);damager=[\[BukkitEntityType\]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html);action=[boolean]}**
+* **\- lastdamagecause{cause=[\[BukkitEntityDamageEvent\]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html);damager=[\[BukkitEntityType\]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html);action=[boolean]}**
     + checks the last damage event on the caster or target(**Note:** target must be a MythicMob)
     + **example:** - lastdamagecause{cause=PROJECTILE,CONTACT;damager=PLAYER,CHICKEN;action=true}
 >
@@ -44,7 +44,7 @@ Use the listed conditions the same way it is discribed on the [conditions manual
 
 ### Compare Conditions:
 >
-* **\- attackable{cause=[\[BuckitEntityDamageEvent\]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html);action=[boolean]}**
+* **\- attackable{cause=[\[BukkitEntityDamageEvent\]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html);action=[boolean]}**
     + checks if the target is attackable by the caster with this DamageEvent
     + **example:** - attackable{cause=PROJECTILE;action=false}
 >
@@ -52,7 +52,7 @@ Use the listed conditions the same way it is discribed on the [conditions manual
     + checks if the caster is behind of its target
     + **example:** - behind
 >
-* **\- damageable{cause=[\[BuckitEntityDamageEvent\]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html);action=[boolean]}**
+* **\- damageable{cause=[\[BukkitEntityDamageEvent\]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html);action=[boolean]}**
     + checks if the target is damageable with this DamageEvent
     + **example:** - damageable{cause=PROJECTILE;action=true}
 >
