@@ -1,0 +1,75 @@
+Use this mechanic to inflict damage to an entity.
+
+This also includes a fix for ignoring armor and absorbtion hearts in combination with prevent knockback.
+
+=== Attributes ===
+<table>
+    <thead>
+        <tr>
+          <th>Attribute</th>
+          <th>Aliases</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td>amount</td>
+          <td>a</td>
+          <td>damage value to inflict<br /><i>can be ranged (5to10)</i><br /><i>can <b>not</b> be negative</i></td>
+          <td>1</td>
+        </tr>
+        <tr>
+          <td>preventknockback</td>
+          <td>pkb | pk</td>
+          <td>if used the target will not get knocked back</td>
+          <td>false</td>
+        </tr>
+        <tr>
+          <td>ignorearmor</td>
+          <td>ignorearmour | ia | i</td>
+          <td>if used the damage amount will go thru the armor</td>
+          <td>false</td>
+        </tr>
+        <tr>
+          <td>ignoreabsorbtion</td>
+          <td>ignoreabs | iabs</td>
+          <td>if used the damage amount will ignore the absorbtion hearts from gold/god apples</td>
+          <td>false</td>
+        </tr>
+        <tr>
+          <td>ignorepower</td>
+          <td>ip</td>
+          <td></td>
+          <td>false</td>
+        </tr>
+        <tr>
+          <td>preventimmunity</td>
+          <td>pi</td>
+          <td>ignores immunity of the target to a specific damage cause</td>
+          <td>false</td>
+        </tr>
+        <tr>
+          <td>percentage</td>
+          <td>p</td>
+          <td>use if the damage amount should be dealt in percentage</td>
+          <td>false</td>
+        </tr>
+        <tr>
+          <td>percentcurrent</td>
+          <td>pcur | pc</td>
+          <td>use this <b>in combination with percentage</b> to deal percantage damage based of the current health</td>
+          <td>false</td>
+        </tr>
+        <tr>
+          <td>damagecause</td>
+          <td>cause</td>
+          <td>the type of damage to deal<br /><a href="https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html" target="_Blank">BukkitEntityDamageEvent</a></td>
+          <td>CUSTOM</td>
+        </tr>
+    </tbody>
+</table>
+----
+==== Example ====
+<pre>- customdamage{a=1to5}</pre>
+''''<br /><br />
