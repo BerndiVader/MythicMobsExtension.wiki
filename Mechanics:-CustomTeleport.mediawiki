@@ -84,4 +84,4 @@ Use this mechanic to teleport a entity to a targeted entity or location.
 <pre>- customteleport{d="@Target";td=20}</pre>
 ''This will teleport the caster to its target after 1 second''<br /><br />
 <pre>- customteleport{d="@PIR{r=20}";mt=3;f=true;rs=true;fs=Done}</pre>
-''This will teleport the caster to 3 players in a range of 20 and teleports back to the start position sending "Done" signal at the end''<br />
+''This will teleport the caster infront of 3 players in a range of 20 and teleports back to the start position sending "Done" signal at the end''<br />
