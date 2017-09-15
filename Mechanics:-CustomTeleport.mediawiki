@@ -13,13 +13,13 @@ Use this mechanic to teleport a entity to a targeted entity or location.
     <tbody>
         <tr>
           <td>destination</td>
-          <td></td>
+          <td>dest | d | location | loc | l</td>
           <td>use a MythicMobs targeter in double quotes</td>
-          <td></td>
+          <td>@Self</td>
         </tr>
         <tr>
           <td>noise</td>
-          <td>n</td>
+          <td>n | radius | r</td>
           <td>if used the target will only be teleported to a safe place</td>
           <td>0</td>
         </tr>
@@ -31,13 +31,13 @@ Use this mechanic to teleport a entity to a targeted entity or location.
         </tr>
         <tr>
           <td>infrontof</td>
-          <td>front | f</td>
-          <td>teleports infront of if the target is an entity</td>
+          <td>infront | front | f</td>
+          <td>teleports infront of the target, if it is an entity</td>
           <td>false</td>
         </tr>
         <tr>
           <td>returntostart</td>
-          <td>return | r</td>
+          <td>return | rs</td>
           <td>teleports the target back to its start position</td>
           <td>false</td>
         </tr>
@@ -63,7 +63,7 @@ Use this mechanic to teleport a entity to a targeted entity or location.
           <td>maxtargets</td>
           <td>mt</td>
           <td>maximum number of targets/teleportations</td>
-          <td></td>
+          <td>0</td>
         </tr>
         <tr>
           <td>targetinsight</td>
@@ -71,7 +71,17 @@ Use this mechanic to teleport a entity to a targeted entity or location.
           <td>if true the next entity must be in in sight</td>
           <td>false</td>
         </tr>
+        <tr>
+          <td>finalsignal</td>
+          <td>final | fs</td>
+          <td>sends a signal after teleporting to the last entity</td>
+          <td></td>
+        </tr>
     </tbody>
 </table>
 ----
 ==== Example ====
+<pre>- customteleport{d="@Target";td=20}</pre>
+''This will teleport the caster to its target after 1 second''<br /><br />
+<pre>- customteleport{d="@PIR{r=20}";mt=3;f=true;rs=true;fs=Done}</pre>
+''This will teleport the caster to 3 players in a range of 20 and teleports back to the start position sending "Done" signal at the end''<br />
