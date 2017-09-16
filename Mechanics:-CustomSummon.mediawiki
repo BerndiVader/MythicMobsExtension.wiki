@@ -20,6 +20,12 @@ This mechanic works like the original <a href="http://mythicmobs.net/manual/doku
           <td></td>
         </tr>
         <tr>
+          <td>amount</td>
+          <td>a</td>
+          <td>number of mobs to spawn</td>
+          <td>1</td>
+        </tr>
+        <tr>
           <td>addx</td>
           <td>ax | relx | rx</td>
           <td>value relative to x axsis of targeted entity or location</td>
