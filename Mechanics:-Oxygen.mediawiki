@@ -1,5 +1,7 @@
 Use this mechanic to adjust the targeted players oxygen bar.
 
+A player usually have 15 airbubbles, thats equal to an amount of 300.
+
 === Attributes ===
 <table>
     <thead>
