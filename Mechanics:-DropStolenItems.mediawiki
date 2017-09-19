@@ -22,7 +22,7 @@ Only works in combination with the <a href="https://github.com/BerndiVader/mmCus
         <tr>
           <td>dropname</td>
           <td>customname | name | n</td>
-          <td>custom item name</td>
+          <td>custom item name, displayname of the item<br /><i>optional</i></td>
           <td></td>
         </tr>
         <tr>
