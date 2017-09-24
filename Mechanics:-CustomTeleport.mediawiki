@@ -20,7 +20,7 @@ Use this mechanic to teleport a entity to a targeted entity or location.
         <tr>
           <td>noise</td>
           <td>n | radius | r</td>
-          <td>if used the target will only be teleported to a safe place</td>
+          <td>if used the target will only be teleported to a random safe place in that given radius</td>
           <td>0</td>
         </tr>
         <tr>
