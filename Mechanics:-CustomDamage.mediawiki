@@ -71,5 +71,7 @@ This also includes a fix for ignoring armor and absorbtion hearts in combination
 </table>
 ----
 ==== Example ====
-<pre>- customdamage{a=1to5}</pre>
-''''<br /><br />
+<pre>- customdamage{a=1to5} @Target</pre>
+''This will deal between 1 to 5 damage to the target.''<br /><br />
+<pre>- customdamage{a=0.1;p=true;pcur=true} @Target</pre>
+''This will deal 10% damage of the targets current health.''<br /><br />
