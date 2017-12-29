@@ -66,19 +66,19 @@ Here you will find all skills categorized, listed, and described in detail each 
     </thead>
     <tbody>
         <tr>
-          <td><b>CustomDamage</b></td>
+          <td><b><a href="https://github.com/BerndiVader/mmCustomSkills26/wiki/Mechanics:-CustomDamage" target=self>CustomDamage</a></b></td>
           <td><i>deals damage to a target</i></td>
         </tr>
         <tr>
-          <td><b>CustomParticleline</b></td>
+          <td><b><a href="https://github.com/BerndiVader/mmCustomSkills26/wiki/Mechanics:-CustomParticleline" target=self>CustomParticleline</a></b></td>
           <td><i>draws a line of particles between caster and a specific point relative to the target</i></td>
         </tr>
         <tr>
-          <td><b>CustomSummon</b></td>
+          <td><b><a href="https://github.com/BerndiVader/mmCustomSkills26/wiki/Mechanics:-CustomSummon" target=self>CustomSummon</a></b></td>
           <td><i>summons a mythicmob relative to targeted entity or location</i></td>
         </tr>
         <tr>
-          <td><b>CustomTeleport</b></td>
+          <td><b><a href="https://github.com/BerndiVader/mmCustomSkills26/wiki/Mechanics:-CustomTeleport" target=self>CustomTeleport</a></b></td>
           <td><i>teleports target and/or caster to an entity, or vanilla targeter</i></td>
         </tr>
     </tbody>
