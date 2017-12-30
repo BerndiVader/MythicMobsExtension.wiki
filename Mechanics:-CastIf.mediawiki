@@ -1,0 +1,59 @@
+This mechanic allows you to execute skills under certain conditions.
+
+It is like an If/Else.
+
+=== Attributes ===
+<table>
+    <thead>
+        <tr>
+          <th>Attribute</th>
+          <th>Aliases</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td>conditions</td>
+          <td>c</td>
+          <td>the global condition to check<br />can also be a list seperatet by AND with &amp;&amp;<br />or an OR seperated with ||</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>targetconditions</td>
+          <td>tc</td>
+          <td>compare condition to check<br />can also be a list</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>meet</td>
+          <td>m</td>
+          <td>skill that will be executed when conditions meet</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>else</td>
+          <td>e</td>
+          <td>skill that will be executed when conditions <b>NOT</b> meet</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>meettargeter</td>
+          <td>mt</td>
+          <td>targeter for the meet skill</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>elsetargeter</td>
+          <td>et</td>
+          <td>targeter for the else skill</td>
+          <td></td>
+        </tr>
+    </tbody>
+</table>
+----
+==== Example ====
+<pre>- castif{c="onground true &amp;&amp; outside true || playerwithin{d=10} true";meet=meetMetaSkill;elese=elseMetaSkill}</pre>
+''The meetMetaSkill will be executed if the caster is onground and outside, he can also have a player within 10 blocks, if the caster is not outside or onground the elseMetaSkill will be executed.''<br /><br />
+<pre>- castif{c="playerwithin{d=10} true";meet=meetMetaSkill;elese=elseMetaSkill;meettargeter="@PIR{r=10}";elsetargeter="@Self"}</pre>
+''The meetMetaSkill will be executed at all players in a range of 10 blocks if the caster have a player within 10 blocks, if the caster has no player in range of 10 blocks the elseMetaSkill will be executed on himself.''<br /><br />
