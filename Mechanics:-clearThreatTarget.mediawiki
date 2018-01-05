@@ -1,0 +1,5 @@
+Use this mechanic to clear the casters ThreatTable.
+''Only works with Modules.ThreatTable: true''
+
+There is no attributes, its just:
+<pre>- clearthreattarget</pre>
