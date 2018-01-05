@@ -22,5 +22,5 @@ Use this mechanic to remove a meta tag from the target.<br /><br />
 </table>
 ----
 ==== Example ====
-<pre>- delmeta{meta="tag=lastdamagedentity"} @Self ~onCombatDrop</pre>
+<pre>- delmeta{meta="tag=lastdamagedentity"} @Self ~onDropCombat</pre>
 ''This removes the lastdamagedentity tag when the caster drops combat.''
