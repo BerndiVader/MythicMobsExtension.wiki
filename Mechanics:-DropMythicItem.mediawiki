@@ -1,0 +1,31 @@
+Use this mechanic to drop a MythicMobs item or droptable.
+
+=== Attributes ===
+<table>
+    <thead>
+        <tr>
+          <th>Attribute</th>
+          <th>Aliases</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td>mythicitem</td>
+          <td>item | itemtype | type | t | i</td>
+          <td>item to drop, internal MythicMobs item name or droptable</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>amount</td>
+          <td>a</td>
+          <td>amount of items to drop</td>
+          <td>1</td>
+        </tr>
+    </tbody>
+</table>
+----
+==== Example ====
+<pre>- dropmythicitem{i=YOURITEM;a=5} @Trigger ~onDeath</pre>
+''Drops 5 "YOURITEM" at the killer of the caster.''
