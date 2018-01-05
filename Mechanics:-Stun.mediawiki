@@ -19,6 +19,24 @@ Use this mechanic to stun the targeted players.
           <td>duration in ticks the targeted entity is stunned</td>
           <td>120</td>
         </tr>
+        <tr>
+          <td>facing</td>
+          <td>face | f</td>
+          <td>if the target shall remain its yaw</td>
+          <td>false</td>
+        </tr>
+        <tr>
+          <td>gravity</td>
+          <td>g</td>
+          <td>if the target should be affected by gravity</td>
+          <td>false</td>
+        </tr>
+        <tr>
+          <td>stopai</td>
+          <td>ai</td>
+          <td>if the target is a mob stop it from rotating and attacking</td>
+          <td>false</td>
+        </tr>
     </tbody>
 </table>
 ----
