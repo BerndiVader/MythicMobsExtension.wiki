@@ -1,0 +1,24 @@
+Use this mechanic to set the threat amount of the target at the caster.
+
+=== Attributes ===
+<table>
+    <thead>
+        <tr>
+          <th>Attribute</th>
+          <th>Aliases</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td>amount</td>
+          <td>a</td>
+          <td>sets the threat of the targeted entity to the given amount</td>
+          <td>65536</td>
+        </tr>
+    </tbody>
+</table>
+----
+==== Example ====
+<pre>- setthreattarget{a=11111}</pre>
