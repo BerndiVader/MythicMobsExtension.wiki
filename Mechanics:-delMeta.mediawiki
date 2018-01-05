@@ -15,7 +15,7 @@ Use this mechanic to remove a meta tag from the target.<br /><br />
         <tr>
           <td>meta</td>
           <td>m</td>
-          <td>metatype=typename</td>
+          <td>tag=tagname</td>
           <td></td>
         </tr>
     </tbody>
