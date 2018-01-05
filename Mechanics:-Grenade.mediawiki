@@ -1,0 +1,85 @@
+Use this mechanic to throw grenades at the target.
+
+=== Attributes ===
+<table>
+    <thead>
+        <tr>
+          <th>Attribute</th>
+          <th>Aliases</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td>size</td>
+          <td>s</td>
+          <td>range of the explosion</td>
+          <td>2</td>
+        </tr>
+        <tr>
+          <td>amount</td>
+          <td>a</td>
+          <td>number of grenades</td>
+          <td>1</td>
+        </tr>
+        <tr>
+          <td>fuse</td>
+          <td>f</td>
+          <td>time in ticks till explosion</td>
+          <td>80</td>
+        </tr>
+        <tr>
+          <td>burn</td>
+          <td>fire | bf</td>
+          <td>should the explosion leave fire behind</td>
+          <td>false</td>
+        </tr>
+        <tr>
+          <td>break</td>
+          <td>breakblocks | b</td>
+          <td>should the explosion break blocks</td>
+          <td>false</td>
+        </tr>
+        <tr>
+          <td>undotnt</td>
+          <td>undo | u</td>
+          <td>should the broken blocks be restored</td>
+          <td>true</td>
+        </tr>
+        <tr>
+          <td>undotime</td>
+          <td>utime | ut</td>
+          <td>time in ticks till restoring blocks</td>
+          <td>60</td>
+        </tr>
+        <tr>
+          <td>undoeffect</td>
+          <td>ueffect | effect | ue</td>
+          <td>should the blocks be restored with an effect</td>
+          <td>true</td>
+        </tr>
+        <tr>
+          <td>useeyedirection</td>
+          <td>ued</td>
+          <td>should the caster throw the grenade to where it is looking at</td>
+          <td>false</td>
+        </tr>
+        <tr>
+          <td>heightgain</td>
+          <td>hg</td>
+          <td>how high the grenade can fly</td>
+          <td>3</td>
+        </tr>
+        <tr>
+          <td>gravity</td>
+          <td>g</td>
+          <td>how much the gravity will pull the grenade to the ground</td>
+          <td>0.0975</td>
+        </tr>
+    </tbody>
+</table>
+----
+==== Example ====
+<pre>- grenade{size=2;amount=1;fuse=20;fire=false;breakblocks=true;utime=40;ueffect=true;undotnt=true} @target</pre>
+''This will throw 1 grenade at the target with a fuse time of 1 second and an explosion-radius of 2, it wont leave fire behind, but will break blocks which will be restored after 2 seconds with an effect.''
