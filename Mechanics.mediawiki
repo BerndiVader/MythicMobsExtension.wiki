@@ -11,43 +11,43 @@ Here you will find all skills categorized, listed, and described in detail each 
     </thead>
     <tbody>
         <tr>
-          <td><b><a href="https://github.com/BerndiVader/mmCustomSkills26/wiki/Mechanics:-Cure-%7C-RemovePotion" target=self>Cure | RemovePotion</a></b></td>
+          <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-Cure-%7C-RemovePotion" target=self>Cure | RemovePotion</a></b></td>
           <td><i>Removes all, or a specific potion effect of the target</i></td>
         </tr>
         <tr>
-          <td><b><a href="https://github.com/BerndiVader/mmCustomSkills26/wiki/Mechanics:-DamageArmor" target=self>DamageArmor</a></b></td>
+          <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-DamageArmor" target=self>DamageArmor</a></b></td>
           <td><i>damages all, or specific armor slot of the target</i></td>
         </tr>
         <tr>
-          <td><b><a href="https://github.com/BerndiVader/mmCustomSkills26/wiki/Mechanics:-DropStolenItems" target=self>DropStolenItems</a></b></td>
+          <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-DropStolenItems" target=self>DropStolenItems</a></b></td>
           <td><i>drops previously stolen item (requires <b>steal</b>-mechanic)</i></td>
         </tr>
         <tr>
-          <td><b><a href="https://github.com/BerndiVader/mmCustomSkills26/wiki/Mechanics:-EquipSkull" target=self>EquipSkull</a></b></td>
+          <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-EquipSkull" target=self>EquipSkull</a></b></td>
           <td><i>fix for MC 1.8.8, equips skull on caster</i></td>
         </tr>
         <tr>
-          <td><b><a href="https://github.com/BerndiVader/mmCustomSkills26/wiki/Mechanics:-Feed" target=self>Feed</a></b></td>
+          <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-Feed" target=self>Feed</a></b></td>
           <td><i>feeds the targeted player</i></td>
         </tr>
         <tr>
-          <td><b><a href="https://github.com/BerndiVader/mmCustomSkills26/wiki/Mechanics:-Oxygen" target=self>Oxygen</a></b></td>
+          <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-Oxygen" target=self>Oxygen</a></b></td>
           <td><i>refills oxygen level of the targeted player</i></td>
         </tr>
         <tr>
-          <td><b><a href="https://github.com/BerndiVader/mmCustomSkills26/wiki/Mechanics:-Steal" target=self>Steal</a></b></td>
+          <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-Steal" target=self>Steal</a></b></td>
           <td><i>takes item from targeted player</i></td>
         </tr>
         <tr>
-          <td><b><a href="https://github.com/BerndiVader/mmCustomSkills26/wiki/Mechanics:-Stun" target=self>Stun</a></b></td>
+          <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-Stun" target=self>Stun</a></b></td>
           <td><i>makes targeted player immobile</i></td>
         </tr>
         <tr>
-          <td><b><a href="https://github.com/BerndiVader/mmCustomSkills26/wiki/Mechanics:-Swap" target=self>Swap</a></b></td>
+          <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-Swap" target=self>Swap</a></b></td>
           <td><i>target and caster switching positions</i></td>
         </tr>
         <tr>
-          <td><b><a href="https://github.com/BerndiVader/mmCustomSkills26/wiki/Mechanics:-unEquip" target=self>unEquip</a></b></td>
+          <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-unEquip" target=self>unEquip</a></b></td>
           <td><i>unequips casters targeted itemslot</i></td>
         </tr>
     </tbody>
@@ -66,19 +66,19 @@ Here you will find all skills categorized, listed, and described in detail each 
     </thead>
     <tbody>
         <tr>
-          <td><b><a href="https://github.com/BerndiVader/mmCustomSkills26/wiki/Mechanics:-CustomDamage" target=self>CustomDamage</a></b></td>
+          <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-CustomDamage" target=self>CustomDamage</a></b></td>
           <td><i>deals damage to a target</i></td>
         </tr>
         <tr>
-          <td><b><a href="https://github.com/BerndiVader/mmCustomSkills26/wiki/Mechanics:-CustomParticleline" target=self>CustomParticleline</a></b></td>
+          <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-CustomParticleline" target=self>CustomParticleline</a></b></td>
           <td><i>draws a line of particles between caster and a specific point relative to the target</i></td>
         </tr>
         <tr>
-          <td><b><a href="https://github.com/BerndiVader/mmCustomSkills26/wiki/Mechanics:-CustomSummon" target=self>CustomSummon</a></b></td>
+          <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-CustomSummon" target=self>CustomSummon</a></b></td>
           <td><i>summons a mythicmob relative to targeted entity or location</i></td>
         </tr>
         <tr>
-          <td><b><a href="https://github.com/BerndiVader/mmCustomSkills26/wiki/Mechanics:-CustomTeleport" target=self>CustomTeleport</a></b></td>
+          <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-CustomTeleport" target=self>CustomTeleport</a></b></td>
           <td><i>teleports target and/or caster to an entity, or vanilla targeter</i></td>
         </tr>
     </tbody>
@@ -97,7 +97,7 @@ Here you will find all skills categorized, listed, and described in detail each 
     </thead>
     <tbody>
         <tr>
-          <td><b><a href="https://github.com/BerndiVader/mmCustomSkills26/wiki/Mechanics:-CastIf" target=self>Castif</a></b></td>
+          <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-CastIf" target=self>Castif</a></b></td>
           <td><i>Compares one, or multiple conditions of the given targeter and executes a skill if conditions are met otherwise another skill if conditions dont meet</i></td>
         </tr>
         <tr>
