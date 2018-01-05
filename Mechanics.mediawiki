@@ -105,8 +105,8 @@ Here you will find all skills categorized, listed, and described in detail each 
           <td><i>drops combat and clears the casters threat table</i></td>
         </tr>
         <tr>
-          <td><b>delMeta</b></td>
-          <td><i>removes a metatag from the entity</i></td>
+          <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-delMeta">delMeta</a></b></td>
+          <td><i>removes a meta from the entity</i></td>
         </tr>
         <tr>
           <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-DropMythicItem">DropMythicItem</a></b></td>
@@ -114,7 +114,7 @@ Here you will find all skills categorized, listed, and described in detail each 
         </tr>
         <tr>
           <td><b>setMeta</b></td>
-          <td><i>sets a metatag on the entity</i></td>
+          <td><i>sets a meta on the entity</i></td>
         </tr>
         <tr>
           <td><b>setRandomLevel</b></td>
