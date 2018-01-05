@@ -109,8 +109,8 @@ Here you will find all skills categorized, listed, and described in detail each 
           <td><i>removes a metatag from the entity</i></td>
         </tr>
         <tr>
-          <td><b>DropMythicItem</b></td>
-          <td><i>drops a MythicMob item or droptable at entity</i></td>
+          <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-DropMythicItem">DropMythicItem</a></b></td>
+          <td><i>drops a MythicMobs item or droptable at the target</i></td>
         </tr>
         <tr>
           <td><b>setMeta</b></td>
