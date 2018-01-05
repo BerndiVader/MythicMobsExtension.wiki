@@ -1,4 +1,5 @@
-Use this mechanic to remove a meta tag from the target.
+Use this mechanic to remove a meta tag from the target.<br /><br />
+''Be careful with what metas you remove, because you can break stuff ;)''
 
 === Attributes ===
 <table>
