@@ -1,0 +1,25 @@
+Use this mechanic to remove a meta tag from the target.
+
+=== Attributes ===
+<table>
+    <thead>
+        <tr>
+          <th>Attribute</th>
+          <th>Aliases</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td>meta</td>
+          <td>m</td>
+          <td>metatype=metaname</td>
+          <td></td>
+        </tr>
+    </tbody>
+</table>
+----
+==== Example ====
+<pre>- delmeta{meta="tag=lastdamagedentity"} @Self ~onCombatDrop</pre>
+''This removes the lastdamagedentity tag when the caster drops combat.''
