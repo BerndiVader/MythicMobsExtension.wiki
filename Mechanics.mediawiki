@@ -122,7 +122,7 @@ Here you will find all skills categorized, listed, and described in detail each 
         </tr>
         <tr>
           <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-setThreatTarget">setThreatTarget</a></b></td>
-          <td><i>sets the threat value for targeted entity onto casters threat table</i></td>
+          <td><i>sets the threat value for the targeted entity onto casters threat table</i></td>
         </tr>
     </tbody>
 </table>
