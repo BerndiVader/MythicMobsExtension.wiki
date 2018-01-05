@@ -101,7 +101,7 @@ Here you will find all skills categorized, listed, and described in detail each 
           <td><i>Compares one, or multiple conditions of the given targeter and executes a skill if conditions are met otherwise another skill if conditions dont meet</i></td>
         </tr>
         <tr>
-          <td><b>clearThreatTarget</b></td>
+          <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-clearThreatTarget">clearThreatTarget</a></b></td>
           <td><i>drops combat and clears the casters threat table</i></td>
         </tr>
         <tr>
