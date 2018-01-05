@@ -30,5 +30,6 @@ Use this mechanic to set a meta tag at the target.
 <pre>- setmeta{meta="tag=lastdamagedentity;value=PLAYER;type=STRING";uc=true}</pre>
 ''This sets the lastdamagedentity tag on the caster to the value PLAYER as a STRING type.''
 <br />
+<br />
 <pre>- setmeta{meta="tag=hasBow;value=true;type=BOOLEAN"}</pre>
 ''This sets the tag hasBow to true.''
