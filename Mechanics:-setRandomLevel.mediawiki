@@ -1,4 +1,4 @@
-Use this mechanic to set a random level at the mob.<br />
+Use this mechanic to set a random level for the targeted mob.<br />
 ''Only works for MythicMobs.''
 
 === Attributes ===
