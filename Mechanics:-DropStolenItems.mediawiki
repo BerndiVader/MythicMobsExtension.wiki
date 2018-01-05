@@ -1,6 +1,6 @@
 Use this mechanic to drop the previously stolen item.
 
-Only works in combination with the <a href="https://github.com/BerndiVader/mmCustomSkills26/wiki/Mechanics:-Steal" target=self>Steal</a> mechanic.
+Only works in combination with the <a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-Steal" target=self>Steal</a> mechanic.
 
 === Attributes ===
 <table>
