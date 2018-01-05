@@ -16,7 +16,7 @@ Only works in combination with the <b><a href="https://github.com/BerndiVader/My
         <tr>
           <td>mythicitem</td>
           <td>item | itemtype | type | t | i</td>
-          <td>item to drop, <b><a href="https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html">[Bukkit]</a></b> item type or internal MythicMobs item name</td>
+          <td>item to drop, <b><a href="https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html">[Bukkit] item type</a></b> or internal MythicMobs item name</td>
           <td></td>
         </tr>
         <tr>
