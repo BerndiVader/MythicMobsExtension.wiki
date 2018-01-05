@@ -1,4 +1,4 @@
-Use this mechanic to clear the casters ThreatTable.
+Use this mechanic to clear the casters ThreatTable.<br />
 ''Only works with Modules.ThreatTable: true''
 
 There is no attributes, its just:
