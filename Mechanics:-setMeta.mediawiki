@@ -1,5 +1,4 @@
-Use this mechanic to remove a meta tag from the target.<br /><br />
-''Be careful with what metas you remove, because you can break stuff ;)''
+Use this mechanic to set a meta tag at the target.
 
 === Attributes ===
 <table>
@@ -15,7 +14,7 @@ Use this mechanic to remove a meta tag from the target.<br /><br />
         <tr>
           <td>meta</td>
           <td>m</td>
-          <td>tag=tagname;value=tagvalue;type=tagtype''(BOOLEAN/NUMERIC/STRING)''</td>
+          <td>tag=tagname;value=tagvalue;<br />type=tagtype''(BOOLEAN/NUMERIC/STRING)''</td>
           <td></td>
         </tr>
         <tr>
