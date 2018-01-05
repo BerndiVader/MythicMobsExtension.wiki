@@ -1,11 +1,11 @@
-# mmCustomSkills26 by BerndiVader
+# MythicMobsExtension by BerndiVader
 
 This Addon provides some useful conditions and mechanics for [MythicMobs](http://www.mythicmobs.net/).  
 It requires MythicMobs 4.1 and Spigot 1.10.2 or higher.
 
 ***
 
-### [Conditions](https://github.com/BerndiVader/mmCustomSkills26/wiki/Conditions) 
+### [Conditions](https://github.com/BerndiVader/MythicMobsExtension/wiki/Conditions) 
 * Attackable
 * Behind
 * BiomeFix
@@ -23,7 +23,7 @@ It requires MythicMobs 4.1 and Spigot 1.10.2 or higher.
 * WGStateFlag
 ***
 
-### [Mechanics](https://github.com/BerndiVader/mmCustomSkills26/wiki/Mechanics)
+### [Mechanics](https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics)
 * BlockProjectile
 * CastIf
 * clearThreatTarget
