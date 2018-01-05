@@ -1,4 +1,5 @@
-Use this mechanic to set the threat amount of the target at the caster.
+Use this mechanic to set the threat amount of the target at the caster.<br />
+''Only works with Modules.ThreatTable: true''
 
 === Attributes ===
 <table>
