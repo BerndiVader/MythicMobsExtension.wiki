@@ -3,3 +3,4 @@ Use this mechanic to clear the casters ThreatTable.<br />
 
 There is no attributes, its just:
 <pre>- clearthreattarget</pre>
+''Triggers the DropCombatEvent and clears the ThreatTable''
