@@ -1,6 +1,6 @@
 Use this mechanic to draw a line of particles between the caster and a target.
 
-It works the same way as the <a href="http://www.mythicmobs.net/manual/doku.php/skills/effects/particleline">particleline from MythicMobs</a> with these additions:
+It works the same way as the <b><a href="http://www.mythicmobs.net/manual/doku.php/skills/effects/particleline">particleline from MythicMobs</a></b> with these additions:
 
 === Attributes ===
 <table>
