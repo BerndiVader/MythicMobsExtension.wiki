@@ -53,8 +53,53 @@ It requires MythicMobs 4.1 and Spigot 1.10.2 or higher.
 ----
 
 ===Targeters===
-
-
+''requires MythicMobs 4.3+''
+<table>
+    <thead>
+        <tr>
+          <th>Targeter</th>
+          <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td>@crosshair</td>
+          <td>uses the players crosshair as target location</td>
+        </tr>
+        <tr>
+          <td>@eyedirection{length=[VALUE]}</td>
+          <td>uses the casters view direction with a given distance in blocks</td>
+        </tr>
+        <tr>
+          <td>@lastdamager</td>
+          <td>targets the entity that did the last recent damage</td>
+        </tr>
+        <tr>
+          <td>@ownerdirection{length=[VALUE]}</td>
+          <td>usefull for children mobs to target a location in blocks away where its owner is looking at</td>
+        </tr>
+        <tr>
+          <td>@ownertarget</td>
+          <td>usefull for children mobs to target the same target as its owner</td>
+        </tr>
+        <tr>
+          <td>@targetdirection{length=[VALUE]}</td>
+          <td>targets a distance in blocks infront of the casters targets view direction</td>
+        </tr>
+        <tr>
+          <td>@targeterstarget</td>
+          <td>targets the target of the casters target</td>
+        </tr>
+        <tr>
+          <td>@triggerdirection{length=[VALUE]}</td>
+          <td>targets a distance in blocks infront of the triggers view direction</td>
+        </tr>
+        <tr>
+          <td>@triggerstarget</td>
+          <td>targets the triggers target</td>
+        </tr>
+    </tbody>
+</table>
 ----
 
 ===Triggers===
