@@ -67,7 +67,7 @@ It requires MythicMobs 4.1 and Spigot 1.10.2 or higher.
           <td>uses the players crosshair as target location</td>
         </tr>
         <tr>
-          <td>@eyedirection{length=[VALUE]}</td>
+          <td>@eyedirection{length=#}</td>
           <td>uses the casters view direction with a given distance in blocks</td>
         </tr>
         <tr>
@@ -75,7 +75,7 @@ It requires MythicMobs 4.1 and Spigot 1.10.2 or higher.
           <td>targets the entity that did the last recent damage</td>
         </tr>
         <tr>
-          <td>@ownerdirection{length=[VALUE]}</td>
+          <td>@ownerdirection{length=#}</td>
           <td>usefull for children mobs to target a location in blocks away where its owner is looking at</td>
         </tr>
         <tr>
@@ -83,7 +83,7 @@ It requires MythicMobs 4.1 and Spigot 1.10.2 or higher.
           <td>usefull for children mobs to target the same target as its owner</td>
         </tr>
         <tr>
-          <td>@targetdirection{length=[VALUE]}</td>
+          <td>@targetdirection{length=#}</td>
           <td>targets a distance in blocks infront of the casters targets view direction</td>
         </tr>
         <tr>
@@ -91,7 +91,7 @@ It requires MythicMobs 4.1 and Spigot 1.10.2 or higher.
           <td>targets the target of the casters target</td>
         </tr>
         <tr>
-          <td>@triggerdirection{length=[VALUE]}</td>
+          <td>@triggerdirection{length=#}</td>
           <td>targets a distance in blocks infront of the triggers view direction</td>
         </tr>
         <tr>
