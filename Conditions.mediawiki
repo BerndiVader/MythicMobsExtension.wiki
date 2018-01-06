@@ -10,20 +10,16 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 <br />
 :<b>- hastarget{action=[boolean]}</b>
 :::checks if the caster has a target<br /><b><i>NOTE:</i></b> *This only works on the caster, if you use it<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;in a TargetConditions it will throw an error!*<br /><b>example:</b> - hastarget{action=true}
->
-* **\- inmobarena**
-    + checks if the caster, target, or location is in a Mob Arena
-    + Requires the [MobArena Plugin](https://www.spigotmc.org/resources/mobarena.34110/)
->
-* **\- isstunned{action=[boolean]}**
-    + checks if the caster or target is stunned
-    + This works also as TargetConditions: keep in mind to set the right targeter.
-    + **example:** - isstunned{action=true}
->
-* **\- lastdamagecause{cause=[\[BukkitEntityDamageEvent\]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html);damager=[\[BukkitEntityType\]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html);action=[boolean]}**
-    + checks the last damage event on the caster or target(**Note:** target must be a MythicMob)
-    + **example:** - lastdamagecause{cause=PROJECTILE,CONTACT;damager=PLAYER,CHICKEN;action=true}
->
+<br />
+:<b>- inmobarena</b>
+:::checks if the caster, target, or location is in a Mob Arena<br />Requires the <a href="https://www.spigotmc.org/resources/mobarena.34110/">MobArena Plugin</a>
+<br />
+:<b>- isstunned{action=[boolean]}</b>
+:::checks if the caster or target is stunned<br />This works also as TargetConditions: keep in mind to set the right targeter.<br /><b>example:</b> - isstunned{action=true}
+<br />
+:<b>- lastdamagecause{cause=<a href="https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html">[BukkitEntityDamageEvent]</a>;damager=<a href="https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html">[BukkitEntityType]</a>;action=[boolean]}</b>
+:::checks the last damage event on the caster or target(<b>Note:</b> target must be a MythicMob)<br /><b>example:</b> - lastdamagecause{cause=PROJECTILE,CONTACT;damager=PLAYER,CHICKEN;action=true}
+<br />
 * **\- mobsinradius{mobtypes=[single or array];a=[numeric];r=[numeric];action=[boolean]}**
     + checks the amount of mobs in a given area around the caster/target/location
     + **example:** - mobsinradius{mobtypes=InternalMobName1,InternalMobName2;a=5to10;r=20;action=TRUE}
