@@ -16,7 +16,7 @@ Use the listed conditions the same way it is discribed on the [conditions manual
     + **example:** - hastarget{action=true}
 >
 * **\- inmobarena**
-    + checks if the location is in a Mob Arena
+    + checks if the caster, target, or location is in a Mob Arena
     + Requires the [MobArena Plugin](https://www.spigotmc.org/resources/mobarena.34110/)
 >
 * **\- isstunned{action=[boolean]}**
