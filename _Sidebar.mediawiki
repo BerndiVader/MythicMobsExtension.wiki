@@ -1,0 +1,7 @@
+<b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki">Home</a></b>
+<br /><br />
+<b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Conditions">Conditions</a></b>
+* <a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Conditions#general-conditions">General Conditions</a>
+* <a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Conditions#compare-conditions">General Conditions</a>
+<br /><br />
+<b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics">Mechanics</a></b>
