@@ -2,7 +2,7 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 
 ===General Conditions:===
 <span>
-;- biomefix{b=[single or array];action=[boolean]}
+; - biomefix{b=[single or array];action=[boolean]}
 :: checks the casters or targets biome
 :: '''example:''' - biomefix{b=DESERT,PLAINS;action=true}
 </span>
