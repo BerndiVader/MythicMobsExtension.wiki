@@ -1,10 +1,10 @@
-= MythicMobsExtension by BerndiVader =
+=MythicMobsExtension by BerndiVader=
 
-This Addon provides some useful conditions and mechanics for <b><a href="http://www.mythicmobs.net/">MythicMobs</a></b>.  
+This Addon provides some useful conditions and mechanics for <b><a href="http://www.mythicmobs.net/">MythicMobs</a></b>.<br />  
 It requires MythicMobs 4.1 and Spigot 1.10.2 or higher.
 
 ----
-=== [Conditions](https://github.com/BerndiVader/MythicMobsExtension/wiki/Conditions) ===
+===<b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Conditions">Conditions</a></b>===
 * Attackable
 * Behind
 * BiomeFix
@@ -20,9 +20,9 @@ It requires MythicMobs 4.1 and Spigot 1.10.2 or higher.
 * vDistance
 * WGDenySpawnFlag
 * WGStateFlag
-***
+----
 
-### [Mechanics](https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics)
+===<b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics">Mechanics</a></b>===
 * BlockProjectile
 * CastIf
 * clearThreatTarget
