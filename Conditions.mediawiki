@@ -8,10 +8,8 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 :<b>- factionsflag{flag=[single or array];action=[boolean]}</b>
 :::checks if the faction has a specific flag set or unset<br /><b>example:</b> - factionsflag{flag=firespread;action=false}
 <br />
-* **\- hastarget{action=[boolean]}**
-    + checks if the caster has a target
-    + **NOTE:** *This only works on the caster if you use it in a TargetConditions it will throw an error!*
-    + **example:** - hastarget{action=true}
+:<b>- hastarget{action=[boolean]}**
+:::checks if the caster has a target<br /><b><i>NOTE:</i></b> *This only works on the caster if you use it in a TargetConditions it will throw an error!*<br /><b>example:</b> - hastarget{action=true}
 >
 * **\- inmobarena**
     + checks if the caster, target, or location is in a Mob Arena
