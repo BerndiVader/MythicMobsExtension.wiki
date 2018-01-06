@@ -1,14 +1,13 @@
 Use the listed conditions the same way it is discribed on the <b><a href="http://mythicmobs.net/manual/doku.php/conditions/start#how_do_conditions_work">conditions manual of MythicMobs</a></b>
 
 ===General Conditions:===
-
+<br />
 :<b>- biomefix{b=[single or array];action=[boolean]}</b>
 :::checks the casters or targets biome<br /><b>example:</b> - biomefix{b=DESERT,PLAINS;action=true}
-
-* **\- factionsflag{flag=[single or array];action=[boolean]}**
-    + checks if the faction has a specific flag set or unset
-    + **example:** - factionsflag{flag=firespread;action=false}
->
+<br />
+:<b>- factionsflag{flag=[single or array];action=[boolean]}</b>
+:::checks if the faction has a specific flag set or unset<br /><b>example:</b> - factionsflag{flag=firespread;action=false}
+<br />
 * **\- hastarget{action=[boolean]}**
     + checks if the caster has a target
     + **NOTE:** *This only works on the caster if you use it in a TargetConditions it will throw an error!*
