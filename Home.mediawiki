@@ -115,6 +115,5 @@ It requires MythicMobs 4.1 and Spigot 1.10.2 or higher.
           <td>~onKill</td>
           <td>It is like the ~onKillPlayer trigger,<br />but also works on every entity not only players.</td>
         </tr>
-        <tr>
     </tbody>
 </table>
