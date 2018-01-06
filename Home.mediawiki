@@ -27,25 +27,23 @@ go to the documentation of MythicMobs, to learn how to do it.
 
 ===Mechanics===
 <b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics">Mechanics Overview</a></b><br /><br />
-List of avaiable mechanics:<br />
+List of available mechanics:<br />
 <table>
     <tbody>
         <tr>
           <td>advAIPathfinder</td>
           <td>asquip</td>
           <td>BlockFloating</td>
+          <td>BlockProjectile</td>
         </tr>
         <tr>
-          <td>BlockProjectile</td>
           <td>castIf</td>
           <td>changeHealthbar</td>
-        </tr>
-        <tr>
           <td>clearThreatTarget</td>
           <td>closeInventory</td>
-          <td>createHealthbar</td>
         </tr>
         <tr>
+          <td>createHealthbar</td>
           <td>cure/removePotion</td>
           <td>customDamage</td>
           <td>customParticleline</td>
@@ -54,18 +52,16 @@ List of avaiable mechanics:<br />
           <td>customParticles</td>
           <td>customRandomSkill</td>
           <td>customSummon</td>
+          <td>customTeleport</td>
         </tr>
         <tr>
-          <td>customTeleport</td>
           <td>customVelocity</td>
           <td>damageArmor</td>
-        </tr>
-        <tr>
           <td>delMeta</td>
           <td>disarm</td>
-          <td>dropCombat</td>
         </tr>
         <tr>
+          <td>dropCombat</td>
           <td>dropInventory</td>
           <td>dropMythicItem</td>
           <td>dropStolenItems</td>
@@ -74,18 +70,16 @@ List of avaiable mechanics:<br />
           <td>enderEffect</td>
           <td>EntityFloating</td>
           <td>entityGoggle<br />entityGoggleAt<br/>entityLookin</td>
+          <td>EntityProjectile</td>
         </tr>
         <tr>
-          <td>EntityProjectile</td>
           <td>equipSkull</td>
           <td>extinguish</td>
-        </tr>
-        <tr>
           <td>fakeDeath</td>
           <td>feed</td>
-          <td>forceSpectate</td>
         </tr>
         <tr>
+          <td>forceSpectate</td>
           <td>Grenade</td>
           <td>ItemFloating</td>
           <td>ItemProjectile</td>
@@ -94,18 +88,16 @@ List of avaiable mechanics:<br />
           <td>lineBubble</td>
           <td>modifyArrows</td>
           <td>modifyBubble</td>
+          <td>MythicFloating</td>
         </tr>
         <tr>
-          <td>MythicFloating</td>
           <td>MythicOrbitalProjectile</td>
           <td>MythicProjectile</td>
-        </tr>
-        <tr>
           <td>oxygen</td>
           <td>parsedDisguise</td>
-          <td>parsedStance<br />pStance</td>
         </tr>
         <tr>
+          <td>parsedStance<br />pStance</td>
           <td>playCredits</td>
           <td>playerGoggle<br />playerGoggleAt</td>
           <td>playerSpin</td>
@@ -114,18 +106,16 @@ List of avaiable mechanics:<br />
           <td>playerWeather</td>
           <td>playerZoom</td>
           <td>playLoading</td>
+          <td>removeBubble</td>
         </tr>
         <tr>
-          <td>removeBubble</td>
           <td>renameEntity</td>
           <td>setCachedOwner</td>
-        </tr>
-        <tr>
           <td>setFaction</td>
           <td>setItemCooldown</td>
-          <td>setMeta</td>
         </tr>
         <tr>
+          <td>setMeta</td>
           <td>setMobHealth</td>
           <td>setRandomLevel</td>
           <td>setRotation</td>
@@ -134,15 +124,12 @@ List of avaiable mechanics:<br />
           <td>setThreatTarget</td>
           <td>speechBubble</td>
           <td>steal</td>
+          <td>storeCooldown</td>
         </tr>
         <tr>
-          <td>storeCooldown</td>
           <td>stun</td>
           <td>swap</td>
-        </tr>
-        <tr>
           <td>unEquip</td>
-          <td></td>
           <td></td>
         </tr>
     </tbody>
