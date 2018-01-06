@@ -5,7 +5,7 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 :<b>- biomefix{b=[single][array];action=[boolean]}</b>
 :::checks the casters or targets biome<br /><b>example:</b> - biomefix{b=DESERT,PLAINS;action=true}
 <br />
-:<b>- factionsflag{flag=[single or array];action=[boolean]}</b>
+:<b>- factionsflag{flag=[single][array];action=[boolean]}</b>
 :::checks if the faction has a specific flag set or unset<br /><b>example:</b> - factionsflag{flag=firespread;action=false}
 <br />
 :<b>- hastarget{action=[boolean]}</b>
@@ -20,8 +20,8 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 :<b>- lastdamagecause{cause=<a href="https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html">[BukkitDamageCause]</a>;damager=<a href="https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html">[BukkitEntityType]</a>;action=[boolean]}</b>
 :::checks the last damage event on the caster or target(<b>Note:</b> target must be a MythicMob)<br /><b>example:</b> - lastdamagecause{cause=PROJECTILE;damager=PLAYER;action=true}
 <br />
-:<b>- mobsinradius{mobtypes=[single or array or ALL];a=[numeric];r=[numeric];action=[boolean]}</b>
-:::checks the amount of mobs in a given area around the caster/target/location<br /><b>example:</b> - mobsinradius{mobtypes=MythicMob1,MythicMob2;a=5to10;r=20;action=TRUE}
+:<b>- mobsinradius{mobtypes=[single][array][ALL];a=[numeric];r=[numeric];action=[boolean]}</b>
+:::checks the amount of mobs in a given area around the caster/target/location<br /><b>example:</b> - mobsinradius{m=ALL;a=5to10;r=20;action=TRUE}
 <br />
 :<b>- wgdenyspawnflag{types=<a href="https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html">[BukkitEntityType]</a>;action=[boolean]}</b>
 :::checks if the region has denied the spawning of defined entities(usually used in randomspawns)<br /><b>example:</b> - wgdenyspawnflag{types=ZOMBIE,SKELETON;action=false}
@@ -31,27 +31,21 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 ----
 <br />
 ===Compare Conditions:===
->
-* **\- attackable{cause=[\[BukkitEntityDamageEvent\]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html);action=[boolean]}**
-    + checks if the target is attackable by the caster with this DamageEvent
-    + **example:** - attackable{cause=PROJECTILE;action=false}
->
-* **\- behind{view=[angle_value];action=[boolean]}**
-    + checks if the caster is behind of its target
-    + **example:** - behind
->
-* **\- damageable{cause=[\[BukkitEntityDamageEvent\]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html);action=[boolean]}**
-    + checks if the target is damageable with this DamageEvent
-    + **example:** - damageable{cause=PROJECTILE;action=true}
->
-* **\- hasmeta{meta="tag=[tagname];value=[metavalue];type=[boolean/numeric/string]";compareself=[boolean];action=[boolean]}**
-    + compares the meta of 2 entities, can also used on caster itself
-    + **example:** - hasmeta{meta="tag=lastdamagedentity;value=<target.uuid>;type=STRING";cs=true;action=true}
->
-* **\- infront{view=[angle_value];action=[boolean]}**
-    + checks if the caster is infront of its target
-    + **example:** - infront
->
-* **\- vdistance{d=[numeric];action=[boolean]}**
-    + checks the height between target and caster
-    + **example:** - vdistance{d=2to3;action=true}
+
+:<b>- attackable{cause=[\[BukkitEntityDamageEvent\]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html);action=[boolean]}</b>
+:::checks if the target is attackable by the caster with this DamageEvent<br /><b>example:</b> - attackable{cause=PROJECTILE;action=false}
+<br />
+:<b>- behind{view=[angle_value];action=[boolean]}</b>
+:::checks if the caster is behind of its target<br /><b>example:</b> - behind
+<br />
+:<b>- damageable{cause=[\[BukkitEntityDamageEvent\]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html);action=[boolean]}</b>
+:::checks if the target is damageable with this DamageEvent<br /><b>example:</b> - damageable{cause=PROJECTILE;action=true}
+<br />
+:<b>- hasmeta{meta="tag=[tagname];value=[metavalue];type=[boolean/numeric/string]";compareself=[boolean];action=[boolean]}</b>
+:::compares the meta of 2 entities, can also used on caster itself<br /><b>example:</b> - hasmeta{meta="tag=lastdamagedentity;value=<target.uuid>;type=STRING";cs=true;action=true}
+<br />
+:<b>- infront{view=[angle_value];action=[boolean]}</b>
+:::checks if the caster is infront of its target<br /><b>example:</b> - infront
+<br />
+:<b>- vdistance{d=[numeric];action=[boolean]}**
+:::checks the height between target and caster<br /><b>example:</b> - vdistance{d=2to3;action=true}
