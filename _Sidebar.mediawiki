@@ -12,5 +12,5 @@
 * <a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics#the-fancy-stuff">The Fancy Stuff</a>
 <br />
 <b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki#targeters">Targeters</a></b>
-<br />
+<br /><br />
 <b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki#triggers">Triggers</a></b>
