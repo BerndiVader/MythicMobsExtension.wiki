@@ -53,7 +53,7 @@ It is like an If/Else.
 </table>
 ----
 ==== Example ====
-<pre>- castif{c="onground true &amp;&amp; outside true || playerwithin{d=10} true";meet=meetMetaSkill;elese=elseMetaSkill}</pre>
+<pre>- castif{c="onground true && outside true || playerwithin{d=10} true";meet=meetMetaSkill;elese=elseMetaSkill}</pre>
 ''The meetMetaSkill will be executed if the caster is onground and outside, he can also have a player within 10 blocks, if the caster is not outside or onground the elseMetaSkill will be executed.''<br /><br />
 <pre>- castif{c="playerwithin{d=10} true";meet=meetMetaSkill;elese=elseMetaSkill;meettargeter="@PIR{r=10}";elsetargeter="@Self"}</pre>
 ''The meetMetaSkill will be executed at all players in a range of 10 blocks if the caster have a player within 10 blocks, if the caster has no player in range of 10 blocks the elseMetaSkill will be executed on himself.''<br /><br />
