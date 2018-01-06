@@ -9,7 +9,7 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 :::checks if the faction has a specific flag set or unset<br /><b>example:</b> - factionsflag{flag=firespread;action=false}
 <br />
 :<b>- hastarget{action=[boolean]}</b>
-:::checks if the caster has a target<br /><b><i>NOTE:</i></b> *This only works on the caster, if you use it<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;in a TargetConditions it will throw an error!*<br /><b>example:</b> - hastarget{action=true}
+:::checks if the caster has a target<br /><b><i>NOTE:</i></b> *This only works on the caster, if you use it<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;in a TargetConditions it will throw an error!*<br /><b>example:</b> - hastarget{action=true}
 <br />
 :<b>- inmobarena</b>
 :::checks if the caster, target, or location is in a Mob Arena<br />Requires the <a href="https://www.spigotmc.org/resources/mobarena.34110/">MobArena Plugin</a>
