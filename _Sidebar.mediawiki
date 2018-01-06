@@ -5,6 +5,7 @@
 * <a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Conditions#compare-conditions">Compare Conditions</a>
 <br />
 <b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics">Mechanics</a></b>
+
 * <a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics#skills">Skills</a>
 * <a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics#advanced-originals">Advanced Originals</a>
 * <a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics#utility">Utility</a>
