@@ -145,6 +145,8 @@ List of avaiable mechanics:<br />
           <td></td>
           <td></td>
         </tr>
+    </tbody>
+</table>
 ----
 
 ===Targeters===
