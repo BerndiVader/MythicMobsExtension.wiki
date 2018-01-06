@@ -2,8 +2,8 @@
 
 This Addon provides some useful conditions and mechanics for <b><a href="http://www.mythicmobs.net/">MythicMobs</a></b>.<br />  
 It requires MythicMobs 4.1 and Spigot 1.10.2 or higher.
-
 ----
+
 ===<b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Conditions">Conditions</a></b>===
 * Attackable
 * Behind
@@ -50,3 +50,13 @@ It requires MythicMobs 4.1 and Spigot 1.10.2 or higher.
 * Stun
 * Swap
 * unEquip
+----
+
+===Targeters===
+
+
+----
+
+===Triggers===
+<pre>~onKill</pre>
+''It is like the ~onKillPlayer trigger, but also works on every entity not only players.''
