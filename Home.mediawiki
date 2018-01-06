@@ -7,22 +7,91 @@ This wiki wont teach you the basic knowledge of how to use MythicMobs,<br />
 go to the documentation of MythicMobs, to learn how to do it.
 ----
 
-===<b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Conditions">Conditions</a></b>===
-* Attackable
-* Behind
-* BiomeFix
-* Damageable
-* FactionsFlag
-* hasMeta
-* hasTarget
-* inFront
-* inMobArena
-* isStunned
-* LastDamageCause
-* MobsInRadius
-* vDistance
-* WGDenySpawnFlag
-* WGStateFlag
+===Conditions===
+<b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Conditions">Conditions Overview</a></b><br /><br />
+List of available conditions:
+<table>
+    <tbody>
+        <tr>
+          <td>attackable</td>
+          <td>behind</td>
+          <td>BiomeFix</td>
+          <td>crouching</td>
+        </tr>
+        <tr>
+          <td>damageable</td>
+          <td>eir</td>
+          <td>facingDirection</td>
+          <td>FactionsFlag</td>
+        </tr>
+        <tr>
+          <td>getBowTension</td>
+          <td>getIndicator</td>
+          <td>hasMeta</td>
+          <td>hasSpawner</td>
+        </tr>
+        <tr>
+          <td>hasTarget</td>
+          <td>inFaction</td>
+          <td>inFront</td>
+          <td>inMobArena</td>
+        </tr>
+        <tr>
+          <td>inMotion</td>
+          <td>inSolidBlock</td>
+          <td>isBurning</td>
+          <td>isGoggling</td>
+        </tr>
+        <tr>
+          <td>isPresent</td>
+          <td>isSpinning</td>
+          <td>isStunned</td>
+          <td>isVehicle</td>
+        </tr>
+        <tr>
+          <td>jumping</td>
+          <td>lastBowTension</td>
+          <td>lastDamageCause</td>
+          <td>leir</td>
+        </tr>
+        <tr>
+          <td>lookAtMe<br />looksAtMe</td>
+          <td>MobsInRadius</td>
+          <td>onCooldown</td>
+          <td>onSolidBlock</td>
+        </tr>
+        <tr>
+          <td>ownerAlive</td>
+          <td>ownsItem</td>
+          <td>ownsItemSimple</td>
+          <td>parsedStance</td>
+        </tr>
+        <tr>
+          <td>pir</td>
+          <td>playerTime</td>
+          <td>playerWeather</td>
+          <td>relativeDirection</td>
+        </tr>
+        <tr>
+          <td>running</td>
+          <td>sameFaction</td>
+          <td>sameSpawner</td>
+          <td>sameWorld</td>
+        </tr>
+        <tr>
+          <td>sleeping</td>
+          <td>testfor</td>
+          <td>vDistance</td>
+          <td>WGDenySpawnFlag</td>
+        </tr>
+        <tr>
+          <td>WGStateFlag</td>
+          <td></td>
+          <td></td>
+          <td></td>
+        </tr>
+    </tbody>
+</table>
 ----
 
 ===Mechanics===
