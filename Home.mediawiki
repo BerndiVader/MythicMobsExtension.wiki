@@ -26,70 +26,125 @@ go to the documentation of MythicMobs, to learn how to do it.
 ----
 
 ===Mechanics===
-<b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics">Mechanics Overview</a></b>
-List of avaiable mechanics:
-advAIPathfinder
-asquip
-BlockFloating
-BlockProjectile
-castIf
-changeHealthbar
-clearThreatTarget
-closeInventory
-createHealthbar
-customDamage
-customParticleline
-customParticles
-customRandomskill
-customSummon
-customTeleport
-cure/removePotion
-damageArmor
-delMeta
-disarm
-dropInventory
-dropMythicItem
-dropStolenItems
-entityGoggle/entityGoggleAt/entityLookin
-EntityFloating
-EntityProjectile
-equipSkull
-extinguish
-fakeDeath
-feed
-Grenade
-ItemFloating
-ItemProjectile
-lineBubble
-modifyArrows
-modifyBubble
-MythicFloating
-MythicOrbitalProjectile
-MythicProjectile
-oxygen
-parsedStance/pStance
-parsedDisguise
-playCredits
-playerGoggle/playerGoggleAt
-playerSpin
-playerWeather
-playerZoom
-playLoading
-removeBubble
-renameEntity
-setCachedOwner
-setFaction
-setItemCooldown
-setMeta
-setMobHealth
-setRandomLevel
-setRotation
-setThreatTarget
-speechBubble
-steal
-stun
-swap
-unEquip
+<b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics">Mechanics Overview</a></b><br /><br />
+List of avaiable mechanics:<br />
+<table>
+    <tbody>
+        <tr>
+          <td>advAIPathfinder</td>
+          <td>asquip</td>
+          <td>BlockFloating</td>
+        </tr>
+        <tr>
+          <td>BlockProjectile</td>
+          <td>castIf</td>
+          <td>changeHealthbar</td>
+        </tr>
+        <tr>
+          <td>clearThreatTarget</td>
+          <td>closeInventory</td>
+          <td>createHealthbar</td>
+        </tr>
+        <tr>
+          <td>cure/removePotion</td>
+          <td>customDamage</td>
+          <td>customParticleline</td>
+        </tr>
+        <tr>
+          <td>customParticles</td>
+          <td>customRandomSkill</td>
+          <td>customSummon</td>
+        </tr>
+        <tr>
+          <td>customTeleport</td>
+          <td>customVelocity</td>
+          <td>damageArmor</td>
+        </tr>
+        <tr>
+          <td>delMeta</td>
+          <td>disarm</td>
+          <td>dropCombat</td>
+        </tr>
+        <tr>
+          <td>dropInventory</td>
+          <td>dropMythicItem</td>
+          <td>dropStolenItems</td>
+        </tr>
+        <tr>
+          <td>enderEffect</td>
+          <td>EntityFloating</td>
+          <td>entityGoggle<br />entityGoggleAt<br/>entityLookin</td>
+        </tr>
+        <tr>
+          <td>EntityProjectile</td>
+          <td>equipSkull</td>
+          <td>extinguish</td>
+        </tr>
+        <tr>
+          <td>fakeDeath</td>
+          <td>feed</td>
+          <td>forceSpectate</td>
+        </tr>
+        <tr>
+          <td>Grenade</td>
+          <td>ItemFloating</td>
+          <td>ItemProjectile</td>
+        </tr>
+        <tr>
+          <td>lineBubble</td>
+          <td>modifyArrows</td>
+          <td>modifyBubble</td>
+        </tr>
+        <tr>
+          <td>MythicFloating</td>
+          <td>MythicOrbitalProjectile</td>
+          <td>MythicProjectile</td>
+        </tr>
+        <tr>
+          <td>oxygen</td>
+          <td>parsedDisguise</td>
+          <td>parsedStance<br />pStance</td>
+        </tr>
+        <tr>
+          <td>playCredits</td>
+          <td>playerGoggle<br />playerGoggleAt</td>
+          <td>playerSpin</td>
+        </tr>
+        <tr>
+          <td>playerWeather</td>
+          <td>playerZoom</td>
+          <td>playLoading</td>
+        </tr>
+        <tr>
+          <td>removeBubble</td>
+          <td>renameEntity</td>
+          <td>setCachedOwner</td>
+        </tr>
+        <tr>
+          <td>setFaction</td>
+          <td>setItemCooldown</td>
+          <td>setMeta</td>
+        </tr>
+        <tr>
+          <td>setMobHealth</td>
+          <td>setRandomLevel</td>
+          <td>setRotation</td>
+        </tr>
+        <tr>
+          <td>setThreatTarget</td>
+          <td>speechBubble</td>
+          <td>steal</td>
+        </tr>
+        <tr>
+          <td>storeCooldown</td>
+          <td>stun</td>
+          <td>swap</td>
+        </tr>
+        <tr>
+          <td>unEquip</td>
+          <td></td>
+          <td></td>
+        </tr>
 ----
 
 ===Targeters===
