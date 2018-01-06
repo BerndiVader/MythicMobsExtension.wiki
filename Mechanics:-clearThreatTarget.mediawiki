@@ -1,5 +1,5 @@
 Use this mechanic to clear the targets ThreatTable.<br />
-''Only works with Modules.ThreatTable: true''
+''This wil drop combat and removes every entity from the ThreatTable.<br />Only works with Modules.ThreatTable: true''
 
 There is no attributes, its just:
 <pre>- clearthreattarget</pre>
