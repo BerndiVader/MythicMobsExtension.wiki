@@ -29,7 +29,7 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 :<b>- wgstateflag{flag=<a href="http://wiki.sk89q.com/wiki/WorldGuard/Regions/Flags#Flag_List">[WorldGuardFlag]</a>;action=[boolean]}</b>
 :::checks if the region has set the defined flag<br /><b>example:</b> - wgstateflag{flag=mob-spawning;action=false}
 ----
-
+<br />
 ===Compare Conditions:===
 >
 * **\- attackable{cause=[\[BukkitEntityDamageEvent\]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html);action=[boolean]}**
