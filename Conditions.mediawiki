@@ -42,7 +42,7 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 :::checks if the target is damageable with this DamageEvent<br /><b>example:</b> - damageable{cause=PROJECTILE;action=true}
 <br />
 :<b>- hasmeta{meta="tag=[tagname];value=[metavalue];type=[boolean/numeric/string]";compareself=[boolean];action=[boolean]}</b>
-:::compares the meta of 2 entities, can also used on caster itself<br /><b>example:</b> - hasmeta{meta="tag=lastdamagedentity;value=&lt;target.uuid&gt;;<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;type=STRING";cs=true;action=true}
+:::compares the meta of 2 entities, can also used on caster itself<br /><b>example:</b> - hasmeta{meta="tag=lastdamagedentity;value=&lt;target.uuid&gt;;<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;type=STRING";cs=true;action=true}
 <br />
 :<b>- infront{view=[angle_value];action=[boolean]}</b>
 :::checks if the caster is infront of its target<br /><b>example:</b> - infront
