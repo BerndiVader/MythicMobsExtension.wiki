@@ -10,3 +10,4 @@
 * <a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics#advanced-originals">Advanced Originals</a>
 * <a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics#utility">Utility</a>
 * <a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics#the-fancy-stuff">The Fancy Stuff</a>
+<br />
