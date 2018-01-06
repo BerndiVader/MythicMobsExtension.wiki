@@ -18,7 +18,7 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 :::checks if the caster or target is stunned<br />This works also as TargetConditions: keep in mind to set the right targeter.<br /><b>example:</b> - isstunned{action=true}
 <br />
 :<b>- lastdamagecause{cause=<a href="https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html">[BukkitDamageCause]</a>;damager=<a href="https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html">[BukkitEntityType]</a>;action=[boolean]}</b>
-:::checks the last damage event on the caster or target(<b>Note:</b> target must be a MythicMob)<br /><b>example:</b> - lastdamagecause{cause=PROJECTILE,CONTACT;damager=PLAYER,CHICKEN;action=true}
+:::checks the last damage event on the caster or target(<b>Note:</b> target must be a MythicMob)<br /><b>example:</b> - lastdamagecause{cause=PROJECTILE;damager=PLAYER;action=true}
 <br />
 * **\- mobsinradius{mobtypes=[single or array];a=[numeric];r=[numeric];action=[boolean]}**
     + checks the amount of mobs in a given area around the caster/target/location
