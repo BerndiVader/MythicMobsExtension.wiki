@@ -47,5 +47,5 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 :<b>- infront{view=[angle_value];action=[boolean]}</b>
 :::checks if the caster is infront of its target<br /><b>example:</b> - infront
 <br />
-:<b>- vdistance{d=[numeric];action=[boolean]}**
+:<b>- vdistance{d=[numeric];action=[boolean]}</b>
 :::checks the height between target and caster<br /><b>example:</b> - vdistance{d=2to3;action=true}
