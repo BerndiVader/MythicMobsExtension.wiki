@@ -1,5 +1,5 @@
 Use the listed conditions the same way it is discribed on the <b><a href="http://mythicmobs.net/manual/doku.php/conditions/start#how_do_conditions_work">conditions manual of MythicMobs</a></b>
-
+<br />
 ===General Conditions:===
 <br />
 :<b>- biomefix{b=[single or array];action=[boolean]}</b>
