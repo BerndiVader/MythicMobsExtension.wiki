@@ -3,8 +3,8 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 ===General Conditions:===
 
 <b>- biomefix{b=[single or array];action=[boolean]}</b>
-::checks the casters or targets biome
-::<b>example:</b> - biomefix{b=DESERT,PLAINS;action=true}
+:: checks the casters or targets biome
+:: <b>example:</b> - biomefix{b=DESERT,PLAINS;action=true}
 
 * **\- factionsflag{flag=[single or array];action=[boolean]}**
     + checks if the faction has a specific flag set or unset
