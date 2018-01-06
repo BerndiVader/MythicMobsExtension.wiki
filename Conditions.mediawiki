@@ -20,21 +20,17 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 :<b>- lastdamagecause{cause=<a href="https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html">[BukkitDamageCause]</a>;damager=<a href="https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html">[BukkitEntityType]</a>;action=[boolean]}</b>
 :::checks the last damage event on the caster or target(<b>Note:</b> target must be a MythicMob)<br /><b>example:</b> - lastdamagecause{cause=PROJECTILE;damager=PLAYER;action=true}
 <br />
-* **\- mobsinradius{mobtypes=[single or array];a=[numeric];r=[numeric];action=[boolean]}**
-    + checks the amount of mobs in a given area around the caster/target/location
-    + **example:** - mobsinradius{mobtypes=InternalMobName1,InternalMobName2;a=5to10;r=20;action=TRUE}
->
-* **\- wgdenyspawnflag{types=[\[BukkitEntityType\]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html);action=[boolean]}**
-    + checks if the region has denied the spawning of defined entities(usually used in randomspawns)
-    + **example:** - wgdenyspawnflag{types=ZOMBIE,SKELETON;action=false}
->
-* **\- wgstateflag{flag=[\[WorldGuardFlag\]](http://wiki.sk89q.com/wiki/WorldGuard/Regions/Flags#Flag_List);action=[boolean]}**
-    + checks if the region has set the defined flag
-    + **example:** - wgstateflag{flag=mob-spawning;action=false}
+:<b>- mobsinradius{mobtypes=[single or array or ALL];a=[numeric];r=[numeric];action=[boolean]}</b>
+:::checks the amount of mobs in a given area around the caster/target/location<br /><b>example:</b> - mobsinradius{mobtypes=MythicMob1,MythicMob2;a=5to10;r=20;action=TRUE}
+<br />
+:<b>- wgdenyspawnflag{types=<a href="https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html">[BukkitEntityType]</a>;action=[boolean]}</b>
+:::checks if the region has denied the spawning of defined entities(usually used in randomspawns)<br /><b>example:</b> - wgdenyspawnflag{types=ZOMBIE,SKELETON;action=false}
+<br />
+:<b>- wgstateflag{flag=<a href="http://wiki.sk89q.com/wiki/WorldGuard/Regions/Flags#Flag_List">[WorldGuardFlag]</a>;action=[boolean]}</b>
+:::checks if the region has set the defined flag<br /><b>example:</b> - wgstateflag{flag=mob-spawning;action=false}
+----
 
-***
-
-### Compare Conditions:
+===Compare Conditions:===
 >
 * **\- attackable{cause=[\[BukkitEntityDamageEvent\]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html);action=[boolean]}**
     + checks if the target is attackable by the caster with this DamageEvent
