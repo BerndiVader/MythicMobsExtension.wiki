@@ -1,7 +1,7 @@
 Use the listed conditions the same way it is discribed on the <b><a href="http://mythicmobs.net/manual/doku.php/conditions/start#how_do_conditions_work">conditions manual of MythicMobs</a></b>
 
 ===General Conditions:===
-
+<br />
 ;- biomefix{b=[single or array];action=[boolean]}
 : checks the casters or targets biome
 : '''example:''' - biomefix{b=DESERT,PLAINS;action=true}
