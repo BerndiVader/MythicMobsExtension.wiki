@@ -2,53 +2,56 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 <br /><br />
 ===General Conditions:===
 
-:<b>- biomefix{b=[single/array];action=[boolean]}</b>
+:<b>- biomefix{b=[SINGLE/ARRAY];action=[BOOLEAN]}</b>
 :::checks the casters or targets biome<br /><b>example:</b> - biomefix{b=DESERT,PLAINS;action=true}
 <br />
-:<b>- factionsflag{flag=[single/array];action=[boolean]}</b>
+:<b>- facingdirection{direction=dir=d=facing=face=f=[CARDINAL-POINT];action=[BOOLEAN]}</b>
+:::checks if the target looks in a specific direction<br /><b>example:</b>  - facingdirection{f=SOUTH_WEST;action=true}
+<br />
+:<b>- factionsflag{flag=[SINGLE/ARRAY];action=[BOOLEAN]}</b>
 :::checks if the faction has a specific flag set or unset<br /><b>example:</b> - factionsflag{flag=firespread;action=false}
 <br />
-:<b>- hastarget{action=[boolean]}</b>
+:<b>- hastarget{action=[BOOLEAN]}</b>
 :::checks if the caster has a target<br /><b><i>NOTE:</i></b> *This only works on the caster, if you use it<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;in a TargetConditions it will throw an error!*<br /><b>example:</b> - hastarget{action=true}
 <br />
 :<b>- inmobarena</b>
 :::checks if the caster, target, or location is in a Mob Arena<br />Requires the <a href="https://www.spigotmc.org/resources/mobarena.34110/">MobArena Plugin</a>
 <br />
-:<b>- isstunned{action=[boolean]}</b>
+:<b>- isstunned{action=[BOOLEAN]}</b>
 :::checks if the caster or target is stunned<br />This works also as TargetConditions: keep in mind to set the right targeter.<br /><b>example:</b> - isstunned{action=true}
 <br />
-:<b>- lastdamagecause{cause=<a href="https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html">[BukkitDamageCause]</a>;damager=<a href="https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html">[BukkitEntityType]</a>;action=[boolean]}</b>
+:<b>- lastdamagecause{cause=<a href="https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html">[BukkitDamageCause]</a>;damager=<a href="https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html">[BukkitEntityType]</a>;action=[BOOLEAN]}</b>
 :::checks the last damage event on the caster or target<br />(<b>Note:</b> entity for check must be a MythicMob)<br /><b>example:</b> - lastdamagecause{cause=PROJECTILE;damager=PLAYER;action=true}
 <br />
-:<b>- mobsinradius{mobtypes=[single/array/ALL];a=[numeric];r=[numeric];action=[boolean]}</b>
+:<b>- mobsinradius{mobtypes=[SINGLE/ARRAY/ALL];a=[NUMERIC/NUMERIC-RANGE];r=[NUMERIC];action=[BOOLEAN]}</b>
 :::checks the amount of mobs in a given area around the caster/target/location<br /><b>example:</b> - mobsinradius{m=ALL;a=5to10;r=20;action=TRUE}
 <br />
-:<b>- wgdenyspawnflag{types=<a href="https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html">[BukkitEntityType]</a>;action=[boolean]}</b>
+:<b>- wgdenyspawnflag{types=<a href="https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html">[BukkitEntityType]</a>;action=[BOOLEAN]}</b>
 :::checks if the region has denied the spawning of defined entities(usually used in randomspawns)<br /><b>example:</b> - wgdenyspawnflag{types=ZOMBIE,SKELETON;action=false}
 <br />
-:<b>- wgstateflag{flag=<a href="http://wiki.sk89q.com/wiki/WorldGuard/Regions/Flags#Flag_List">[WorldGuardFlag]</a>;action=[boolean]}</b>
+:<b>- wgstateflag{flag=<a href="http://wiki.sk89q.com/wiki/WorldGuard/Regions/Flags#Flag_List">[WorldGuardFlag]</a>;action=[BOOLEAN]}</b>
 :::checks if the region has set the defined flag<br /><b>example:</b> - wgstateflag{flag=mob-spawning;action=false}
 ----
 <br />
 ===Compare Conditions:===
 
-:<b>- attackable{cause=<a href="https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html">[BukkitEntityDamageEvent]</a>;action=[boolean]}</b>
+:<b>- attackable{cause=<a href="https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html">[BukkitEntityDamageEvent]</a>;action=[BOOLEAN]}</b>
 :::checks if the target is attackable by the caster with this DamageEvent<br /><b>example:</b> - attackable{cause=PROJECTILE;action=false}
 <br />
-:<b>- behind{view=[angle_value];action=[boolean]}</b>
+:<b>- behind{view=[ANGLE_VALUE];action=[BOOLEAN]}</b>
 :::checks if the caster is behind of its target<br /><b>example:</b> - behind
 <br />
-:<b>- damageable{cause=<a href="https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html)">[BukkitEntityDamageEvent]</a>;action=[boolean]}</b>
+:<b>- damageable{cause=<a href="https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html)">[BukkitEntityDamageEvent]</a>;action=[BOOLEAN]}</b>
 :::checks if the target is damageable with this DamageEvent<br /><b>example:</b> - damageable{cause=PROJECTILE;action=true}
 <br />
-:<b>- hasmeta{meta="tag=[tagname];value=[metavalue];type=[boolean/numeric/string]";compareself=[boolean];action=[boolean]}</b>
+:<b>- hasmeta{meta="tag=[TAGNAME];value=[TAGVALUE];type=[BOOLEAN/NUMERIC/STRING]";compareself=[BOOLEAN];action=[BOOLEAN]}</b>
 :::compares the meta of 2 entities, can also used on caster itself<br /><b>example:</b> - hasmeta{meta="tag=lastdamagedentity;value=&lt;target.uuid&gt;;<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;type=STRING";cs=true;action=true}
 <br />
-:<b>- infront{view=[angle_value];action=[boolean]}</b>
+:<b>- infront{view=[ANGLE-VALUE];action=[BOOLEAN]}</b>
 :::checks if the caster is infront of its target<br /><b>example:</b> - infront
 <br />
-:<b>- parsedstance{s="&lt;variable&gt;";cs=[boolean];action=[boolean]}</b>
-:::this condition can check if a variable is set as a stance<br />usefull with parsedstance mechanic<br />(<b>NOTE:</b> if cs is set to true it will always check the caster)<br /><b>example:</b> - parsedstance{s="<target.uuid>";cs=true;action=true}
+:<b>- parsedstance{s="&lt;variable&gt;";cs=[BOOLEAN];action=[BOOLEAN]}</b>
+:::this condition can check if a variable is set as a stance<br />usefull with parsedstance mechanic<br />(<b>NOTE:</b> if cs is set to true it will always check the caster)<br /><b>example:</b> - parsedstance{s="&lt;target.uuid&gt;";cs=true;action=true}
 <br />
-:<b>- vdistance{d=[numeric];action=[boolean]}</b>
+:<b>- vdistance{d=[NUMERIC];action=[BOOLEAN]}</b>
 :::checks the height between target and caster<br /><b>example:</b> - vdistance{d=2to3;action=true}
