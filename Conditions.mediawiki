@@ -53,6 +53,9 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 :<b>- infront{view=[ANGLE-VALUE];action=[BOOLEAN]}</b>
 :::checks if the caster is infront of its target<br /><b>example:</b> - infront{view=10;action=false}
 <br />
+:<b>- lookatme{fov=[DOUBLE];yo=[DOUBLE];debug=[BOOLEAN]}</b>
+:::checks if the target is looking at the caster<br />the example uses the default values that are fine for almost any entity<br /><b>example:</b> - lookatme{fov=1.999;yo=-0.4}
+<br />
 :<b>- ownsitem{list="where=[ANY/HAND/ARMOR/INVENTORY]";material=[ANY/MATERIALTYPE];amount=[VALUE/VALUE-RANGE];lore=[LORETEXT]";action=[BOOLEAN]}</b>
 :::checks one or multiple slots (seperated by && for AND or || for OR)<br />of the target if it has an item or material<br /><b>example:</b> - ownsitem{list="where=HAND;material=DIAMOND_SWORD;amount=1 && where=INVENTORY;material=DIAMOND_SWORD;amount=1to2";action=true}
 <br />
@@ -61,6 +64,9 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 <br />
 :<b>- parsedstance{s="&lt;variable&gt;";cs=[BOOLEAN];action=[BOOLEAN]}</b>
 :::this condition can check if a variable is set as a stance<br />usefull with parsedstance mechanic<br />(<b>NOTE:</b> if cs is set to true it will always check the caster)<br /><b>example:</b> - parsedstance{s="&lt;target.uuid&gt;";cs=true;action=true}
+<br />
+:<b>- relativedirection{angle=[VALUE/VALUE-RANGE];action=[BOOLEAN]}</b>
+:::checks the direction to the target from the caster<br /><b>example:</b> - relativedirection{angle=90;action=false}
 <br />
 :<b>- vdistance{d=[NUMERIC];action=[BOOLEAN]}</b>
 :::checks the height between target and caster<br /><b>example:</b> - vdistance{d=2to3;action=true}
