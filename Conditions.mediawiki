@@ -5,7 +5,7 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 :<b>- biomefix{b=[SINGLE/ARRAY];action=[BOOLEAN]}</b>
 :::checks the casters or targets biome<br /><b>example:</b> - biomefix{b=DESERT,PLAINS;action=true}
 <br />
-:<b>- facingdirection{direction=dir=d=facing=face=f=[CARDINAL-POINT];action=[BOOLEAN]}</b>
+:<b>- facingdirection{f=[CARDINAL-POINT];action=[BOOLEAN]}</b>
 :::checks if the target looks in a specific direction<br /><b>example:</b>  - facingdirection{f=SOUTH_WEST;action=true}
 <br />
 :<b>- factionsflag{flag=[SINGLE/ARRAY];action=[BOOLEAN]}</b>
