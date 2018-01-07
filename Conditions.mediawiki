@@ -47,5 +47,8 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 :<b>- infront{view=[angle_value];action=[boolean]}</b>
 :::checks if the caster is infront of its target<br /><b>example:</b> - infront
 <br />
+:<b>- parsedstance{s="&lt;variable&gt;";cs=[boolean];action=[boolean]}</b>
+:::this condition can check if a variable is set as a stance<br />usefull with parsedstance mechanic<br />(<b>NOTE:</b> if cs is set to true it will always check the caster)<br /><b>example:</b> - parsedstance{s="<target.uuid>";cs=true;action=true}
+<br />
 :<b>- vdistance{d=[numeric];action=[boolean]}</b>
 :::checks the height between target and caster<br /><b>example:</b> - vdistance{d=2to3;action=true}
