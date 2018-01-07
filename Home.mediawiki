@@ -4,7 +4,7 @@ This plugin provides some useful additions to <b><a href="http://www.mythicmobs.
 It requires MythicMobs 4.1 and Spigot 1.10.2 or higher.
 
 This wiki wont teach you the basic knowledge of how to use MythicMobs,<br />
-go to the documentation of MythicMobs, to learn how to do it.
+go to the <a href="http://mythicmobs.net/manual/doku.php/start">documentation of MythicMobs</a>, to learn how to do it.
 ----
 
 ===Conditions===
