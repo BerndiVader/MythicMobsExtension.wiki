@@ -17,6 +17,9 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 :<b>- inmobarena</b>
 :::checks if the caster, target, or location is in a Mob Arena<br />Requires the <a href="https://www.spigotmc.org/resources/mobarena.34110/">MobArena Plugin</a>
 <br />
+:<b>- inmotion{action=[BOOLEAN]}</b>
+:::checks if the target is in motion<br />wont work on non-living entities or players<br /><b>example:</b> - inmotion{action=true}
+<br />
 :<b>- isstunned{action=[BOOLEAN]}</b>
 :::checks if the caster or target is stunned<br />This works also as TargetConditions: keep in mind to set the right targeter.<br /><b>example:</b> - isstunned{action=true}
 <br />
@@ -39,7 +42,7 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 :::checks if the target is attackable by the caster with this DamageEvent<br /><b>example:</b> - attackable{cause=PROJECTILE;action=false}
 <br />
 :<b>- behind{view=[ANGLE_VALUE];action=[BOOLEAN]}</b>
-:::checks if the caster is behind of its target<br /><b>example:</b> - behind
+:::checks if the caster is behind of its target<br /><b>example:</b> - behind{view=90;action=true}
 <br />
 :<b>- damageable{cause=<a href="https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html)">[BukkitEntityDamageEvent]</a>;action=[BOOLEAN]}</b>
 :::checks if the target is damageable with this DamageEvent<br /><b>example:</b> - damageable{cause=PROJECTILE;action=true}
@@ -48,7 +51,13 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 :::compares the meta of 2 entities, can also used on caster itself<br /><b>example:</b> - hasmeta{meta="tag=lastdamagedentity;value=&lt;target.uuid&gt;;<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;type=STRING";cs=true;action=true}
 <br />
 :<b>- infront{view=[ANGLE-VALUE];action=[BOOLEAN]}</b>
-:::checks if the caster is infront of its target<br /><b>example:</b> - infront
+:::checks if the caster is infront of its target<br /><b>example:</b> - infront{view=10;action=false}
+<br />
+:<b>- ownsitem{list="where=[ANY/HAND/ARMOR/INVENTORY]";material=[ANY/MATERIALTYPE];amount=[VALUE/VALUE-RANGE];lore=[LORETEXT]";action=[BOOLEAN]}</b>
+:::checks one or multiple slots (seperated by && for AND or || for OR)<br />of the target if it has an item or material<br /><b>example:</b> - ownsitem{list="where=HAND;material=DIAMOND_SWORD;amount=1 && where=INVENTORY;material=DIAMOND_SWORD;amount=1to2";action=true}
+<br />
+:<b>- ownsitemsimple{where=[ANY/HAND/ARMOR/INVENTORY];material=[ANY/MATERIALTYPE];amount=[VALUE/VALUE-RANGE];lore=[LORETEXT];action=[BOOLEAN]}</b>
+:::same as ownsitem but can only check 1 slot<br /><b>example:</b> - ownsitemsimple{where=HAND;material=DIAMOND_SWORD;amount=1;action=true}
 <br />
 :<b>- parsedstance{s="&lt;variable&gt;";cs=[BOOLEAN];action=[BOOLEAN]}</b>
 :::this condition can check if a variable is set as a stance<br />usefull with parsedstance mechanic<br />(<b>NOTE:</b> if cs is set to true it will always check the caster)<br /><b>example:</b> - parsedstance{s="&lt;target.uuid&gt;";cs=true;action=true}
