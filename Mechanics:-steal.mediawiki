@@ -16,7 +16,7 @@ In addition use the <b><a href="https://github.com/BerndiVader/mmCustomSkills26/
         <tr>
           <td>items</td>
           <td>i</td>
-          <td>item name and amount, can also be a list<br />seperated with a comma<br />use ANY for 1 random item the target have in his inventory</td>
+          <td>item name and amount, can also be a list<br />seperated with a comma<br />use ANY for 1 item the target have in his inventory</td>
           <td></td>
         </tr>
         <tr>
