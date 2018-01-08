@@ -38,4 +38,4 @@ In addition use the <b><a href="https://github.com/BerndiVader/mmCustomSkills26/
 <pre>- steal{items=DIAMOND_SWORD:1} @Target</pre>
 ''Steals a diamond sword if the target have 1 in his inventory.''<br /><br />
 <pre>- steal{items=DIAMOND_SWORD:1,MELON_SEEDS:5,STONE:64;ok=success;fail=failure} @Target</pre>
-''Steals 1 of the 3 items if the target have it in his inventory and sends customized ok and fail signals at the caster''
+''Steals 1 of the 3 items if the target have it in his inventory and sends customized ok and fail signal at the caster''
