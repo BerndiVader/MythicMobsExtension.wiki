@@ -59,6 +59,9 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 :<b>- behind{view=[ANGLE_VALUE];action=[BOOLEAN]}</b>
 :::checks if the caster is behind of its target<br /><b>example:</b> - behind{view=90;action=true}
 <br />
+:<b>- crouching{action=[BOOLEAN]}</b>
+:::checks if the targeted player is crouching<br /><b>example:</b> - crouching{action=true}
+<br />
 :<b>- damageable{cause=<a href="https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html)">[BukkitEntityDamageEvent]</a>;action=[BOOLEAN]}</b>
 :::checks if the target is damageable with this DamageEvent<br /><b>example:</b> - damageable{cause=PROJECTILE;action=true}
 <br />
@@ -71,20 +74,29 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 :<b>- infront{view=[ANGLE-VALUE];action=[BOOLEAN]}</b>
 :::checks if the caster is infront of its target<br /><b>example:</b> - infront{view=10;action=false}
 <br />
-:<b>- isgoggling{action=[boolean]}</b>
+:<b>- insolidblock{action=[BOOLEAN]}</b>
+:::checks if the targeted entity or location is in a solid block<br /><b>example:</b> - insolidblock{action=true}
+<br />
+:<b>- isgoggling{action=[BOOLEAN]}</b>
 :::checks if the player is looking at something<br /><b>example:</b> - isgoggling{action=true}
 <br />
 :<b>- ispresent{action=[BOOLEAN]}</b>
 :::checks if an entity is present<br /><b>example:</b> - ispresent{action=true}
 <br />
-:<b>- isspinning{action=[boolean]}</b>
+:<b>- isspinning{action=[BOOLEAN]}</b>
 :::checks if the player is spinning<br />use with the playerspin mechanic<br /><b>example:</b> - isspinning{action=true}
+<br />
+:<b>- jumping{action=[BOOLEAN]}</b>
+:::checks if the targeted entity is jumping<br /><b>example:</b> - jumping{action=true}
 <br />
 :<b>- leir{types=[SINGLE/ARRAY/ALL];amount=[VALUE/VALUE-RANGE];radius=[VALUE];action=[boolean]}</b>
 :::checks for the living entities in the given range<br /><b>example:</b> - leir{types=ZOMBIE,SQUID;amount=2;radius=15;action=true}
 <br />
 :<b>- lookatme{fov=[DOUBLE];yo=[DOUBLE];debug=[BOOLEAN]}</b>
 :::checks if the target is looking at the caster<br />the example uses the default values that are fine for almost any entity<br />with debug set to true you will get a console output with the fov and yo<br /><b>example:</b> - lookatme{fov=1.999;yo=-0.4}
+<br />
+:<b>- onsolidblock{action=[BOOLEAN]}</b>
+:::checks if the targeted entity or location is on a solid block<br /><b>example:</b> - onsolidblock{action=true}
 <br />
 :<b>- ownsitem{list="where=[ANY/HAND/ARMOR/INVENTORY]";material=[ANY/MATERIALTYPE];amount=[VALUE/VALUE-RANGE];lore=[LORETEXT]";action=[BOOLEAN]}</b>
 :::checks one or multiple slots (seperated by && for AND or || for OR)<br />of the target if it has an item or material<br /><b>example:</b> - ownsitem{list="where=HAND;material=DIAMOND_SWORD;amount=1 && where=INVENTORY;material=DIAMOND_SWORD;amount=1to2";action=true}
@@ -107,8 +119,20 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 :<b>- relativedirection{angle=[VALUE/VALUE-RANGE];action=[BOOLEAN]}</b>
 :::checks the direction to the target from the caster<br /><b>example:</b> - relativedirection{angle=90;action=false}
 <br />
+:<b>- running{action=[BOOLEAN]}</b>
+:::checks if the targeted player is running/sprinting<br /><b>example:</b> - running{action=true}
+<br />
 :<b>- samefaction{faction=[STRING/ARRAY];action=[BOOLEAN]}</b>
 :::checks if the caster and target are in the same faction or one of the factions<br /><b><i>NOTE:</i></b> only works on a MythicMob<br /><b>example:</b> - samefaction{faction=MyFaction;action=true}
+<br />
+:<b>- samespawner{action=[BOOLEAN]}</b>
+:::checkes if the target MythicMob comes from the same spawner as the caster<br /><b>example:</b> - samespawner{action=true}
+<br />
+:<b>- sameworld{action=[BOOLEAN]}</b>
+:::checks if the caster and targeted entity or location are in the same world<br /><b>example:</b> - sameworld{action=true}
+<br />
+:<b>- sleeping{action=[boolean]}</b>
+:::checks if the targeted player is sleeping<br /><b>example:</b> - sleeping{action=true}
 <br />
 :<b>- vdistance{d=[NUMERIC];action=[BOOLEAN]}</b>
 :::checks the height between target and caster<br /><b>example:</b> - vdistance{d=2to3;action=true}
