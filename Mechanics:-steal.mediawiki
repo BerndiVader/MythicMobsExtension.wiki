@@ -16,7 +16,7 @@ In addition use the <b><a href="https://github.com/BerndiVader/mmCustomSkills26/
         <tr>
           <td>items</td>
           <td>i</td>
-          <td>item name and amount, can also be a list</td>
+          <td>item name and amount, can also be a list<br />seperated with a comma</td>
           <td></td>
         </tr>
         <tr>
