@@ -54,7 +54,7 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 :::checks if the caster is infront of its target<br /><b>example:</b> - infront{view=10;action=false}
 <br />
 :<b>- lookatme{fov=[DOUBLE];yo=[DOUBLE];debug=[BOOLEAN]}</b>
-:::checks if the target is looking at the caster<br />the example uses the default values that are fine for almost any entity<br /><b>example:</b> - lookatme{fov=1.999;yo=-0.4}
+:::checks if the target is looking at the caster<br />the example uses the default values that are fine for almost any entity<br /><br />with debug set to true you will get a console output with the fov and yo<b>example:</b> - lookatme{fov=1.999;yo=-0.4}
 <br />
 :<b>- ownsitem{list="where=[ANY/HAND/ARMOR/INVENTORY]";material=[ANY/MATERIALTYPE];amount=[VALUE/VALUE-RANGE];lore=[LORETEXT]";action=[BOOLEAN]}</b>
 :::checks one or multiple slots (seperated by && for AND or || for OR)<br />of the target if it has an item or material<br /><b>example:</b> - ownsitem{list="where=HAND;material=DIAMOND_SWORD;amount=1 && where=INVENTORY;material=DIAMOND_SWORD;amount=1to2";action=true}
