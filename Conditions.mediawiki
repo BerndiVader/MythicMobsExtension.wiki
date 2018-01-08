@@ -6,10 +6,13 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 :::checks the casters or targets biome<br /><b>example:</b> - biomefix{b=DESERT,PLAINS;action=true}
 <br />
 :<b>- facingdirection{d=[CARDINAL-POINT];action=[BOOLEAN]}</b>
-:::checks if the target looks in a specific direction<br /><b>example:</b>  - facingdirection{f=SOUTH_WEST;action=true}
+:::checks if the target looks in a specific direction<br /><b>example:</b> - facingdirection{f=SOUTH_WEST;action=true}
 <br />
 :<b>- factionsflag{flag=[SINGLE/ARRAY];action=[BOOLEAN]}</b>
 :::checks if the faction has a specific flag set or unset<br /><b>example:</b> - factionsflag{flag=firespread;action=false}
+<br />
+:<b>- hasspawner{names=[SINGLE/ARRAY/ANY];action=[BOOLEAN]}</b>
+::: checks if the MythicMob comes from that spawner<br /><b>example:</b> - hasspawner{names=MySpawner;action=true}
 <br />
 :<b>- hastarget{action=[BOOLEAN]}</b>
 :::checks if the caster has a target<br /><b><i>NOTE:</i></b> *This only works on the caster, if you use it<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;in a TargetConditions it will throw an error!*<br /><b>example:</b> - hastarget{action=true}
@@ -23,8 +26,14 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 :<b>- inmotion{action=[BOOLEAN]}</b>
 :::checks if the target is in motion<br />wont work on non-living entities or players<br /><b>example:</b> - inmotion{action=true}
 <br />
+:<b>- isburning{range=[VALUE];action=[BOOLEAN]}</b>
+:::checks if the targeted entity is burning<br />when a range is provided checks if the amount of ticks provided matches with FIRE_TICKS<b>example:</b> - isburning{action=true}
+<br />
 :<b>- isstunned{action=[BOOLEAN]}</b>
-:::checks if the caster or target is stunned<br />This works also as TargetConditions: keep in mind to set the right targeter.<br /><b>example:</b> - isstunned{action=true}
+:::checks if the caster or target is stunned<br />This works also as TargetConditions: keep in mind to set the right targeter<br /><b>example:</b> - isstunned{action=true}
+<br />
+:<b>- isvehicle{action=[BOOLEAN]}</b>
+:::checks if the target is riding something<br /><b>example:</b> - isvehicle{action=true}
 <br />
 :<b>- lastdamagecause{cause=<a href="https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html">[BukkitDamageCause]</a>;damager=<a href="https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html">[BukkitEntityType]</a>;action=[BOOLEAN]}</b>
 :::checks the last damage event on the caster or target<br /><b><i>Note:</i></b> entity for check must be a MythicMob<br /><b>example:</b> - lastdamagecause{cause=PROJECTILE;damager=PLAYER;action=true}
@@ -61,6 +70,15 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 <br />
 :<b>- infront{view=[ANGLE-VALUE];action=[BOOLEAN]}</b>
 :::checks if the caster is infront of its target<br /><b>example:</b> - infront{view=10;action=false}
+<br />
+:<b>- isgoggling{action=[boolean]}</b>
+:::checks if the player is looking at something<br /><b>example:</b> - isgoggling{action=true}
+<br />
+:<b>- ispresent{action=[BOOLEAN]}</b>
+:::checks if an entity is present<br /><b>example:</b> - ispresent{action=true}
+<br />
+:<b>- isspinning{action=[boolean]}</b>
+:::checks if the player is spinning<br />use with the playerspin mechanic<br /><b>example:</b> - isspinning{action=true}
 <br />
 :<b>- leir{types=[SINGLE/ARRAY/ALL];amount=[VALUE/VALUE-RANGE];radius=[VALUE];action=[boolean]}</b>
 :::checks for the living entities in the given range<br /><b>example:</b> - leir{types=ZOMBIE,SQUID;amount=2;radius=15;action=true}
