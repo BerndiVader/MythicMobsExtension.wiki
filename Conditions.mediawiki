@@ -70,7 +70,8 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 <br />
 :<b>- parsedstance{s="&lt;variable&gt;";cs=[BOOLEAN];action=[BOOLEAN]}</b>
 :::this condition can check if a variable is set as a stance<br />usefull with parsedstance mechanic<br />(<b>NOTE:</b> if cs is set to true it will always check the caster)<br /><b>example:</b> - parsedstance{s="&lt;target.uuid&gt;";cs=true;action=true}
-- playertime{time=[VALUE/VALUE-RANGE];action=[boolean]}
+<br />
+:<b>- playertime{time=[VALUE/VALUE-RANGE];action=[boolean]}</b>
 :::checks the targeted player's time only<br />use it with playertime mechanic<br /><b>example:</b> - playertime{time=0to12000;action=true}
 <br />
 :<b>- playerweather{weather=[WEATHERTYPE];action=[boolean]}</b>
