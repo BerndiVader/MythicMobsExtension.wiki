@@ -53,11 +53,17 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 :<b>- damageable{cause=<a href="https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html)">[BukkitEntityDamageEvent]</a>;action=[BOOLEAN]}</b>
 :::checks if the target is damageable with this DamageEvent<br /><b>example:</b> - damageable{cause=PROJECTILE;action=true}
 <br />
+:<b>- eir{types=[SINGLE/ARRAY/ALL];amount=[VALUE/VALUE-RANGE];radius=[VALUE];action=[boolean]}</b>
+:::checks if the entities are in the given range<br /><b>example:</b> - eir{types=ARMOR_STAND;amount=1;radius=5;action=true}
+<br />
 :<b>- hasmeta{meta="tag=[TAGNAME];value=[TAGVALUE];type=[BOOLEAN/NUMERIC/STRING]";compareself=[BOOLEAN];action=[BOOLEAN]}</b>
 :::compares the meta of 2 entities, can also used on caster itself<br /><b>example:</b> - hasmeta{meta="tag=lastdamagedentity;value=&lt;target.uuid&gt;;<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;type=STRING";cs=true;action=true}
 <br />
 :<b>- infront{view=[ANGLE-VALUE];action=[BOOLEAN]}</b>
 :::checks if the caster is infront of its target<br /><b>example:</b> - infront{view=10;action=false}
+<br />
+:<b>- leir{types=[SINGLE/ARRAY/ALL];amount=[VALUE/VALUE-RANGE];radius=[VALUE];action=[boolean]}</b>
+:::checks for the living entities in the given range<br /><b>example:</b> - leir{types=ZOMBIE,SQUID;amount=2;radius=15;action=true}
 <br />
 :<b>- lookatme{fov=[DOUBLE];yo=[DOUBLE];debug=[BOOLEAN]}</b>
 :::checks if the target is looking at the caster<br />the example uses the default values that are fine for almost any entity<br />with debug set to true you will get a console output with the fov and yo<br /><b>example:</b> - lookatme{fov=1.999;yo=-0.4}
@@ -70,6 +76,9 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 <br />
 :<b>- parsedstance{s="&lt;variable&gt;";cs=[BOOLEAN];action=[BOOLEAN]}</b>
 :::this condition can check if a variable is set as a stance<br />usefull with parsedstance mechanic<br />(<b>NOTE:</b> if cs is set to true it will always check the caster)<br /><b>example:</b> - parsedstance{s="&lt;target.uuid&gt;";cs=true;action=true}
+<br />
+:<b>- pir{amount=[VALUE/VALUE-RANGE];radius=[VALUE];action=[boolean]}</b>
+:::checks if the amount of players are in the given range<br /><b>example:</b> - pir{amount=5;radius=10;action=true}
 <br />
 :<b>- playertime{time=[VALUE/VALUE-RANGE];action=[boolean]}</b>
 :::checks the targeted player's time only<br />use it with playertime mechanic<br /><b>example:</b> - playertime{time=0to12000;action=true}
