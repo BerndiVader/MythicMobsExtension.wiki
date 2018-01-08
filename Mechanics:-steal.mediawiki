@@ -35,5 +35,7 @@ In addition use the <b><a href="https://github.com/BerndiVader/mmCustomSkills26/
 </table>
 ----
 ==== Example ====
-<pre>- steal{items=diamond_sword:1} @Target</pre>
-''Steals a diamond sword if the target has 1 in his inventory.''<br />
+<pre>- steal{items=DIAMOND_SWORD:1} @Target</pre>
+''Steals a diamond sword if the target have 1 in his inventory.''<br />
+<pre>- steal{items=DIAMOND_SWORD:1,MELON_SEEDS:5,STONE:64;ok=success;fail=failure} @Target</pre>
+''Steals multiple items if the target have them in his inventory and sends customized ok and fail signals''<br />
