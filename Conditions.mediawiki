@@ -14,6 +14,9 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 :<b>- hastarget{action=[BOOLEAN]}</b>
 :::checks if the caster has a target<br /><b><i>NOTE:</i></b> *This only works on the caster, if you use it<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;in a TargetConditions it will throw an error!*<br /><b>example:</b> - hastarget{action=true}
 <br />
+:<b>- infaction{faction=[STRING/ARRAY];action=[BOOLEAN]}</b>
+:::checks if the caster is in the faction or one of the factions<br /><b><i>NOTE:</i></b> only works on a MythicMob<br /><b>example:</b> - infaction{faction=MyFaction;action=true}
+<br />
 :<b>- inmobarena</b>
 :::checks if the caster, target, or location is in a Mob Arena<br />Requires the <a href="https://www.spigotmc.org/resources/mobarena.34110/">MobArena Plugin</a>
 <br />
@@ -28,6 +31,9 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 <br />
 :<b>- mobsinradius{mobtypes=[SINGLE/ARRAY/ALL];a=[NUMERIC/NUMERIC-RANGE];r=[NUMERIC];action=[BOOLEAN]}</b>
 :::checks the amount of mobs in a given area around the caster/target/location<br /><b>example:</b> - mobsinradius{m=ALL;a=5to10;r=20;action=TRUE}
+<br />
+:<b>- owneralive{action=[boolean]}</b>
+:::checks if the owner is online, alive or in the same world<br /><b>example:</b> - owneralive{action=true}
 <br />
 :<b>- wgdenyspawnflag{types=<a href="https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html">[BukkitEntityType]</a>;action=[BOOLEAN]}</b>
 :::checks if the region has denied the spawning of defined entities(usually used in randomspawns)<br /><b>example:</b> - wgdenyspawnflag{types=ZOMBIE,SKELETON;action=false}
@@ -54,7 +60,7 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 :::checks if the caster is infront of its target<br /><b>example:</b> - infront{view=10;action=false}
 <br />
 :<b>- lookatme{fov=[DOUBLE];yo=[DOUBLE];debug=[BOOLEAN]}</b>
-:::checks if the target is looking at the caster<br />the example uses the default values that are fine for almost any entity<br /><br />with debug set to true you will get a console output with the fov and yo<b>example:</b> - lookatme{fov=1.999;yo=-0.4}
+:::checks if the target is looking at the caster<br />the example uses the default values that are fine for almost any entity<br />with debug set to true you will get a console output with the fov and yo<br /><b>example:</b> - lookatme{fov=1.999;yo=-0.4}
 <br />
 :<b>- ownsitem{list="where=[ANY/HAND/ARMOR/INVENTORY]";material=[ANY/MATERIALTYPE];amount=[VALUE/VALUE-RANGE];lore=[LORETEXT]";action=[BOOLEAN]}</b>
 :::checks one or multiple slots (seperated by && for AND or || for OR)<br />of the target if it has an item or material<br /><b>example:</b> - ownsitem{list="where=HAND;material=DIAMOND_SWORD;amount=1 && where=INVENTORY;material=DIAMOND_SWORD;amount=1to2";action=true}
@@ -64,9 +70,17 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 <br />
 :<b>- parsedstance{s="&lt;variable&gt;";cs=[BOOLEAN];action=[BOOLEAN]}</b>
 :::this condition can check if a variable is set as a stance<br />usefull with parsedstance mechanic<br />(<b>NOTE:</b> if cs is set to true it will always check the caster)<br /><b>example:</b> - parsedstance{s="&lt;target.uuid&gt;";cs=true;action=true}
+- playertime{time=[VALUE/VALUE-RANGE];action=[boolean]}
+:::checks the targeted player's time only<br />use it with playertime mechanic<br /><b>example:</b> - playertime{time=0to12000;action=true}
+<br />
+:<b>- playerweather{weather=[WEATHERTYPE];action=[boolean]}</b>
+:::checks the targeted player's weather only<br />use it with playerweather mechanic<br /><b>example:</b> - playerweather{weather=CLEAR;action=true}
 <br />
 :<b>- relativedirection{angle=[VALUE/VALUE-RANGE];action=[BOOLEAN]}</b>
 :::checks the direction to the target from the caster<br /><b>example:</b> - relativedirection{angle=90;action=false}
+<br />
+:<b>- samefaction{faction=[STRING/ARRAY];action=[BOOLEAN]}</b>
+:::checks if the caster and target are in the same faction or one of the factions<br /><b><i>NOTE:</i></b> only works on a MythicMob<br /><b>example:</b> - samefaction{faction=MyFaction;action=true}
 <br />
 :<b>- vdistance{d=[NUMERIC];action=[BOOLEAN]}</b>
 :::checks the height between target and caster<br /><b>example:</b> - vdistance{d=2to3;action=true}
