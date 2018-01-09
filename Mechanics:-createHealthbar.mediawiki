@@ -35,13 +35,13 @@ Useful in creative boss fights or a spawn area that auto-debuffs players from ne
         <tr>
           <td>ignoreyaw</td>
           <td>iy</td>
-          <td>ignores the looking direction of the MythicMob usefull for side and forward offset</td>
+          <td>ignores the looking direction of the MythicMob, usefull for side and forward offset</td>
           <td>0</td>
         </tr>
         <tr>
           <td>counter</td>
           <td>c</td>
-          <td>time till display hides use -1 for no timer</td>
+          <td>time till display hides, use -1 for no timer</td>
           <td>200</td>
         </tr>
         <tr>
