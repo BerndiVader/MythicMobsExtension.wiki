@@ -173,7 +173,7 @@ Here you will find all skills categorized, listed, and described in detail each 
 ----
 <br />
 === HolographicDisplay Mechanics ===
-
+requires <b><a href="https://dev.bukkit.org/projects/holographic-displays">HolographicDisplay</a></b> Plugin to work
 <table>
     <thead>
         <tr>
