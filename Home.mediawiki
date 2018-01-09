@@ -190,16 +190,16 @@ List of available mechanics:<br />
           <td>setRotation</td>
         </tr>
         <tr>
+          <td>setTarget</td>
           <td>setThreatTarget</td>
           <td>speechBubble</td>
           <td>steal</td>
-          <td>storeCooldown</td>
         </tr>
         <tr>
+          <td>storeCooldown</td>
           <td>stun</td>
           <td>swap</td>
           <td>unEquip</td>
-          <td></td>
         </tr>
     </tbody>
 </table>
