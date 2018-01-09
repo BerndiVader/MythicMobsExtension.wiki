@@ -20,7 +20,7 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 :<b>- getbowtension{range=[VALUE/VALUE-RANGE];debug=[BOOLEAN];action=[BOOLEAN]}</b>
 :::checks the current bow tension<br /><b>example:</b> - getbowtension{range=1;action=true}
 <br />
-:<b>- getindicator{value=[VALUE/VALUE-RANGE];action=[BOOLEAN]}
+:<b>- getindicator{value=[VALUE/VALUE-RANGE];action=[BOOLEAN]}</b>
 :::checks the attack indicator of a player<br />0 = no indicator, 1 = full indicator<br /><b>example:</b> - getindicator{value=<0.51;action=true}
 <br />
 :<b>- hasspawner{names=[SINGLE/ARRAY/ANY];action=[BOOLEAN]}</b>
