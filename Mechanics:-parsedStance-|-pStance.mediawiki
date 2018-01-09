@@ -1,1 +1,57 @@
-dsf
+Use this mechanic to set a variable as a stance on the caster.
+
+=== Attributes ===
+<table>
+    <thead>
+        <tr>
+          <th>Attribute</th>
+          <th>Aliases</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td>stance</td>
+          <td>s</td>
+          <td>variable to parse between 2 "</td>
+          <td></td>
+        </tr>
+    </tbody>
+</table>
+
+===Special Variables===
+<table>
+    <thead>
+        <tr>
+          <th>Variable</th>
+          <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td>&lt;target.l.x/y/z&gt;</td>
+          <td>parses the block position when used with a location targeter</td>
+        </tr>
+        <tr>
+          <td>&lt;target.l.dx/dy/dz&gt;</td>
+          <td>parses the position as double when used with a location targeter</td>
+        </tr>
+        <tr>
+          <td>&lt;target.meta.*&gt;</td>
+          <td>where * is the name of the metatag, if used with a location targeter the block metatags are used</td>
+        </tr>
+        <tr>
+          <td>&lt;mob.meta.*&gt;</td>
+          <td>where * is the name of the metatag, &lt;mob.meta.trigger.uuid&gt; returns the value stored in casters triggers uuid tag if there is one</td>
+        </tr>
+    </tbody>
+</table>
+----
+==== Example ====
+<pre>- parsedstance{s="<trigger.uuid>"} @Self</pre>
+''Parses the trigger UUID as stance.''  
+<br />
+<br />
+<pre>- pstance{s="<target.l.dx>,<target.l.dy>,<target.l.dz>,<target.l.w>"} @TargetLocation</pre>
+''Would parse a stance somewhat like this: 89.3290,65.0000,-1076.8345,world''
