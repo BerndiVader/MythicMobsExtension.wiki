@@ -169,3 +169,42 @@ Here you will find all skills categorized, listed, and described in detail each 
         </tr>
     </tbody>
 </table>
+
+----
+<br />
+=== HolographicDisplay Mechanics ===
+
+<table>
+    <thead>
+        <tr>
+          <th>Skill</th>
+          <th>Discription</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td><b>createHealthbar</b></td>
+          <td><i>creates a healthbar at the caster MythicMob</i></td>
+        </tr>
+        <tr>
+          <td><b>changeHealthbar</b></td>
+          <td><i>changes the once created healthbar</i></td>
+        </tr>
+        <tr>
+          <td><b>speechBubble</b></td>
+          <td><i>creates a speechbubble like display at the caster MythicMob</i></td>
+        </tr>
+        <tr>
+          <td><b>modifyBubble</b></td>
+          <td><i>modifies an existing speechbubble</i></td>
+        </tr>
+        <tr>
+          <td><b>lineBubble</b></td>
+          <td><i>adds/removes/changes a line in an existing speechbubble</i></td>
+        </tr>
+        <tr>
+          <td><b>removeBubble</b></td>
+          <td><i>removes an existing speechbubble</i></td>
+        </tr>
+    </tbody>
+</table>
