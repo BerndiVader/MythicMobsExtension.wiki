@@ -113,6 +113,10 @@ Here you will find all skills categorized, listed, and described in detail each 
           <td><i>drops a MythicMobs item or droptable at the target</i></td>
         </tr>
         <tr>
+          <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-parsedStance-%7C-pStance">parsedStance | pStance</a></b></td>
+          <td><i>sets a variable as a stance</i></td>
+        </tr>
+        <tr>
           <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-setMeta">setMeta</a></b></td>
           <td><i>sets a meta on the entity</i></td>
         </tr>
