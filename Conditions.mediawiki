@@ -44,6 +44,9 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 :<b>- owneralive{action=[boolean]}</b>
 :::checks if the owner is online, alive or in the same world<br /><b>example:</b> - owneralive{action=true}
 <br />
+:<b>- testfor{vc="<a href="https://www.digminecraft.com/game_commands/testfor_command.php">[valid_testfor_stuff]</a>";action=[BOOLEAN]}</b>
+:::checks the caster or target with valid testfor stuff<br /><b>example:</b> - testfor{vc="XpLevel:20";action=true}
+<br />
 :<b>- wgdenyspawnflag{types=<a href="https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html">[BukkitEntityType]</a>;action=[BOOLEAN]}</b>
 :::checks if the region has denied the spawning of defined entities(usually used in randomspawns)<br /><b>example:</b> - wgdenyspawnflag{types=ZOMBIE,SKELETON;action=false}
 <br />
