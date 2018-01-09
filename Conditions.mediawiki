@@ -5,11 +5,23 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 :<b>- biomefix{b=[SINGLE/ARRAY];action=[BOOLEAN]}</b>
 :::checks the casters or targets biome<br /><b>example:</b> - biomefix{b=DESERT,PLAINS;action=true}
 <br />
+:<b>- crouching{action=[BOOLEAN]}</b>
+:::checks if the targeted player is crouching<br /><b>example:</b> - crouching{action=true}
+<br />
+:<b>- eir{types=[SINGLE/ARRAY/ALL];amount=[VALUE/VALUE-RANGE];radius=[VALUE];action=[boolean]}</b>
+:::checks if the entities are in the given range<br /><b>example:</b> - eir{types=ARMOR_STAND;amount=1;radius=5;action=true}
+<br />
 :<b>- facingdirection{d=[CARDINAL-POINT];action=[BOOLEAN]}</b>
 :::checks if the target looks in a specific direction<br /><b>example:</b> - facingdirection{f=SOUTH_WEST;action=true}
 <br />
 :<b>- factionsflag{flag=[SINGLE/ARRAY];action=[BOOLEAN]}</b>
 :::checks if the faction has a specific flag set or unset<br /><b>example:</b> - factionsflag{flag=firespread;action=false}
+<br />
+:<b>- getbowtension{range=[VALUE/VALUE-RANGE];debug=[BOOLEAN];action=[BOOLEAN]}</b>
+:::checks the current bow tension<br /><b>example:</b> - getbowtension{range=1;action=true}
+<br />
+:<b>- getindicator{value=[VALUE/VALUE-RANGE];action=[BOOLEAN]}
+:::checks the attack indicator of a player<br />0 = no indicator, 1 = full indicator<br /><b>example:</b> - getindicator{value=<0.51;action=true}
 <br />
 :<b>- hasspawner{names=[SINGLE/ARRAY/ANY];action=[BOOLEAN]}</b>
 ::: checks if the MythicMob comes from that spawner<br /><b>example:</b> - hasspawner{names=MySpawner;action=true}
@@ -26,8 +38,20 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 :<b>- inmotion{action=[BOOLEAN]}</b>
 :::checks if the target is in motion<br />wont work on non-living entities or players<br /><b>example:</b> - inmotion{action=true}
 <br />
+:<b>- insolidblock{action=[BOOLEAN]}</b>
+:::checks if the targeted entity or location is in a solid block<br /><b>example:</b> - insolidblock{action=true}
+<br />
 :<b>- isburning{range=[VALUE];action=[BOOLEAN]}</b>
 :::checks if the targeted entity is burning<br />when a range is provided checks if the amount of ticks provided matches with FIRE_TICKS<b>example:</b> - isburning{action=true}
+<br />
+:<b>- isgoggling{action=[BOOLEAN]}</b>
+:::checks if the player is looking at something<br /><b>example:</b> - isgoggling{action=true}
+<br />
+:<b>- ispresent{action=[BOOLEAN]}</b>
+:::checks if an entity is present<br /><b>example:</b> - ispresent{action=true}
+<br />
+:<b>- isspinning{action=[BOOLEAN]}</b>
+:::checks if the player is spinning<br />use with the playerspin mechanic<br /><b>example:</b> - isspinning{action=true}
 <br />
 :<b>- isstunned{action=[BOOLEAN]}</b>
 :::checks if the caster or target is stunned<br />This works also as TargetConditions: keep in mind to set the right targeter<br /><b>example:</b> - isstunned{action=true}
@@ -35,14 +59,44 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 :<b>- isvehicle{action=[BOOLEAN]}</b>
 :::checks if the target is riding something<br /><b>example:</b> - isvehicle{action=true}
 <br />
+:<b>- jumping{action=[BOOLEAN]}</b>
+:::checks if the targeted entity is jumping<br /><b>example:</b> - jumping{action=true}
+<br />
+:<b>- lastbowtension{range=[VALUE/VALUE-RANGE];debug=[BOOLEAN];action=[BOOLEAN]}</b>
+:::checks with how much tension the bow was shot<br /><b>example:</b> - lastbowtension{range=>0.7;action=true}
+<br />
 :<b>- lastdamagecause{cause=<a href="https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html">[BukkitDamageCause]</a>;damager=<a href="https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html">[BukkitEntityType]</a>;action=[BOOLEAN]}</b>
 :::checks the last damage event on the caster or target<br /><b><i>Note:</i></b> entity for check must be a MythicMob<br /><b>example:</b> - lastdamagecause{cause=PROJECTILE;damager=PLAYER;action=true}
+<br />
+:<b>- leir{types=[SINGLE/ARRAY/ALL];amount=[VALUE/VALUE-RANGE];radius=[VALUE];action=[boolean]}</b>
+:::checks for the living entities in the given range<br /><b>example:</b> - leir{types=ZOMBIE,SQUID;amount=2;radius=15;action=true}
 <br />
 :<b>- mobsinradius{mobtypes=[SINGLE/ARRAY/ALL];a=[NUMERIC/NUMERIC-RANGE];r=[NUMERIC];action=[BOOLEAN]}</b>
 :::checks the amount of mobs in a given area around the caster/target/location<br /><b>example:</b> - mobsinradius{m=ALL;a=5to10;r=20;action=TRUE}
 <br />
+:<b>- movespeed{range=[VALUE/VALUE-RANGE]}</b>
+:::checks the movementspeed of the targeted living entity<br /><b>example:</b> - movespeed{range=>0.1}
+<br />
+:<b>- oncooldown{value=[VALUE/VALUE-Range];action=[BOOLEAN]}</b>
+:::checks if the players item is on cooldown<br /><b>example:</b> - oncooldown{value=1to10;action=true}
+<br />
 :<b>- owneralive{action=[boolean]}</b>
 :::checks if the owner is online, alive or in the same world<br /><b>example:</b> - owneralive{action=true}
+<br />
+:<b>- pir{amount=[VALUE/VALUE-RANGE];radius=[VALUE];action=[boolean]}</b>
+:::checks if the amount of players are in the given range<br /><b>example:</b> - pir{amount=5;radius=10;action=true}
+<br />
+:<b>- playertime{time=[VALUE/VALUE-RANGE];action=[boolean]}</b>
+:::checks the targeted player's time only<br />use it with playertime mechanic<br /><b>example:</b> - playertime{time=0to12000;action=true}
+<br />
+:<b>- playerweather{weather=[WEATHERTYPE];action=[boolean]}</b>
+:::checks the targeted player's weather only<br />use it with playerweather mechanic<br /><b>example:</b> - playerweather{weather=CLEAR;action=true}
+<br />
+:<b>- running{action=[BOOLEAN]}</b>
+:::checks if the targeted player is running/sprinting<br /><b>example:</b> - running{action=true}
+<br />
+:<b>- sleeping{action=[boolean]}</b>
+:::checks if the targeted player is sleeping<br /><b>example:</b> - sleeping{action=true}
 <br />
 :<b>- testfor{vc="<a href="https://www.digminecraft.com/game_commands/testfor_command.php">[valid_testfor_stuff]</a>";action=[BOOLEAN]}</b>
 :::checks the caster or target with valid testfor stuff<br /><b>example:</b> - testfor{vc="XpLevel:20";action=true}
@@ -62,38 +116,14 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 :<b>- behind{view=[ANGLE_VALUE];action=[BOOLEAN]}</b>
 :::checks if the caster is behind of its target<br /><b>example:</b> - behind{view=90;action=true}
 <br />
-:<b>- crouching{action=[BOOLEAN]}</b>
-:::checks if the targeted player is crouching<br /><b>example:</b> - crouching{action=true}
-<br />
 :<b>- damageable{cause=<a href="https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html)">[BukkitEntityDamageEvent]</a>;action=[BOOLEAN]}</b>
 :::checks if the target is damageable with this DamageEvent<br /><b>example:</b> - damageable{cause=PROJECTILE;action=true}
-<br />
-:<b>- eir{types=[SINGLE/ARRAY/ALL];amount=[VALUE/VALUE-RANGE];radius=[VALUE];action=[boolean]}</b>
-:::checks if the entities are in the given range<br /><b>example:</b> - eir{types=ARMOR_STAND;amount=1;radius=5;action=true}
 <br />
 :<b>- hasmeta{meta="tag=[TAGNAME];value=[TAGVALUE];type=[BOOLEAN/NUMERIC/STRING]";compareself=[BOOLEAN];action=[BOOLEAN]}</b>
 :::compares the meta of 2 entities, can also used on caster itself<br /><b>example:</b> - hasmeta{meta="tag=lastdamagedentity;value=&lt;target.uuid&gt;;<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;type=STRING";cs=true;action=true}
 <br />
 :<b>- infront{view=[ANGLE-VALUE];action=[BOOLEAN]}</b>
 :::checks if the caster is infront of its target<br /><b>example:</b> - infront{view=10;action=false}
-<br />
-:<b>- insolidblock{action=[BOOLEAN]}</b>
-:::checks if the targeted entity or location is in a solid block<br /><b>example:</b> - insolidblock{action=true}
-<br />
-:<b>- isgoggling{action=[BOOLEAN]}</b>
-:::checks if the player is looking at something<br /><b>example:</b> - isgoggling{action=true}
-<br />
-:<b>- ispresent{action=[BOOLEAN]}</b>
-:::checks if an entity is present<br /><b>example:</b> - ispresent{action=true}
-<br />
-:<b>- isspinning{action=[BOOLEAN]}</b>
-:::checks if the player is spinning<br />use with the playerspin mechanic<br /><b>example:</b> - isspinning{action=true}
-<br />
-:<b>- jumping{action=[BOOLEAN]}</b>
-:::checks if the targeted entity is jumping<br /><b>example:</b> - jumping{action=true}
-<br />
-:<b>- leir{types=[SINGLE/ARRAY/ALL];amount=[VALUE/VALUE-RANGE];radius=[VALUE];action=[boolean]}</b>
-:::checks for the living entities in the given range<br /><b>example:</b> - leir{types=ZOMBIE,SQUID;amount=2;radius=15;action=true}
 <br />
 :<b>- lookatme{fov=[DOUBLE];yo=[DOUBLE];debug=[BOOLEAN]}</b>
 :::checks if the target is looking at the caster<br />the example uses the default values that are fine for almost any entity<br />with debug set to true you will get a console output with the fov and yo<br /><b>example:</b> - lookatme{fov=1.999;yo=-0.4}
@@ -110,20 +140,8 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 :<b>- parsedstance{s="&lt;variable&gt;";cs=[BOOLEAN];action=[BOOLEAN]}</b>
 :::this condition can check if a variable is set as a stance<br />usefull with parsedstance mechanic<br />(<b>NOTE:</b> if cs is set to true it will always check the caster)<br /><b>example:</b> - parsedstance{s="&lt;target.uuid&gt;";cs=true;action=true}
 <br />
-:<b>- pir{amount=[VALUE/VALUE-RANGE];radius=[VALUE];action=[boolean]}</b>
-:::checks if the amount of players are in the given range<br /><b>example:</b> - pir{amount=5;radius=10;action=true}
-<br />
-:<b>- playertime{time=[VALUE/VALUE-RANGE];action=[boolean]}</b>
-:::checks the targeted player's time only<br />use it with playertime mechanic<br /><b>example:</b> - playertime{time=0to12000;action=true}
-<br />
-:<b>- playerweather{weather=[WEATHERTYPE];action=[boolean]}</b>
-:::checks the targeted player's weather only<br />use it with playerweather mechanic<br /><b>example:</b> - playerweather{weather=CLEAR;action=true}
-<br />
 :<b>- relativedirection{angle=[VALUE/VALUE-RANGE];action=[BOOLEAN]}</b>
 :::checks the direction to the target from the caster<br /><b>example:</b> - relativedirection{angle=90;action=false}
-<br />
-:<b>- running{action=[BOOLEAN]}</b>
-:::checks if the targeted player is running/sprinting<br /><b>example:</b> - running{action=true}
 <br />
 :<b>- samefaction{faction=[STRING/ARRAY];action=[BOOLEAN]}</b>
 :::checks if the caster and target are in the same faction or one of the factions<br /><b><i>NOTE:</i></b> only works on a MythicMob<br /><b>example:</b> - samefaction{faction=MyFaction;action=true}
@@ -133,9 +151,6 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 <br />
 :<b>- sameworld{action=[BOOLEAN]}</b>
 :::checks if the caster and targeted entity or location are in the same world<br /><b>example:</b> - sameworld{action=true}
-<br />
-:<b>- sleeping{action=[boolean]}</b>
-:::checks if the targeted player is sleeping<br /><b>example:</b> - sleeping{action=true}
 <br />
 :<b>- vdistance{d=[NUMERIC];action=[BOOLEAN]}</b>
 :::checks the height between target and caster<br /><b>example:</b> - vdistance{d=2to3;action=true}
