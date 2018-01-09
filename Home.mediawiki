@@ -57,7 +57,7 @@ List of available conditions:
         <tr>
           <td>lookAtMe<br />looksAtMe</td>
           <td>MobsInRadius</td>
-          <td>moveSpeed
+          <td>moveSpeed</td>
           <td>onCooldown</td>
         </tr>
         <tr>
