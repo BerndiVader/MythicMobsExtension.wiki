@@ -57,36 +57,36 @@ List of available conditions:
         <tr>
           <td>lookAtMe<br />looksAtMe</td>
           <td>MobsInRadius</td>
+          <td>moveSpeed
           <td>onCooldown</td>
-          <td>onSolidBlock</td>
         </tr>
         <tr>
+          <td>onSolidBlock</td>
           <td>ownerAlive</td>
           <td>ownsItem</td>
           <td>ownsItemSimple</td>
-          <td>parsedStance</td>
         </tr>
         <tr>
+          <td>parsedStance</td>
           <td>pir</td>
           <td>playerTime</td>
           <td>playerWeather</td>
-          <td>relativeDirection</td>
         </tr>
         <tr>
+          <td>relativeDirection</td>
           <td>running</td>
           <td>sameFaction</td>
           <td>sameSpawner</td>
-          <td>sameWorld</td>
         </tr>
         <tr>
+          <td>sameWorld</td>
           <td>sleeping</td>
           <td>testfor</td>
           <td>vDistance</td>
-          <td>WGDenySpawnFlag</td>
         </tr>
         <tr>
+          <td>WGDenySpawnFlag</td>
           <td>WGStateFlag</td>
-          <td></td>
           <td></td>
           <td></td>
         </tr>
