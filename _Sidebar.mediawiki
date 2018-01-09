@@ -10,6 +10,7 @@
 * <a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics#advanced-originals">Advanced Originals</a>
 * <a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics#utility">Utility</a>
 * <a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics#the-fancy-stuff">The Fancy Stuff</a>
+* <a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics#HolographicDisplay_Mechanics">HolographicDisplay Mechanics</a>
 <br />
 <b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki#targeters">Targeters</a></b>
 <br /><br />
