@@ -199,8 +199,8 @@ requires <b><a href="https://dev.bukkit.org/projects/holographic-displays">Holog
           <td><i>modifies an existing speechbubble</i></td>
         </tr>
         <tr>
-          <td><b>lineBubble</b></td>
-          <td><i>adds/removes/changes a line in an existing speechbubble</i></td>
+          <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-lineBubble">lineBubble</a></b></td>
+          <td><i>adds/changes/removes a line in an existing speechbubble</i></td>
         </tr>
         <tr>
           <td><b>removeBubble</b></td>
