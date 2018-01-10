@@ -1,4 +1,4 @@
-Use this mechanic to change the display of a existing healthbar.
+Use this mechanic to change the display of an existing healthbar.
 
 === Attributes ===
 <table>
