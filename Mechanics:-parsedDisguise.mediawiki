@@ -1,0 +1,25 @@
+Use this mechanic to disguise the caster with the use of variables.
+
+=== Attributes ===
+<table>
+    <thead>
+        <tr>
+          <th>Attribute</th>
+          <th>Aliases</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td>disguise</td>
+          <td>d</td>
+          <td>like the disguise mechanic but able to parse variables</td>
+          <td>Notch</td>
+        </tr>
+    </tbody>
+</table>
+----
+==== Example ====
+<pre>- parseddisguise{d=PLAYER:<mob.name>:<target.name>} @trigger ~onDamaged</pre>
+''Disguises the mob as the damager, but keeps its own display name.''
