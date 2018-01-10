@@ -13,7 +13,7 @@ Use this mechanic to modify an existing speechbubble.
     <tbody>
         <tr>
           <td>id</td>
-          <td>bubble</td>
+          <td></td>
           <td>id of the existing speechbubble</td>
           <td>caster UUID</td>
         </tr>
