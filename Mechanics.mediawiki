@@ -203,7 +203,7 @@ requires <b><a href="https://dev.bukkit.org/projects/holographic-displays">Holog
           <td><i>adds/changes/removes a line in an existing speechbubble</i></td>
         </tr>
         <tr>
-          <td><b>removeBubble</b></td>
+          <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-removeBubble">removeBubble</a></b></td>
           <td><i>removes an existing speechbubble</i></td>
         </tr>
     </tbody>
