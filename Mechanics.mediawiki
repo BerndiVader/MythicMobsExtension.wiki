@@ -187,7 +187,7 @@ requires <b><a href="https://dev.bukkit.org/projects/holographic-displays">Holog
           <td><i>creates a healthbar at the caster MythicMob</i></td>
         </tr>
         <tr>
-          <td><b>changeHealthbar</b></td>
+          <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-changeHealthbar">changeHealthbar</a></b></td>
           <td><i>changes the once created healthbar</i></td>
         </tr>
         <tr>
