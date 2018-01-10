@@ -1,1 +1,25 @@
-sfd
+Use this mechanic to create a speechbubble like text above the mob.
+
+=== Attributes ===
+<table>
+    <thead>
+        <tr>
+          <th>Attribute</th>
+          <th>Aliases</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td>amount</td>
+          <td>a</td>
+          <td>number value, can be negative</td>
+          <td>1</td>
+        </tr>
+    </tbody>
+</table>
+----
+==== Example ====
+<pre>- speechbubble{text="Hello, &5<trigger.name>&f! My name is &3<mob.name>&f Nice to meet you.";ll=20;time=300} @trigger ~onInteract</pre>
+''This creates a display above the mob, with the provided text and will disappear after 15 seconds.''
