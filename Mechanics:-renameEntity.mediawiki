@@ -1,4 +1,4 @@
-Use this mechanic to drop a MythicMobs item or droptable.
+Use this mechanic to rename a living entity, will not work on players.
 
 === Attributes ===
 <table>
