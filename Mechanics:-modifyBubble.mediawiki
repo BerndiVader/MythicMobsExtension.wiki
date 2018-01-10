@@ -1,0 +1,61 @@
+Use this mechanic to modify an existing speechbubble.
+
+=== Attributes ===
+<table>
+    <thead>
+        <tr>
+          <th>Attribute</th>
+          <th>Aliases</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td>id</td>
+          <td>bubble</td>
+          <td>id of the existing speechbubble</td>
+          <td>caster UUID</td>
+        </tr>
+        <tr>
+          <td>offset</td>
+          <td>o</td>
+          <td>offsets the height at where the display will be shown</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>sideoffset</td>
+          <td>so</td>
+          <td>offsets the side at where the display will be shown</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>forwardoffset</td>
+          <td>fo</td>
+          <td>offsets the distance at where the display will be shown</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>linelength</td>
+          <td>ll</td>
+          <td>the length of 1 line till it automaticly makes a new line</td>
+          <td>20</td>
+        </tr>
+        <tr>
+          <td>counter</td>
+          <td>c</td>
+          <td>time in ticks till display hides</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>display</td>
+          <td>d</td>
+          <td>free text to change, supports colorcodes and &lt;nl&gt; creates a new line</td>
+          <td></td>
+        </tr>
+    </tbody>
+</table>
+----
+==== Example ====
+<pre>- modifybubble{d="Nice weather today"} @trigger ~onInteract</pre>
+''This changes a display above the caster with the provided text.''
