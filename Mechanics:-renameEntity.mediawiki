@@ -1,0 +1,31 @@
+Use this mechanic to drop a MythicMobs item or droptable.
+
+=== Attributes ===
+<table>
+    <thead>
+        <tr>
+          <th>Attribute</th>
+          <th>Aliases</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td>name</td>
+          <td>n</td>
+          <td>free text and/or variable</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>visible</td>
+          <td>v</td>
+          <td>should the name always be visible</td>
+          <td>false</td>
+        </tr>
+    </tbody>
+</table>
+----
+==== Example ====
+<pre>- renameentity{name=<mob.name>;visible=true} @Target</pre>
+''Renames the target to the same name as the caster and will be always shown without hovering.''
