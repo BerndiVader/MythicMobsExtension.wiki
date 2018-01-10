@@ -12,14 +12,62 @@ Use this mechanic to create a speechbubble like text above the mob.
     </thead>
     <tbody>
         <tr>
-          <td>amount</td>
-          <td>a</td>
-          <td>number value, can be negative</td>
-          <td>1</td>
+          <td>id</td>
+          <td>bubble</td>
+          <td>with this you can give the speechbubble a unique identification, this is usefull for changing or removing</td>
+          <td>caster UUID</td>
+        </tr>
+        <tr>
+          <td>offset</td>
+          <td>o</td>
+          <td>offsets the height at where the display will be shown</td>
+          <td>2.1</td>
+        </tr>
+        <tr>
+          <td>sideoffset</td>
+          <td>so</td>
+          <td>offsets the side at where the display will be shown</td>
+          <td>0</td>
+        </tr>
+        <tr>
+          <td>forwardoffset</td>
+          <td>fo</td>
+          <td>offsets the distance at where the display will be shown</td>
+          <td>0</td>
+        </tr>
+        <tr>
+          <td>linelength</td>
+          <td>ll</td>
+          <td>the length of 1 line till it automaticly makes a new line</td>
+          <td>20</td>
+        </tr>
+        <tr>
+          <td>counter</td>
+          <td>c</td>
+          <td>time in ticks till display hides</td>
+          <td>200</td>
+        </tr>
+        <tr>
+          <td>animation</td>
+          <td>anim | a</td>
+          <td>if there should be an animation when the display appears</td>
+          <td>true</td>
+        </tr>
+        <tr>
+          <td>usecounter</td>
+          <td>uc</td>
+          <td>if the display should use the counter</td>
+          <td>true</td>
+        </tr>
+        <tr>
+          <td>display</td>
+          <td>d</td>
+          <td>free text, supports colorcodes and &lt;nl&gt; creates a new line</td>
+          <td></td>
         </tr>
     </tbody>
 </table>
 ----
 ==== Example ====
-<pre>- speechbubble{text="Hello, &5<trigger.name>&f! My name is &3<mob.name>&f Nice to meet you.";ll=20;time=300} @trigger ~onInteract</pre>
+<pre>- speechbubble{d="Hello, &5<trigger.name>&f! My name is &3<mob.name>&f Nice to meet you.";ll=20;c=300} @trigger ~onInteract</pre>
 ''This creates a display above the mob, with the provided text and will disappear after 15 seconds.''
