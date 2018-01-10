@@ -191,7 +191,7 @@ requires <b><a href="https://dev.bukkit.org/projects/holographic-displays">Holog
           <td><i>changes the once created healthbar</i></td>
         </tr>
         <tr>
-          <td><b>speechBubble</b></td>
+          <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-speechBubble">speechBubble</a></b></td>
           <td><i>creates a speechbubble like display at the caster MythicMob</i></td>
         </tr>
         <tr>
