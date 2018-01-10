@@ -1,0 +1,43 @@
+Use this mechanic to add, change, or remove a line of an existing speechbubble.
+
+=== Attributes ===
+<table>
+    <thead>
+        <tr>
+          <th>Attribute</th>
+          <th>Aliases</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td>id</td>
+          <td></td>
+          <td>id of the existing speechbubble</td>
+          <td>caster UUID</td>
+        </tr>
+        <tr>
+          <td>mode</td>
+          <td>m</td>
+          <td>how you want to affect a line<br />append, replace, remove</td>
+          <td>replace</td>
+        </tr>
+        <tr>
+          <td>oldline</td>
+          <td>ol</td>
+          <td>text of the line to change</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>newline</td>
+          <td>nl</td>
+          <td>new text for the line to replace or the new line</td>
+          <td></td>
+        </tr>
+    </tbody>
+</table>
+----
+==== Example ====
+<pre>- linebubble{id=MyBubble;m=replace;ol="Bad weather today";nl="Nice weather today"} ~onInteract</pre>
+''This changes the line "Bad weather today" with the new line "Nice weather today" in the speechbubble "MyBubble" at the caster.''
