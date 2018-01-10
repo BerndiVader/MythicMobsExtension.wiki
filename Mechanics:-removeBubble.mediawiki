@@ -1,0 +1,25 @@
+Use this mechanic to remove an existing speechbubble.
+
+=== Attributes ===
+<table>
+    <thead>
+        <tr>
+          <th>Attribute</th>
+          <th>Aliases</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td>id</td>
+          <td></td>
+          <td>id of the existing speechbubble</td>
+          <td>caster UUID</td>
+        </tr>
+    </tbody>
+</table>
+----
+==== Example ====
+<pre>- removebubble{id=MyBubble} ~onInteract</pre>
+''This removes the speechbubble "MyBubble" from the caster.''
