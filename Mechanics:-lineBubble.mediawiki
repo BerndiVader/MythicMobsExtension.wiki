@@ -41,3 +41,9 @@ Use this mechanic to add, change, or remove a line of an existing speechbubble.
 ==== Example ====
 <pre>- linebubble{id=MyBubble;m=replace;ol="Bad weather today";nl="Nice weather today"} ~onInteract</pre>
 ''This changes the line "Bad weather today" with the new line "Nice weather today" in the speechbubble "MyBubble" at the caster.''
+<br /><br />
+<pre>- linebubble{id=MyBubble;m=append;nl="Nice weather today"} ~onInteract</pre>
+''This creates a new line at the end. There is no old line needed for method append.''
+<br /><br />
+<pre>- linebubble{id=MyBubble;m=remove;ol="Bad weather today"} ~onInteract</pre>
+''This this removes the line "Bad weather today". There is no new line needed for method remove.''
