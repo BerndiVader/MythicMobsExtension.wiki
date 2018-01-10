@@ -21,5 +21,5 @@ Use this mechanic to change the display of a existing healthbar.
 </table>
 ----
 ==== Example ====
-<pre>- changehealthbar{d="&#91&4>>>&r$h&4<<<&r&#93;"} @Self ~onDamaged</pre>
+<pre>- changehealthbar{d="&#91&4&gt;&gt;&gt;&r$h&4&lt;&lt;&lt;&r&#93;"} @Self ~onDamaged</pre>
 ''This will change the existing healthbar when the mob gets damaged.'' 
