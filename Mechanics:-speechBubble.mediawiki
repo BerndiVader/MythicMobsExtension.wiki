@@ -1,4 +1,4 @@
-Use this mechanic to create a speechbubble like text above the mob.
+Use this mechanic to create a speechbubble like text above the caster.
 
 === Attributes ===
 <table>
@@ -70,4 +70,4 @@ Use this mechanic to create a speechbubble like text above the mob.
 ----
 ==== Example ====
 <pre>- speechbubble{d="Hello, &5<trigger.name>&f! My name is &3<mob.name>&f Nice to meet you.";ll=20;c=300} @trigger ~onInteract</pre>
-''This creates a display above the mob, with the provided text and will disappear after 15 seconds.''
+''This creates a display above the caster, with the provided text and will disappear after 15 seconds.''
