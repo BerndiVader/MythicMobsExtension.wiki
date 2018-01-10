@@ -51,5 +51,5 @@ Use this mechanic to display a configurable health display at the casting Mythic
 </table>
 ----
 ==== Example ====
-<pre>- createhealthbar{o=2.5;so=0;fo=0;iy=false;c=-1;d="$h"} @self ~onSpawn</pre>
+<pre>- createhealthbar{o=2.5;so=0;fo=0;iy=false;c=-1;d="$h"} @Self ~onSpawn</pre>
 ''This will create a healthbar with the health displayed till the mob dies.'' 
