@@ -1,0 +1,25 @@
+Use this mechanic to set the faction on the targeted MythicMob.
+
+=== Attributes ===
+<table>
+    <thead>
+        <tr>
+          <th>Attribute</th>
+          <th>Aliases</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td>faction</td>
+          <td>f</td>
+          <td>text and/or variable</td>
+          <td></td>
+        </tr>
+    </tbody>
+</table>
+----
+==== Example ====
+<pre>- setfaction{faction=<mob.name>} @Self ~onSpawn</pre>
+''Sets the faction of the caster as its name.''
