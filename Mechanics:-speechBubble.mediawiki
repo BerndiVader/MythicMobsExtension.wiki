@@ -13,7 +13,7 @@ Use this mechanic to create a speechbubble like text above the caster.
     <tbody>
         <tr>
           <td>id</td>
-          <td>bubble</td>
+          <td></td>
           <td>with this you can give the speechbubble a unique identification, this is usefull for changing or removing</td>
           <td>caster UUID</td>
         </tr>
