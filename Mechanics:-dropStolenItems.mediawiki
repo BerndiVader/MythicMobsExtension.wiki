@@ -2,43 +2,6 @@ Use this mechanic to drop the previously stolen item.
 
 Only works in combination with the <b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-Steal">Steal</a></b> mechanic.
 
-=== Attributes ===
-<table>
-    <thead>
-        <tr>
-          <th>Attribute</th>
-          <th>Aliases</th>
-          <th>Description</th>
-          <th>Default</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-          <td>mythicitem</td>
-          <td>item | itemtype | type | t | i</td>
-          <td>item to drop, <b><a href="https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html">[Bukkit] item type</a></b> or internal MythicMobs item name</td>
-          <td></td>
-        </tr>
-        <tr>
-          <td>dropname</td>
-          <td>customname | name | n</td>
-          <td>custom item name, displayname of the item</td>
-          <td></td>
-        </tr>
-        <tr>
-          <td>amount</td>
-          <td>a</td>
-          <td>amount of item to drop</td>
-          <td>1</td>
-        </tr>
-        <tr>
-          <td>stackable</td>
-          <td>sa</td>
-          <td></td>
-          <td>true</td>
-        </tr>
-    </tbody>
-</table>
 ----
 ==== Example ====
 <pre>- dropstolenitems @Self ~onDeath</pre>
