@@ -1,7 +1,4 @@
-Use this mechanic to remove all, or a specific potion effect on the targeted entity.
-It's basically the reverted <b><a href="http://mythicmobs.net/manual/doku.php/skills/mechanics/potion">potion mechanic from MythicMobs</a></b>.
-
-Useful in creative boss fights or a spawn area that auto-debuffs players from negative effects or npc's doing it on interact.
+This mechanic can only equip 1 item at a time on an armorstand.
 
 === Attributes ===
 <table>
