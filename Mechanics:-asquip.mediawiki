@@ -1,0 +1,28 @@
+Use this mechanic to remove all, or a specific potion effect on the targeted entity.
+It's basically the reverted <b><a href="http://mythicmobs.net/manual/doku.php/skills/mechanics/potion">potion mechanic from MythicMobs</a></b>.
+
+Useful in creative boss fights or a spawn area that auto-debuffs players from negative effects or npc's doing it on interact.
+
+=== Attributes ===
+<table>
+    <thead>
+        <tr>
+          <th>Attribute</th>
+          <th>Aliases</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td>item</td>
+          <td>i</td>
+          <td><b><a href="https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html">Bukkit material</a></b> to equip seperated by : for the slot<br />can only be 1 item not a list</td>
+          <td></td>
+        </tr>
+    </tbody>
+</table>
+----
+==== Example ====
+<pre>- asquip{i=diamond_sword:0}</pre>
+''This will equip the hand slot of an armorstand with a diamond sword.''
