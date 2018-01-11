@@ -11,6 +11,10 @@ Here you will find all skills categorized, listed, and described in detail each 
     </thead>
     <tbody>
         <tr>
+          <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-asquip" target=self>asquip</a></b></td>
+          <td><i>equips an armor_stand</i></td>
+        </tr>
+        <tr>
           <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-cure-%7C-removePotion" target=self>cure | removePotion</a></b></td>
           <td><i>removes all, or a specific potion effect of the target</i></td>
         </tr>
@@ -27,8 +31,16 @@ Here you will find all skills categorized, listed, and described in detail each 
           <td><i>fix for MC 1.8.8, equips skull on caster</i></td>
         </tr>
         <tr>
+          <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-extinguish" target=self>extinguish</a></b></td>
+          <td><i>extinguishes the targeted entity</i></td>
+        </tr>
+        <tr>
           <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-feed" target=self>feed</a></b></td>
           <td><i>feeds the targeted player</i></td>
+        </tr>
+        <tr>
+          <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-playerWeather" target=self>playerWeather</a></b></td>
+          <td><i>sets the weather and/or time at the targeted player</i></td>
         </tr>
         <tr>
           <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-oxygen" target=self>oxygen</a></b></td>
