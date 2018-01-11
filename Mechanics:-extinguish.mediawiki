@@ -4,4 +4,4 @@ Use this mechanic to extinguish the target.
 ----
 ==== Example ====
 <pre>- extinguish @Self ~onDamaged</pre>
-''Whenever the mob takes damage it will extinguishes itself.''
+''Whenever the caster takes damage it will extinguishes itself.''
