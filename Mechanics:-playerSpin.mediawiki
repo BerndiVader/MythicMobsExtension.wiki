@@ -1,0 +1,31 @@
+Use this mechanic to spin the players around.
+
+=== Attributes ===
+<table>
+    <thead>
+        <tr>
+          <th>Attribute</th>
+          <th>Aliases</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td>duration</td>
+          <td>d</td>
+          <td>how long in ticks the player will spin around</td>
+          <td>120</td>
+        </tr>
+        <tr>
+          <td>speed</td>
+          <td>s</td>
+          <td>how fast the player will spin around</td>
+          <td>30</td>
+        </tr>
+    </tbody>
+</table>
+----
+==== Example ====
+<pre>- playerspin{d=100;s=50} @NearestPlayer</pre>
+''This will spin the nearest players for 5 seconds.''
