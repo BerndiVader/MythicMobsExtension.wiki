@@ -1,0 +1,37 @@
+Use this mechanic to rotate the targeted entity.
+
+=== Attributes ===
+<table>
+    <thead>
+        <tr>
+          <th>Attribute</th>
+          <th>Aliases</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td>duration</td>
+          <td>d</td>
+          <td>time in ticks the rotation will take<br /><i>wont work well if the target have AI</i></td>
+          <td>1</td>
+        </tr>
+        <tr>
+          <td>yawoffset</td>
+          <td>yaw | yo | y</td>
+          <td>degrees to rotate</i></td>
+          <td>5</td>
+        </tr>
+        <tr>
+          <td>pitchoffset</td>
+          <td>pitch | po | p</td>
+          <td>vertical view angle</td>
+          <td>0</td>
+        </tr>
+    </tbody>
+</table>
+----
+==== Example ====
+<pre>- setrotation{d=100;yo=90} @EIR{r=10}</pre>
+''This will rotate the entities in range of 10 blocks 90 degrees clockwise.''
