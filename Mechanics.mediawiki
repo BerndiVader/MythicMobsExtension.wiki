@@ -76,7 +76,7 @@ Here you will find all skills categorized, listed, and described in detail each 
         </tr>
         <tr>
           <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-stun" target=self>stun</a></b></td>
-          <td><i>makes targeted player immobile and unable to interact</i></td>
+          <td><i>makes targeted entities immobile and unable to interact</i></td>
         </tr>
         <tr>
           <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-swap" target=self>swap</a></b></td>
@@ -120,6 +120,10 @@ Here you will find all skills categorized, listed, and described in detail each 
         <tr>
           <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-customTeleport" target=self>customTeleport</a></b></td>
           <td><i>teleports target and/or caster to an entity, or vanilla targeter</i></td>
+        </tr>
+        <tr>
+          <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-customVelocity" target=self>customVelocity</a></b></td>
+          <td><i>modifies directional movement of the target</i></td>
         </tr>
     </tbody>
 </table>
