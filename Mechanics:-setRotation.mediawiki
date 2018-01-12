@@ -1,4 +1,4 @@
-Use this mechanic to rotate the targeted entity.
+Use this mechanic to rotate the targeted non player entity.
 
 === Attributes ===
 <table>
