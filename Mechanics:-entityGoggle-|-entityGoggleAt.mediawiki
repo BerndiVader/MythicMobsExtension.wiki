@@ -1,4 +1,4 @@
-This mechanic can only equip 1 item at a time on an armorstand.
+Use this mechanic to force the targeted entity to look at the caster.
 
 === Attributes ===
 <table>
@@ -21,5 +21,7 @@ This mechanic can only equip 1 item at a time on an armorstand.
 </table>
 ----
 ==== Example ====
-<pre>- asquip{i=diamond_sword:0}</pre>
-''This will equip the hand slot of an armorstand with a diamond sword.''
+<pre>- entitygoggle{d=100} @EIR{r=10}</pre>
+<pre>- entitygoggleat{d=100} @EIR{r=10}</pre>
+<pre>- entitylookin{d=100} @EIR{r=10}</pre>
+''This will force the entities in range of 10 blocks to look at the caster.''
