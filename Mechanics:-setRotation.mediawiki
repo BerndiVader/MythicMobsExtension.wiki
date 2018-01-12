@@ -20,7 +20,7 @@ Use this mechanic to rotate the targeted non player entity.
         <tr>
           <td>yawoffset</td>
           <td>yaw | yo | y</td>
-          <td>degrees to rotate</i></td>
+          <td>degrees to rotate</td>
           <td>5</td>
         </tr>
         <tr>
