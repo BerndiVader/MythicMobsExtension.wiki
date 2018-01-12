@@ -1,0 +1,45 @@
+Use this mechanic to change the velocity of an entity.
+
+This also includes a fix that prevents the mechanic to create a NAN velocity at the entity.
+
+=== Attributes ===
+<table>
+    <thead>
+        <tr>
+          <th>Attribute</th>
+          <th>Aliases</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td>mode</td>
+          <td>m</td>
+          <td>way the velocity is applied<br /><i>SET/ADD/MULTIPLY</i></td>
+          <td>SET</td>
+        </tr>
+        <tr>
+          <td>velocityx</td>
+          <td>vx | x</td>
+          <td>x axis</td>
+          <td>0</td>
+        </tr>
+        <tr>
+          <td>velocityy</td>
+          <td>vy | y</td>
+          <td>y axis</td>
+          <td>0</td>
+        </tr>
+        <tr>
+          <td>velocityz</td>
+          <td>vz | z</td>
+          <td>z axis</td>
+          <td>0</td>
+        </tr>
+    </tbody>
+</table>
+----
+==== Example ====
+<pre>- customvelocity{x=0;y=0;z=0} @Target</pre>
+''This will force all directional movements of the target to 0.''
