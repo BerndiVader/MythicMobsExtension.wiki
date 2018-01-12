@@ -1,0 +1,25 @@
+Use this mechanic to have the caster perform a death animation.
+
+=== Attributes ===
+<table>
+    <thead>
+        <tr>
+          <th>Attribute</th>
+          <th>Aliases</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td>duration</td>
+          <td>d</td>
+          <td>time in ticks the entity should remain in horizontal position</td>
+          <td>60</td>
+        </tr>
+    </tbody>
+</table>
+----
+==== Example ====
+<pre>- fakedeath{d=100} @Target</pre>
+''This will play the death animation at the target and it remains horizontal for 5 seconds.''
