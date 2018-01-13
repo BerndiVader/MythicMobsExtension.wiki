@@ -27,6 +27,10 @@ Here you will find all skills categorized, listed, and described in detail each 
           <td><i>disarms the targeted entity</i></td>
         </tr>
         <tr>
+          <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-dropInventory" target=self>dropInventory</a></b></td>
+          <td><i>drops a specific multiple or all items from the targets inventory</i></td>
+        </tr>
+        <tr>
           <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-dropStolenItems" target=self>dropStolenItems</a></b></td>
           <td><i>drops previously stolen items (requires <b>steal</b>-mechanic)</i></td>
         </tr>
