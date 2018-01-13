@@ -173,6 +173,14 @@ Here you will find all skills categorized, listed, and described in detail each 
           <td><i>sets a variable as a stance</i></td>
         </tr>
         <tr>
+          <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-playCredits">playCredits</a></b></td>
+          <td><i>renames the targeted living entity</i></td>
+        </tr>
+        <tr>
+          <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-playLoading">playLoading</a></b></td>
+          <td><i>renames the targeted living entity</i></td>
+        </tr>
+        <tr>
           <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-renameEntity">renameEntity</a></b></td>
           <td><i>renames the targeted living entity</i></td>
         </tr>
