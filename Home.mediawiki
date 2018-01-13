@@ -270,3 +270,8 @@ List of available mechanics:<br />
         </tr>
     </tbody>
 </table>
+----
+
+===Custom Entities===
+
+mythic_parrot
