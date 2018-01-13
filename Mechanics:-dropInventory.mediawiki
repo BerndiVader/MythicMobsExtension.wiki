@@ -14,7 +14,7 @@ Use this mechanic to items from the targeted slots or inventory to the ground.
         <tr>
           <td>item</td>
           <td></td>
-          <td>"where=[HAND][OFFHAND][ARMOR][INVENTORY][ANY]<br />material=[MATERIAL_TYPE][ANY]<br />lore=[TEXT]<br />amount=[NUMBER]<br />amount=[NUMBER]"</td>
+          <td>"where=[HAND][OFFHAND][ARMOR][INVENTORY][ANY]<br />material=[MATERIAL_TYPE][ANY]<br />lore=[TEXT]<br />amount=[NUMBER]"</td>
           <td></td>
         </tr>
         <tr>
