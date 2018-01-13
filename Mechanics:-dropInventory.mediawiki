@@ -1,1 +1,37 @@
-tsgf
+Use this mechanic to items from the targeted slots or inventory to the ground.
+
+=== Attributes ===
+<table>
+    <thead>
+        <tr>
+          <th>Attribute</th>
+          <th>Aliases</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td>item</td>
+          <td></td>
+          <td>"where=[HAND][OFFHAND][ARMOR][INVENTORY][ANY]<br />material=[MATERIAL_TYPE][ANY]<br />lore=[TEXT]<br />amount=[NUMBER]<br />amount=[NUMBER]"</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>pickupdelay</td>
+          <td>pd</td>
+          <td>delay in ticks when the items are able to pick up again</td>
+          <td>20</td>
+        </tr>
+        <tr>
+          <td>pieces</td>
+          <td>p | amount | a</td>
+          <td>how many pieces regardless of itemstack</td>
+          <td>1</td>
+        </tr>
+    </tbody>
+</table>
+----
+==== Example ====
+<pre>- dropinventory{item="where=ANY,material=ANY,amount=64";pieces=41} @trigger ~onDamaged</pre>
+''This will drop all slots of a players inventory.''
