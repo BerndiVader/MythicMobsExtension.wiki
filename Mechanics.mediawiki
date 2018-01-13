@@ -190,7 +190,7 @@ Here you will find all skills categorized, listed, and described in detail each 
         </tr>
         <tr>
           <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-setCachedOwner">setCachedOwner</a></b></td>
-          <td><i>sets the owner at the targeted entity for the caster</i></td>
+          <td><i>sets the owner for the caster at the targeted entity</i></td>
         </tr>
         <tr>
           <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-setFaction">setFaction</a></b></td>
