@@ -1,0 +1,31 @@
+Use this mechanic to modify the visible arrows on the target.
+
+=== Attributes ===
+<table>
+    <thead>
+        <tr>
+          <th>Attribute</th>
+          <th>Aliases</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td>mode</td>
+          <td>m</td>
+          <td>in wich way the amount of arrows are affected<br /><i>CLEAR/ADD/SUBSTRACT</i></td>
+          <td>CLEAR</td>
+        </tr>
+        <tr>
+          <td>amount</td>
+          <td>a</td>
+          <td>number of arrows<br /><i>CLEAR will automaticly make it 0</i></td>
+          <td>1</td>
+        </tr>
+    </tbody>
+</table>
+----
+==== Example ====
+<pre>- disarm{d=100} @Target</pre>
+''This will disarm the target for 5 seconds.''
