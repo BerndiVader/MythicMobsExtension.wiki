@@ -185,10 +185,6 @@ Here you will find all skills categorized, listed, and described in detail each 
           <td><i>forces a dirt wall screen</i></td>
         </tr>
         <tr>
-          <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-randomSpeed">randomSpeed</a></b></td>
-          <td><i>sets a random movement speed for the target</i></td>
-        </tr>
-        <tr>
           <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-renameEntity">renameEntity</a></b></td>
           <td><i>renames the targeted living entity</i></td>
         </tr>
@@ -215,6 +211,10 @@ Here you will find all skills categorized, listed, and described in detail each 
         <tr>
           <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-setRandomLevel">setRandomLevel</a></b></td>
           <td><i>sets a random level on the targeted MythicMob</i></td>
+        </tr>
+        <tr>
+          <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-setSpeed">setSpeed</a></b></td>
+          <td><i>sets the movement speed for the target</i></td>
         </tr>
         <tr>
           <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-setThreatTarget">setThreatTarget</a></b></td>
