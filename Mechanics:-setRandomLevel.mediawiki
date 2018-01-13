@@ -1,4 +1,4 @@
-Use this mechanic to set a random level for the targeted mob.<br />
+Use this mechanic to set a level for the targeted mob.<br />
 ''Only works for MythicMobs.''
 
 === Attributes ===
@@ -13,26 +13,15 @@ Use this mechanic to set a random level for the targeted mob.<br />
     </thead>
     <tbody>
         <tr>
-          <td>min</td>
-          <td></td>
-          <td>lowest possible level</td>
+          <td>amount</td>
+          <td>a</td>
+          <td>level number, can be a random range seperated by "to"</td>
           <td>1</td>
         </tr>
         <tr>
-          <td>max</td>
-          <td></td>
-          <td>highest possible level</td>
-          <td>3</td>
-        </tr>
-        <tr>
-          <td>self</td>
-          <td></td>
-          <td>weather to use the caster regardless of the targeted mob</td>
-          <td>false</td>
-        </tr>
     </tbody>
 </table>
 ----
 ==== Example ====
-<pre>- setrandomlevel{min=1;max=10;self=true}</pre>
+<pre>- setlevel{a=1to10}</pre>
 ''This will set a random level between 1 to 10 for the caster.''
