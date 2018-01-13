@@ -1,0 +1,8 @@
+Use this mechanic to close the currently opened player inventory.
+<br /><br />
+Usefull for playcredits and playloading mechanic.
+
+----
+==== Example ====
+<pre>- closeinventory @PIR{r=10}</pre>
+''This will close all players in a range of 10 blocks opened inventory or loading/credits screen.''
