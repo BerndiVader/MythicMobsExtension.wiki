@@ -209,7 +209,7 @@ Here you will find all skills categorized, listed, and described in detail each 
           <td><i>modifies the health of the targeted MythicMob</i></td>
         </tr>
         <tr>
-          <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-setRandomLevel">setRandomLevel</a></b></td>
+          <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-setLevel">setLevel</a></b></td>
           <td><i>sets a random level on the targeted MythicMob</i></td>
         </tr>
         <tr>
