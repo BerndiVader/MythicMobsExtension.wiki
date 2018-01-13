@@ -1,0 +1,27 @@
+Use this mechanic to display a cooldown on the used item.
+<br /><br />
+Usefull for MythicArtifacts items, also only makes sense for player targeters.
+
+=== Attributes ===
+<table>
+    <thead>
+        <tr>
+          <th>Attribute</th>
+          <th>Aliases</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td>ticks</td>
+          <td>t</td>
+          <td>cooldown time in ticks</td>
+          <td>0</td>
+        </tr>
+    </tbody>
+</table>
+----
+==== Example ====
+<pre>- setitemcooldown{t=60} @Self ~onUse</pre>
+''This will display a 3 second cooldown on the used item.''
