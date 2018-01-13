@@ -27,5 +27,5 @@ Use this mechanic to modify the visible arrows on the target.
 </table>
 ----
 ==== Example ====
-<pre>- modifyarrows{m=ADD;a=5} @Target</pre>
-''This will show 5 arrows on the target.''
+<pre>- modifyarrows{m=SUBSTRACT;a=5} @Target</pre>
+''This will remove 5 arrows from the target.''
