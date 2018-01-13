@@ -27,5 +27,5 @@ Use this mechanic to modify the visible arrows on the target.
 </table>
 ----
 ==== Example ====
-<pre>- disarm{d=100} @Target</pre>
-''This will disarm the target for 5 seconds.''
+<pre>- modifyarrows{m=ADD;a=5} @Target</pre>
+''This will show 5 arrows on the target.''
