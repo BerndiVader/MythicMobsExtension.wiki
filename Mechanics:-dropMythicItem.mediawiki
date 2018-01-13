@@ -23,6 +23,12 @@ Use this mechanic to drop a MythicMobs item or droptable.
           <td>amount of items to drop</td>
           <td>1</td>
         </tr>
+        <tr>
+          <td>shuffle</td>
+          <td>s</td>
+          <td>shuffles thru the droptable items</td>
+          <td>false</td>
+        </tr>
     </tbody>
 </table>
 ----
