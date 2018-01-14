@@ -8,6 +8,9 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 :<b>- crouching{action=[BOOLEAN]}</b>
 :::checks if the targeted player is crouching<br /><b>example:</b> - crouching{action=true}
 <br />
+:<b>- eir{types=[SINGLE/ARRAY/ALL];amount=[VALUE/VALUE-RANGE];radius=[VALUE];action=[boolean];insameblock/isb=[BOOLEAN]}</b>
+:::checks if the amount of entities are in the given range<br /><b>example:</b> - eir{types=ARMOR_STAND;amount=1;radius=5;action=true}
+<br />
 :<b>- facingdirection{d=[CARDINAL-POINT];action=[BOOLEAN]}</b>
 :::checks if the target looks in a specific direction<br /><b>example:</b> - facingdirection{f=SOUTH_WEST;action=true}
 <br />
@@ -47,6 +50,9 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 :<b>- lastdamagecause{cause=<a href="https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html">[BukkitDamageCause]</a>;damager=<a href="https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html">[BukkitEntityType]</a>;action=[BOOLEAN]}</b>
 :::checks the last damage event on the caster or target<br /><b><i>Note:</i></b> entity for check must be a MythicMob<br /><b>example:</b> - lastdamagecause{cause=PROJECTILE;damager=PLAYER;action=true}
 <br />
+:<b>- leir{types=[SINGLE/ARRAY/ALL];amount=[VALUE/VALUE-RANGE];radius=[VALUE];action=[boolean];insameblock/isb=[BOOLEAN]}</b>
+:::checks for the living entities in the given range<br /><b>example:</b> - leir{types=ZOMBIE,SQUID;amount=2;radius=15;action=true}
+<br />
 :<b>- mobsinradius{mobtypes=[SINGLE/ARRAY/ALL];a=[NUMERIC/NUMERIC-RANGE];r=[NUMERIC];action=[BOOLEAN]}</b>
 :::checks the amount of mobs in a given area around the caster/target/location<br /><b>example:</b> - mobsinradius{m=ALL;a=5to10;r=20;action=TRUE}
 <br />
@@ -58,6 +64,9 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 <br />
 :<b>- owneralive{action=[boolean]}</b>
 :::checks if the owner is online, alive or in the same world<br /><b>example:</b> - owneralive{action=true}
+<br />
+:<b>- pir{amount=[VALUE/VALUE-RANGE];radius=[VALUE];action=[boolean];insameblock/isb=[BOOLEAN]}</b>
+:::checks if the amount of players are in the given range<br /><b>example:</b> - pir{amount=5;radius=10;action=true}
 <br />
 :<b>- playertime{time=[VALUE/VALUE-RANGE];action=[boolean]}</b>
 :::checks the targeted player's time only<br />use it with playertime mechanic<br /><b>example:</b> - playertime{time=0to12000;action=true}
@@ -92,9 +101,6 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 :<b>- damageable{cause=<a href="https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html)">[BukkitEntityDamageEvent]</a>;action=[BOOLEAN]}</b>
 :::checks if the target is damageable with this DamageEvent<br /><b>example:</b> - damageable{cause=PROJECTILE;action=true}
 <br />
-:<b>- eir{types=[SINGLE/ARRAY/ALL];amount=[VALUE/VALUE-RANGE];radius=[VALUE];action=[boolean];insameblock/isb=[BOOLEAN]}</b>
-:::checks if the entities are in the given range<br /><b>example:</b> - eir{types=ARMOR_STAND;amount=1;radius=5;action=true}
-<br />
 :<b>- hasmeta{meta="tag=[TAGNAME];value=[TAGVALUE];type=[BOOLEAN/NUMERIC/STRING]";compareself=[BOOLEAN];action=[BOOLEAN]}</b>
 :::compares the meta of 2 entities, can also used on caster itself<br />can check multiple metas (seperated by && for AND or || for OR)<br /><b>example:</b> - hasmeta{meta="tag=lastdamagedentity;value=&lt;target.uuid&gt;;<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;type=STRING";cs=true;action=true}
 <br />
@@ -122,9 +128,6 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 :<b>- isvehicle{action=[BOOLEAN]}</b>
 :::checks if the target is riding something<br /><b>example:</b> - isvehicle{action=true}
 <br />
-:<b>- leir{types=[SINGLE/ARRAY/ALL];amount=[VALUE/VALUE-RANGE];radius=[VALUE];action=[boolean];insameblock/isb=[BOOLEAN]}</b>
-:::checks for the living entities in the given range<br /><b>example:</b> - leir{types=ZOMBIE,SQUID;amount=2;radius=15;action=true}
-<br />
 :<b>- lookatme{fov=[DOUBLE];yo=[DOUBLE];debug=[BOOLEAN]}</b>
 :::checks if the target is looking at the caster<br />the example uses the default values that are fine for almost any entity<br />with debug set to true you will get a console output with the fov and yo<br /><b>example:</b> - lookatme{fov=1.999;yo=-0.4}
 <br />
@@ -139,9 +142,6 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 <br />
 :<b>- parsedstance{s="&lt;variable&gt;";cs=[BOOLEAN];action=[BOOLEAN]}</b>
 :::this condition can check if a variable is set as a stance<br />usefull with parsedstance mechanic<br />(<b>NOTE:</b> if cs is set to true it will always check the caster)<br /><b>example:</b> - parsedstance{s="&lt;target.uuid&gt;";cs=true;action=true}
-<br />
-:<b>- pir{amount=[VALUE/VALUE-RANGE];radius=[VALUE];action=[boolean];insameblock/isb=[BOOLEAN]}</b>
-:::checks if the amount of players are in the given range<br /><b>example:</b> - pir{amount=5;radius=10;action=true}
 <br />
 :<b>- relativedirection{angle=[VALUE/VALUE-RANGE];action=[BOOLEAN]}</b>
 :::checks the direction to the target from the caster<br /><b>example:</b> - relativedirection{angle=90;action=false}
