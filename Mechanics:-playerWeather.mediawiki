@@ -33,5 +33,5 @@ Use this mechanic to change the weather and/or time for the targeted player/s on
 </table>
 ----
 ==== Example ====
-<pre>- playerweather{w=DOWNFALL;time=18000;d=200} @PIR{r=10} ~onAttack</pre>
+<pre>- playerweather{w=DOWNFALL;time=18000;duration=200} @PIR{r=10} ~onAttack</pre>
 ''This will change the weather and time for the players in a range of 10 blocks for 10 seconds.''
