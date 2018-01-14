@@ -13,7 +13,7 @@ Use this mechanic to force the targeted entity to look at the caster.
     <tbody>
         <tr>
           <td>duration</td>
-          <td>d</td>
+          <td>dur</td>
           <td>time in ticks the entity is forced to look at the caster<br /><i>wont work well if the entity have AI</i></td>
           <td>120</td>
         </tr>
@@ -21,7 +21,7 @@ Use this mechanic to force the targeted entity to look at the caster.
 </table>
 ----
 ==== Example ====
-<pre>- entitygoggle{d=100} @EIR{r=10}</pre>
-<pre>- entitygoggleat{d=100} @EIR{r=10}</pre>
-<pre>- entitylookin{d=100} @EIR{r=10}</pre>
+<pre>- entitygoggle{duration=100} @EIR{r=10}</pre>
+<pre>- entitygoggleat{duration=100} @EIR{r=10}</pre>
+<pre>- entitylookin{duration=100} @EIR{r=10}</pre>
 ''This will force the entities in range of 10 blocks to look at the caster.''
