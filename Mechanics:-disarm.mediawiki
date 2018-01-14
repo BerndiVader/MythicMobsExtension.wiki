@@ -13,7 +13,7 @@ Use this mechanic to disarm the target.
     <tbody>
         <tr>
           <td>duration</td>
-          <td>d</td>
+          <td>dur</td>
           <td><i>will put the weapon of a player in the first free inventory slot, wont work if the player is fully loaded<br />non player entities will have their weapon removed for the duration in ticks</i></td>
           <td>180</td>
         </tr>
@@ -21,5 +21,5 @@ Use this mechanic to disarm the target.
 </table>
 ----
 ==== Example ====
-<pre>- disarm{d=100} @Target</pre>
+<pre>- disarm{duration=100} @Target</pre>
 ''This will disarm the target for 5 seconds.''
