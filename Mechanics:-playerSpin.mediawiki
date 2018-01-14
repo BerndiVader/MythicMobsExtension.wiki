@@ -13,7 +13,7 @@ Use this mechanic to spin the players around.
     <tbody>
         <tr>
           <td>duration</td>
-          <td>d</td>
+          <td>dur</td>
           <td>how long in ticks the player will spin around</td>
           <td>120</td>
         </tr>
