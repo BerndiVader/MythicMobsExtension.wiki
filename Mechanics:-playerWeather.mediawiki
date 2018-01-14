@@ -25,7 +25,7 @@ Use this mechanic to change the weather and/or time for the targeted player/s on
         </tr>
         <tr>
           <td>duration</td>
-          <td>d</td>
+          <td>dur</td>
           <td>how long the effect should last</td>
           <td>200</td>
         </tr>
