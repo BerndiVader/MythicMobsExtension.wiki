@@ -43,7 +43,7 @@ Use this mechanic to display a configurable health display at the casting Mythic
         </tr>
         <tr>
           <td>display</td>
-          <td>d</td>
+          <td></td>
           <td>free textline that will be shown, use $h as a health variable, also supports colorcodes</td>
           <td></td>
         </tr>
