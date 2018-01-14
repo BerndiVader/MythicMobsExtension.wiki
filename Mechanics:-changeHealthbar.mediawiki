@@ -13,7 +13,7 @@ Use this mechanic to change the display of an existing healthbar.
     <tbody>
         <tr>
           <td>display</td>
-          <td>d</td>
+          <td></td>
           <td>free textline that will be shown, use $h as a health variable, also supports colorcodes</td>
           <td></td>
         </tr>
