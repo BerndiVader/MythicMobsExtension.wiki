@@ -27,5 +27,5 @@ Use this mechanic to spin the players around.
 </table>
 ----
 ==== Example ====
-<pre>- playerspin{d=100;s=50} @NearestPlayer</pre>
+<pre>- playerspin{duration=100;s=50} @NearestPlayer</pre>
 ''This will spin the nearest players for 5 seconds.''
