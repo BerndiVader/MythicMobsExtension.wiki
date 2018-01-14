@@ -38,24 +38,6 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 :<b>- insolidblock{action=[BOOLEAN]}</b>
 :::checks if the targeted entity or location is in a solid block<br /><b>example:</b> - insolidblock{action=true}
 <br />
-:<b>- isburning{range=[VALUE];action=[BOOLEAN]}</b>
-:::checks if the targeted entity is burning<br />when a range is provided checks if the amount of ticks provided matches with FIRE_TICKS<b>example:</b> - isburning{action=true}
-<br />
-:<b>- isgoggling{action=[BOOLEAN]}</b>
-:::checks if the player is looking at something<br /><b>example:</b> - isgoggling{action=true}
-<br />
-:<b>- ispresent{action=[BOOLEAN]}</b>
-:::checks if an entity is present<br /><b>example:</b> - ispresent{action=true}
-<br />
-:<b>- isspinning{action=[BOOLEAN]}</b>
-:::checks if the player is spinning<br />use with the playerspin mechanic<br /><b>example:</b> - isspinning{action=true}
-<br />
-:<b>- isstunned{action=[BOOLEAN]}</b>
-:::checks if the caster or target is stunned<br />This works also as TargetConditions: keep in mind to set the right targeter<br /><b>example:</b> - isstunned{action=true}
-<br />
-:<b>- isvehicle{action=[BOOLEAN]}</b>
-:::checks if the target is riding something<br /><b>example:</b> - isvehicle{action=true}
-<br />
 :<b>- jumping{action=[BOOLEAN]}</b>
 :::checks if the targeted entity is jumping<br /><b>example:</b> - jumping{action=true}
 <br />
@@ -121,6 +103,24 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 <br />
 :<b>- infront{view=[ANGLE-VALUE];action=[BOOLEAN]}</b>
 :::checks if the caster is infront of its target<br /><b>example:</b> - infront{view=10;action=false}
+<br />
+:<b>- isburning{range=[VALUE];action=[BOOLEAN]}</b>
+:::checks if the targeted entity is burning<br />when a range is provided checks if the amount of ticks provided matches with FIRE_TICKS<b>example:</b> - isburning{action=true}
+<br />
+:<b>- isgoggling{action=[BOOLEAN]}</b>
+:::checks if the player is looking at something<br /><b>example:</b> - isgoggling{action=true}
+<br />
+:<b>- ispresent{action=[BOOLEAN]}</b>
+:::checks if an entity is present<br /><b>example:</b> - ispresent{action=true}
+<br />
+:<b>- isspinning{action=[BOOLEAN]}</b>
+:::checks if the player is spinning<br />use with the playerspin mechanic<br /><b>example:</b> - isspinning{action=true}
+<br />
+:<b>- isstunned{action=[BOOLEAN]}</b>
+:::checks if the caster or target is stunned<br />This works also as TargetConditions: keep in mind to set the right targeter<br /><b>example:</b> - isstunned{action=true}
+<br />
+:<b>- isvehicle{action=[BOOLEAN]}</b>
+:::checks if the target is riding something<br /><b>example:</b> - isvehicle{action=true}
 <br />
 :<b>- leir{types=[SINGLE/ARRAY/ALL];amount=[VALUE/VALUE-RANGE];radius=[VALUE];action=[boolean];insameblock/isb=[BOOLEAN]}</b>
 :::checks for the living entities in the given range<br /><b>example:</b> - leir{types=ZOMBIE,SQUID;amount=2;radius=15;action=true}
