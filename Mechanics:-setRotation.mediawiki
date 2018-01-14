@@ -13,7 +13,7 @@ Use this mechanic to rotate the targeted non player entity.
     <tbody>
         <tr>
           <td>duration</td>
-          <td>d</td>
+          <td>dur</td>
           <td>time in ticks the rotation will take<br /><i>wont work well if the target have AI</i></td>
           <td>1</td>
         </tr>
