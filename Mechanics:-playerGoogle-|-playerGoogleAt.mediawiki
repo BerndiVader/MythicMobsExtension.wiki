@@ -13,7 +13,7 @@ Use this mechanic to force the players to look at the caster.
     <tbody>
         <tr>
           <td>duration</td>
-          <td>d</td>
+          <td>dur</td>
           <td>how long in ticks the player is forced to look at the caster</td>
           <td>120</td>
         </tr>
@@ -21,6 +21,6 @@ Use this mechanic to force the players to look at the caster.
 </table>
 ----
 ==== Example ====
-<pre>- playergoogle{d=100} @NearestPlayer</pre>
-<pre>- playergoogleat{d=100} @NearestPlayer</pre>
+<pre>- playergoogle{duration=100} @NearestPlayer</pre>
+<pre>- playergoogleat{duration=100} @NearestPlayer</pre>
 ''This forces the nearest players to look at the caster for 5 seconds.''
