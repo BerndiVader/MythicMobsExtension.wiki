@@ -14,14 +14,20 @@ Use this mechanic to set or modify the caster MythicMobs max health.
         <tr>
           <td>mode</td>
           <td>m</td>
-          <td>not using mode will set the max health<br /><i>ADD/MULTIPLY</i></td>
+          <td>how to apply the health<br /><i>ADD/SUBSTRACT/MULTIPLY</i></td>
           <td></td>
         </tr>
         <tr>
           <td>amount</td>
           <td>a | health | h</td>
-          <td>amount to set/add/multiply<br /><i>can be ranged</i></td>
+          <td>amount to modify<br /><i>can be ranged</i></td>
           <td>20</td>
+        </tr>
+        <tr>
+          <td>setcurrenthealth</td>
+          <td>sch</td>
+          <td>set to true and not using mode will set the max health</td>
+          <td>false</td>
         </tr>
         <tr>
           <td>ignoremodifier</td>
@@ -33,5 +39,5 @@ Use this mechanic to set or modify the caster MythicMobs max health.
 </table>
 ----
 ==== Example ====
-<pre>- setmobhealth{a=100}</pre>
+<pre>- setmobhealth{a=100;sch=true}</pre>
 ''This will set the casters max health to 100.''
