@@ -49,8 +49,8 @@ Use this mechanic to modify an existing speechbubble.
         </tr>
         <tr>
           <td>display</td>
-          <td>d</td>
-          <td>free text to change, supports colorcodes and &lt;nl&gt; creates a new line</td>
+          <td></td>
+          <td>free text to change, supports colorcodes, variables, and &lt;nl&gt; creates a new line</td>
           <td></td>
         </tr>
     </tbody>
