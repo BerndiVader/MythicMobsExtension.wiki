@@ -61,8 +61,8 @@ Use this mechanic to create a speechbubble like text above the caster.
         </tr>
         <tr>
           <td>display</td>
-          <td>d</td>
-          <td>free text, supports colorcodes and &lt;nl&gt; creates a new line</td>
+          <td></td>
+          <td>free text, supports colorcodes, variables, and &lt;nl&gt; creates a new line</td>
           <td></td>
         </tr>
     </tbody>
