@@ -38,8 +38,14 @@ Use this mechanic to display a configurable health display at the casting Mythic
         <tr>
           <td>counter</td>
           <td>c</td>
-          <td>time till display hides, use -1 for no timer</td>
+          <td>time till display hides</td>
           <td>200</td>
+        </tr>
+        <tr>
+          <td>usecounter</td>
+          <td>uc</td>
+          <td>set to false for unlimited display</td>
+          <td>true</td>
         </tr>
         <tr>
           <td>display</td>
@@ -51,5 +57,5 @@ Use this mechanic to display a configurable health display at the casting Mythic
 </table>
 ----
 ==== Example ====
-<pre>- createhealthbar{o=2.5;so=0;fo=0;iy=false;c=-1;d="$h"} @Self ~onSpawn</pre>
+<pre>- createhealthbar{o=2.5;so=0;fo=0;iy=false;c=100;display="$h"} @Self ~onSpawn</pre>
 ''This will create a healthbar with the health displayed till the mob dies.'' 
