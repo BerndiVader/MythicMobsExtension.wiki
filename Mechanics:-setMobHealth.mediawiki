@@ -26,8 +26,8 @@ Use this mechanic to set or modify the caster MythicMobs max health.
         <tr>
           <td>setcurrenthealth</td>
           <td>sch</td>
-          <td>set to true and not using mode will set the max health</td>
-          <td>false</td>
+          <td>set to false and using mode will not set the max health</td>
+          <td>true</td>
         </tr>
         <tr>
           <td>ignoremodifier</td>
