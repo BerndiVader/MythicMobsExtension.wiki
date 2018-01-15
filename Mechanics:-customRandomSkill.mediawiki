@@ -22,4 +22,4 @@ Use this mechanic to add a chance on the listed skills.
 ----
 ==== Example ====
 <pre>- customrandomskill{s=Skill1:0.1,Skill2:0.4,Skill3:0.2}</pre>
-''This removes the speechbubble "MyBubble" from the caster.''
+''This will check each skill by its given chance and executes one if it is successful.''
