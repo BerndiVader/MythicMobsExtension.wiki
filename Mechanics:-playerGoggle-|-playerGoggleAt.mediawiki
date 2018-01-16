@@ -21,6 +21,6 @@ Use this mechanic to force the players to look at the caster.
 </table>
 ----
 ==== Example ====
-<pre>- playergoogle{duration=100} @NearestPlayer</pre>
-<pre>- playergoogleat{duration=100} @NearestPlayer</pre>
+<pre>- playergoggle{duration=100} @NearestPlayer</pre>
+<pre>- playergoggleat{duration=100} @NearestPlayer</pre>
 ''This forces the nearest players to look at the caster for 5 seconds.''
