@@ -51,7 +51,7 @@ Here you will find all skills categorized, listed, and described in detail each 
           <td><i>feeds the targeted player</i></td>
         </tr>
         <tr>
-          <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-playerGoogle-%7C-playerGoogleAt" target=self>playerGoggle / playerGoggleAt</a></b></td>
+          <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-playerGoggle-%7C-playerGoggleAt" target=self>playerGoggle / playerGoggleAt</a></b></td>
           <td><i>forces the targeted player to look at the caster</i></td>
         </tr>
         <tr>
