@@ -32,63 +32,63 @@ List of available conditions:
         </tr>
         <tr>
           <td>hasTarget</td>
+          <td>hasVehicle</td>
           <td>inFaction</td>
           <td>inFront</td>
-          <td>inMobArena</td>
         </tr>
         <tr>
+          <td>inMobArena</td>
           <td>inMotion</td>
           <td>inSolidBlock</td>
           <td>isBurning</td>
-          <td>isGoggling</td>
         </tr>
         <tr>
+          <td>isGoggling</td>
           <td>isPresent</td>
           <td>isSpinning</td>
           <td>isStunned</td>
-          <td>isVehicle</td>
         </tr>
         <tr>
+          <td>isVehicle</td>
           <td>jumping</td>
           <td>lastBowTension</td>
           <td>lastDamageCause</td>
-          <td>leir</td>
         </tr>
         <tr>
+          <td>lastIndicator</td>
+          <td>leir</td>
           <td>lookAtMe<br />looksAtMe</td>
           <td>MobsInRadius</td>
+        </tr>
+        <tr>
           <td>moveSpeed</td>
           <td>onCooldown</td>
-        </tr>
-        <tr>
           <td>onSolidBlock</td>
           <td>ownerAlive</td>
+        </tr>
+        <tr>
           <td>ownsItem</td>
           <td>ownsItemSimple</td>
-        </tr>
-        <tr>
           <td>parsedStance</td>
           <td>pir</td>
+        </tr>
+        <tr>
           <td>playerTime</td>
           <td>playerWeather</td>
-        </tr>
-        <tr>
           <td>relativeDirection</td>
           <td>running</td>
+        </tr>
+        <tr>
           <td>sameFaction</td>
           <td>sameSpawner</td>
-        </tr>
-        <tr>
           <td>sameWorld</td>
           <td>sleeping</td>
-          <td>testfor</td>
-          <td>vDistance</td>
         </tr>
         <tr>
+          <td>testfor</td>
+          <td>vDistance</td>
           <td>WGDenySpawnFlag</td>
           <td>WGStateFlag</td>
-          <td></td>
-          <td></td>
         </tr>
     </tbody>
 </table>
@@ -162,44 +162,50 @@ List of available mechanics:<br />
         <tr>
           <td>MythicOrbitalProjectile</td>
           <td>MythicProjectile</td>
+          <td>noDamageTicks</td>
           <td>oxygen</td>
-          <td>parsedDisguise</td>
         </tr>
         <tr>
+          <td>parsedDisguise</td>
           <td>parsedStance<br />pStance</td>
           <td>playCredits</td>
           <td>playerGoggle<br />playerGoggleAt</td>
-          <td>playerSpin</td>
         </tr>
         <tr>
+          <td>playerSpin</td>
           <td>playerWeather</td>
           <td>playerZoom</td>
           <td>playLoading</td>
-          <td>removeBubble</td>
         </tr>
         <tr>
+          <td>removeBubble</td>
           <td>renameEntity</td>
           <td>setCachedOwner</td>
           <td>setFaction</td>
-          <td>setItemCooldown</td>
         </tr>
         <tr>
+          <td>setItemCooldown</td>
           <td>setMeta</td>
           <td>setMobHealth</td>
           <td>setRandomLevel</td>
-          <td>setRotation</td>
         </tr>
         <tr>
+          <td>setRotation</td>
           <td>setTarget</td>
           <td>setThreatTarget</td>
           <td>speechBubble</td>
-          <td>steal</td>
         </tr>
         <tr>
+          <td>steal</td>
           <td>storeCooldown</td>
           <td>stun</td>
           <td>swap</td>
+        </tr>
+        <tr>
           <td>unEquip</td>
+          <td></td>
+          <td></td>
+          <td></td>
         </tr>
     </tbody>
 </table>
