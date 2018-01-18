@@ -169,6 +169,10 @@ Here you will find all skills categorized, listed, and described in detail each 
           <td><i>modifies the arrows shown on the target</i></td>
         </tr>
         <tr>
+          <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-noDamageTicks">noDamageTicks</a></b></td>
+          <td><i>modifies the NoDamageTicks of the targeted living entity</i></td>
+        </tr>
+        <tr>
           <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-parsedDisguise">parsedDisguise</a></b></td>
           <td><i>sets a disguise at the target and uses variables</i></td>
         </tr>
