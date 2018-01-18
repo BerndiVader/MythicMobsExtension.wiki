@@ -1,0 +1,32 @@
+Use this mechanic to modify the NoDamageTicks.<br /><br />
+Minecraft standard value for players and monsters is 10 ticks.
+
+=== Attributes ===
+<table>
+    <thead>
+        <tr>
+          <th>Attribute</th>
+          <th>Aliases</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td>nodamageticks</td>
+          <td>ndt | damagedelay | dd</td>
+          <td>duration of the invulnarability ticks</td>
+          <td>1</td>
+        </tr>
+        <tr>
+          <td>duration</td>
+          <td>dur</td>
+          <td>for how long the skill is active in ticks</td>
+          <td>1</td>
+        </tr>
+    </tbody>
+</table>
+----
+==== Example ====
+<pre>- nodamageticks{ndt=0;duration=100} @Target</pre>
+''The target will have 0 delay between recieving damage for 5 seconds.''
