@@ -41,5 +41,5 @@ Use this mechanic to stun the targeted players.
 </table>
 ----
 ==== Example ====
-<pre>- stun{d=100} @Target</pre>
+<pre>- stun{dur=100} @Target</pre>
 ''Stuns the target for 5 seconds.''<br />
