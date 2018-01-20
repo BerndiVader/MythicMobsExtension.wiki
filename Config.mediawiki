@@ -1,8 +1,8 @@
 default config.yml, located in .../MythicMobsExtension/:
-<pre> #
- # MythicMobsExtension Config
- # Informations available at https://github.com/BerndiVader/MythicMobsExtension/wiki/Config
- #
+<pre>#
+# MythicMobsExtension Config
+# Informations available at https://github.com/BerndiVader/MythicMobsExtension/wiki/Config
+#
 
 Configuration:
   # DO NOT edit the version number
@@ -25,12 +25,12 @@ Configuration:
     Holographic_Displays: true</pre>
 ----
 ==Describtion==
-<b>Version</b>: simple "DO NOT TOUCH!"<br />
-<b>Debug</b>: Turn on debug log, located in .../MythicMobsExtension/log/<br />
+<b>Version</b>:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;simple "DO NOT TOUCH!"<br />
+<b>Debug</b>:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Turn on debug log, located in .../MythicMobsExtension/log/<br />
 <b>UpdateNotification</b>: if true, get a console info when a new version is available<br />
-<b>NaN_Patch</b>: turn the NaN Patch on/off<br />
-<b>Mythic_Players</b>: turn Mythic Players Module on/off<br />
-<b>Mythic_Thiefs</b>: turn Mythic Thiefs Module on/off<br />
-<b>Cached_Owners</b>: turn Cached Owners Module for setcachedowner mechanic on/off<br />
-<b>Mythic_Parrot</b>: turn custom bukkit entity mythic_parrot on/off<br />
-<b>Compatibility</b>: turn other plugin support on/off
+<b>NaN_Patch</b>:&nbsp;&nbsp;&nbsp;turn the NaN Patch on/off<br />
+<b>Mythic_Players</b>:&nbsp;&nbsp;&nbsp;turn Mythic Players Module on/off<br />
+<b>Mythic_Thiefs</b>:&nbsp;&nbsp;&nbsp;turn Mythic Thiefs Module on/off<br />
+<b>Cached_Owners</b>:&nbsp;&nbsp;&nbsp; turn Cached Owners Module for setcachedowner mechanic on/off<br />
+<b>Mythic_Parrot</b>:&nbsp;&nbsp;&nbsp;turn custom bukkit entity mythic_parrot on/off<br />
+<b>Compatibility</b>:&nbsp;&nbsp;&nbsp;turn other plugin support on/off
