@@ -6,7 +6,7 @@ It requires MythicMobs 4.1 and Spigot 1.10.2 or higher.
 This wiki wont teach you the basic knowledge of how to use MythicMobs,<br />
 go to the <a href="http://mythicmobs.net/manual/doku.php/start">documentation of MythicMobs</a>, to learn how to do it.
 
-Here you will find a default config.yml with some discribtion to it.<br /><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Config">Config</a></b>
+Here you will find a default config.yml with some discribtion to it:<br /><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Config">Config</a></b>
 ----
 
 ===Conditions===
