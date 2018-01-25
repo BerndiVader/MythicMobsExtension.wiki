@@ -18,79 +18,85 @@ List of available conditions:
           <td>attackable</td>
           <td>behind</td>
           <td>BiomeFix</td>
-          <td>crouching</td>
+          <td>compareNBT</td>
         </tr>
         <tr>
+          <td>crouching</td>
           <td>damageable</td>
           <td>eir</td>
           <td>facingDirection</td>
-          <td>FactionsFlag</td>
         </tr>
         <tr>
+          <td>FactionsFlag</td>
           <td>getBowTension</td>
           <td>getIndicator</td>
           <td>hasMeta</td>
-          <td>hasSpawner</td>
         </tr>
         <tr>
+          <td>hasSpawner</td>
           <td>hasTarget</td>
           <td>hasVehicle</td>
           <td>inFaction</td>
-          <td>inFront</td>
         </tr>
         <tr>
+          <td>inFront</td>
           <td>inMobArena</td>
           <td>inMotion</td>
           <td>inSolidBlock</td>
-          <td>isBurning</td>
         </tr>
         <tr>
+          <td>isBurning</td>
           <td>isGoggling</td>
           <td>isPresent</td>
           <td>isSpinning</td>
-          <td>isStunned</td>
         </tr>
         <tr>
+          <td>isStunned</td>
           <td>isVehicle</td>
           <td>jumping</td>
           <td>lastBowTension</td>
-          <td>lastDamageCause</td>
         </tr>
         <tr>
+          <td>lastDamageCause</td>
           <td>lastIndicator</td>
           <td>leir</td>
           <td>lookAtMe<br />looksAtMe</td>
-          <td>MobsInRadius</td>
         </tr>
         <tr>
+          <td>MobsInRadius</td>
           <td>moveSpeed</td>
           <td>onCooldown</td>
           <td>onSolidBlock</td>
-          <td>ownerAlive</td>
         </tr>
         <tr>
+          <td>ownerAlive</td>
           <td>ownsItem</td>
           <td>ownsItemSimple</td>
           <td>parsedStance</td>
-          <td>pir</td>
         </tr>
         <tr>
+          <td>pir</td>
           <td>playerTime</td>
           <td>playerWeather</td>
           <td>relativeDirection</td>
-          <td>running</td>
         </tr>
         <tr>
+          <td>running</td>
           <td>sameFaction</td>
           <td>sameSpawner</td>
           <td>sameWorld</td>
-          <td>sleeping</td>
         </tr>
         <tr>
+          <td>sleeping</td>
           <td>testfor</td>
           <td>vDistance</td>
           <td>WGDenySpawnFlag</td>
+        </tr>
+        <tr>
           <td>WGStateFlag</td>
+          <td></td>
+          <td></td>
+          <td></td>
         </tr>
     </tbody>
 </table>
@@ -108,105 +114,105 @@ List of available mechanics:<br />
           <td>BlockProjectile</td>
         </tr>
         <tr>
+          <td>bloodyScreen</td>
           <td>castIf</td>
           <td>changeHealthbar</td>
           <td>clearThreatTarget</td>
-          <td>closeInventory</td>
         </tr>
         <tr>
+          <td>closeInventory</td>
           <td>createHealthbar</td>
           <td>cure/removePotion</td>
           <td>customDamage</td>
-          <td>customParticleline</td>
         </tr>
         <tr>
+          <td>customParticleline</td>
           <td>customParticles</td>
           <td>customRandomSkill</td>
           <td>customSummon</td>
-          <td>customTeleport</td>
         </tr>
         <tr>
+          <td>customTeleport</td>
           <td>customVelocity</td>
           <td>damageArmor</td>
           <td>delMeta</td>
-          <td>disarm</td>
         </tr>
         <tr>
+          <td>disarm</td>
           <td>dropCombat</td>
           <td>dropInventory</td>
           <td>dropMythicItem</td>
-          <td>dropStolenItems</td>
         </tr>
         <tr>
+          <td>dropStolenItems</td>
           <td>enderEffect</td>
           <td>EntityFloating</td>
           <td>entityGoggle<br />entityGoggleAt<br/>entityLookin</td>
-          <td>EntityProjectile</td>
         </tr>
         <tr>
+          <td>EntityProjectile</td>
           <td>equipSkull</td>
           <td>extinguish</td>
           <td>fakeDeath</td>
-          <td>feed</td>
         </tr>
         <tr>
+          <td>feed</td>
           <td>forceSpectate</td>
           <td>Grenade</td>
           <td>ItemFloating</td>
-          <td>ItemProjectile</td>
         </tr>
         <tr>
+          <td>ItemProjectile</td>
           <td>lineBubble</td>
           <td>modifyArrows</td>
           <td>modifyBubble</td>
-          <td>MythicFloating</td>
         </tr>
         <tr>
+          <td>MythicFloating</td>
           <td>MythicOrbitalProjectile</td>
           <td>MythicProjectile</td>
           <td>noDamageTicks</td>
-          <td>oxygen</td>
         </tr>
         <tr>
+          <td>oxygen</td>
           <td>parsedDisguise</td>
           <td>parsedStance<br />pStance</td>
           <td>playCredits</td>
-          <td>playerGoggle<br />playerGoggleAt</td>
         </tr>
         <tr>
+          <td>playerGoggle<br />playerGoggleAt</td>
           <td>playerSpin</td>
           <td>playerWeather</td>
           <td>playerZoom</td>
-          <td>playLoading</td>
         </tr>
         <tr>
+          <td>playLoading</td>
           <td>removeBubble</td>
           <td>renameEntity</td>
           <td>setCachedOwner</td>
-          <td>setFaction</td>
         </tr>
         <tr>
+          <td>setFaction</td>
           <td>setItemCooldown</td>
           <td>setMeta</td>
           <td>setMobHealth</td>
-          <td>setRandomLevel</td>
         </tr>
         <tr>
+          <td>setNBT</td>
+          <td>setRandomLevel</td>
           <td>setRotation</td>
           <td>setTarget</td>
+        </tr>
+        <tr>
           <td>setThreatTarget</td>
           <td>speechBubble</td>
-        </tr>
-        <tr>
           <td>steal</td>
           <td>storeCooldown</td>
-          <td>stun</td>
-          <td>swap</td>
         </tr>
         <tr>
+          <td>stun</td>
+          <td>swap</td>
           <td>unEquip</td>
-          <td></td>
-          <td></td>
           <td></td>
         </tr>
     </tbody>
