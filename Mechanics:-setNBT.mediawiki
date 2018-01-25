@@ -14,7 +14,7 @@ Use this mechanic to apply a NBT for the targeted entity.
         <tr>
           <td>nbt</td>
           <td></td>
-          <td>enter any entity NBT tags surrounded by "", here is a <b><a href="https://minecraft.gamepedia.com/Tutorials/Command_NBT_tags">list of all NBTs</a></b></td>
+          <td>enter any entity NBT tags surrounded by "",<br />here is a <b><a href="https://minecraft.gamepedia.com/Tutorials/Command_NBT_tags">list of all NBTs</a></b></td>
           <td></td>
         </tr>
     </tbody>
