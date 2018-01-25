@@ -42,7 +42,7 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 :::checks if the caster, target, or location is in a Mob Arena<br />Requires the <a href="https://www.spigotmc.org/resources/mobarena.34110/">MobArena Plugin</a>
 <br />
 :<b>- inmotion{action=[BOOLEAN]}</b>
-:::checks if the target is in motion<br />wont work on non-living entities or players<br /><b>example:</b> - inmotion{action=true}
+:::checks if the target is in motion<br />wont work on non-living entities<br /><b>example:</b> - inmotion{action=true}
 <br />
 :<b>- insolidblock{action=[BOOLEAN]}</b>
 :::checks if the targeted entity or location is in a solid block<br /><b>example:</b> - insolidblock{action=true}
