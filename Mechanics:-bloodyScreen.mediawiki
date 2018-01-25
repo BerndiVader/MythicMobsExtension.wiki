@@ -1,0 +1,12 @@
+Use this mechanic to show a border warning screen for the targeted player.
+<br /><br />
+Looks like bloody screen edges.
+
+<table>
+  <thead>
+    <th>
+      <td>
+----
+==== Example ====
+<pre>- closeinventory @PIR{r=10}</pre>
+''This will close all players in a range of 10 blocks opened inventory or loading/credits screen.''
