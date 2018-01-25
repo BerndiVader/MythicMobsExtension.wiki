@@ -290,7 +290,7 @@ List of available mechanics:<br />
 
 mythic_parrot
 ::to use the the ability, that parrots dont die when get fed with a cookie, give your MythicMob the option CookieDie: true
-====Example====
+<b>Example</b>
 <pre>MyParrot:
   Type: parrot
   Options:
