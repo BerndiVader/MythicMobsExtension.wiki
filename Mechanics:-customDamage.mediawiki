@@ -52,14 +52,25 @@ This also includes a fix for ignoring armor and absorbtion hearts in combination
         <tr>
           <td>percentage</td>
           <td>p</td>
-          <td>use if the damage amount should be dealt in percentage</td>
+          <td>use if the damage amount should be dealt in percentage of the targets max health</td>
           <td>false</td>
         </tr>
         <tr>
           <td>percentcurrent</td>
           <td>pcur | pc</td>
-          <td>use this <b>in combination with percentage</b> to deal percantage damage based of the current health</td>
+          <td>use this <b>in combination with percentage</b> to deal percantage damage based of the targets current health or in combination with usecaster true its the casters current health</td>
           <td>false</td>
+        </tr>
+        <tr>
+          <td>usecaster</td>
+          <td>uc</td>
+          <td>use this <b>in combination with percentage</b> and the percentage damage dealt is based of the casters max health</td>
+          <td>false</td>
+        </tr>
+          <td>reducedamagebydistance</td>
+          <td>rdbd</td>
+          <td>reduces the damage dealt in % for each block between caster and target</td>
+          <td></td>
         </tr>
         <tr>
           <td>damagecause</td>
@@ -75,3 +86,5 @@ This also includes a fix for ignoring armor and absorbtion hearts in combination
 ''This will deal between 1 to 5 damage to the target.''<br /><br />
 <pre>- customdamage{a=0.1;p=true;pcur=true} @Target</pre>
 ''This will deal 10% damage of the targets current health.''<br /><br />
+<pre>- customdamage{a=10;rdbd=0.1} @Target</pre>
+''If the target is 5 blocks away from the caster it will deal 5 damage, because 1 damage(10%) is reduced for each block away from the caster.''
