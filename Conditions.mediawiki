@@ -5,6 +5,9 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 :<b>- biomefix{b=[SINGLE/ARRAY];action=[BOOLEAN]}</b>
 :::checks the casters or targets biome<br /><b>example:</b> - biomefix{b=DESERT,PLAINS;action=true}
 <br />
+:<b>- comparenbt{nbt=[NBT];action=[BOOLEAN]}</b>
+:::checks the casters or targets NBT, with the ability to ignore NBT by adding id:ignore<br /><b>example:</b> - cmpnbt{nbt=(ArmorItems:[(),(),(id:ignore),(id:"minecraft:diamond_helmet",Count:1)])}
+<br />
 :<b>- crouching{action=[BOOLEAN]}</b>
 :::checks if the targeted player is crouching<br /><b>example:</b> - crouching{action=true}
 <br />
