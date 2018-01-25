@@ -74,6 +74,12 @@ This also includes a fix for ignoring armor and absorbtion hearts in combination
           <td></td>
         </tr>
         <tr>
+          <td>increasedamagebydistance</td>
+          <td>idbd</td>
+          <td>increases the damage dealt in % for each block between caster and target</td>
+          <td></td>
+        </tr>
+        <tr>
           <td>damagecause</td>
           <td>cause | dc</td>
           <td>the type of damage to deal<br /><a href="https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html" target="_Blank">BukkitEntityDamageEvent</a></td>
