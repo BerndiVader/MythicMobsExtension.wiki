@@ -67,6 +67,7 @@ This also includes a fix for ignoring armor and absorbtion hearts in combination
           <td>use this <b>in combination with percentage</b> and the percentage damage dealt is based of the casters max health</td>
           <td>false</td>
         </tr>
+        <tr>
           <td>reducedamagebydistance</td>
           <td>rdbd</td>
           <td>reduces the damage dealt in % for each block between caster and target</td>
