@@ -141,6 +141,10 @@ Here you will find all skills categorized, listed, and described in detail each 
     </thead>
     <tbody>
         <tr>
+          <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-bloodyScreen" target=self>bloodyScreen</a></b></td>
+          <td><i>displays a border warning for the targeted player</i></td>
+        </tr>
+        <tr>
           <td><b><a href="https://github.com/BerndiVader/MythicMobsExtension/wiki/Mechanics:-castIf" target=self>castIf</a></b></td>
           <td><i>compares one, or multiple conditions of the given targeter and executes a skill if conditions are met otherwise another skill if conditions dont meet</i></td>
         </tr>
