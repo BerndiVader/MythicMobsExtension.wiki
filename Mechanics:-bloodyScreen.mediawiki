@@ -2,11 +2,30 @@ Use this mechanic to show a border warning screen for the targeted player.
 <br /><br />
 Looks like bloody screen edges.
 
+=== Attributes ===
 <table>
-  <thead>
-    <th>
-      <td>
+    <thead>
+        <tr>
+          <th>Attribute</th>
+          <th>Aliases</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td>play</td>
+          <td></td>
+          <td>use true to display the effect and false to remove it</td>
+          <td>true</td>
+        </tr>
+    </tbody>
+</table>
 ----
 ==== Example ====
-<pre>- closeinventory @PIR{r=10}</pre>
-''This will close all players in a range of 10 blocks opened inventory or loading/credits screen.''
+<pre>BloodyScreen:
+  Skills:
+  - bloodyscreen{play=true}
+  - delay 10
+  - bloodyscreen{play=false}</pre>
+''This will display the effect and half a second later it will be removed.''
