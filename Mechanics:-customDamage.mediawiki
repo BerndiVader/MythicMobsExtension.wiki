@@ -58,7 +58,7 @@ This also includes a fix for ignoring armor and absorbtion hearts in combination
         <tr>
           <td>percentcurrent</td>
           <td>pcur | pc</td>
-          <td>use this <b>in combination with percentage</b> to deal percantage damage based of the targets current health or in combination with usecaster true its the casters current health</td>
+          <td>use this <b>in combination with percentage</b> to deal percantage damage based of the targets current health or with usecaster=true its the casters current health</td>
           <td>false</td>
         </tr>
         <tr>
