@@ -1,0 +1,25 @@
+Use this mechanic to apply a NBT for the targeted entity.
+
+=== Attributes ===
+<table>
+    <thead>
+        <tr>
+          <th>Attribute</th>
+          <th>Aliases</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td>nbt</td>
+          <td></td>
+          <td>enter any entity NBT tags surrounded by "", here is a <b><a href="https://minecraft.gamepedia.com/Tutorials/Command_NBT_tags">list of all NBTs</a></b></td>
+          <td></td>
+        </tr>
+    </tbody>
+</table>
+----
+==== Example ====
+<pre>- setnbt{nbt="{LeftHanded:1b}"}</pre>
+''This will change the item from the right hand to the left hand.''
