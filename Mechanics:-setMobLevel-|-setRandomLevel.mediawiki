@@ -22,5 +22,5 @@ Use this mechanic to set a level for the targeted mob.<br />
 </table>
 ----
 ==== Example ====
-<pre>- setlevel{a=1to10}</pre>
+<pre>- setmoblevel{a=1to10}</pre>
 ''This will set a random level between 1 to 10 for the caster.''
