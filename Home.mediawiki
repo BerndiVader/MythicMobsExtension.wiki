@@ -231,7 +231,11 @@ List of available mechanics:<br />
     <tbody>
         <tr>
           <td>@crosshair</td>
-          <td>uses the players crosshair as target location</td>
+          <td>uses the players crosshair to target an entity</td>
+        </tr>
+        <tr>
+          <td>@crosshairlocation{length=#}</td>
+          <td>uses the players crosshair to target a location infront in blocks</td>
         </tr>
         <tr>
           <td>@eyedirection{length=#}</td>
@@ -246,12 +250,24 @@ List of available mechanics:<br />
           <td>usefull for children mobs to target a location in blocks away where its owner is looking at</td>
         </tr>
         <tr>
+          <td>@ownermotion{length=#}</td>
+          <td>usefull for children mobs to target a location in blocks away where its owner is moving at</td>
+        </tr>
+        <tr>
           <td>@ownertarget</td>
           <td>usefull for children mobs to target the same target as its owner</td>
         </tr>
         <tr>
+          <td>@selfmotion{length=#}</td>
+          <td>targets a location in blocks away where the caster is moving at</td>
+        </tr>
+        <tr>
           <td>@targetdirection{length=#}</td>
           <td>targets a distance in blocks infront of the casters targets view direction</td>
+        </tr>
+        <tr>
+          <td>@targetmotion{length=#}</td>
+          <td>targets a location in blocks away where the target is moving at</td>
         </tr>
         <tr>
           <td>@targeterstarget</td>
@@ -260,6 +276,10 @@ List of available mechanics:<br />
         <tr>
           <td>@triggerdirection{length=#}</td>
           <td>targets a distance in blocks infront of the triggers view direction</td>
+        </tr>
+        <tr>
+          <td>@triggermotion{length=#}</td>
+          <td>targets a location in blocks away where the trigger is moving at</td>
         </tr>
         <tr>
           <td>@triggerstarget</td>
