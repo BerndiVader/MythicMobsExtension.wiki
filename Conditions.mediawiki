@@ -65,6 +65,9 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 :<b>- mobsinradius{mobtypes=[SINGLE/ARRAY/ALL];a=[NUMERIC/NUMERIC-RANGE];r=[NUMERIC];action=[BOOLEAN]}</b>
 :::checks the amount of mobs in a given area around the caster/target/location<br /><b>example:</b> - mobsinradius{m=ALL;a=5to10;r=20;action=TRUE}
 <br />
+:<b>- motiondirection{directions=[MOTIONDIRECTIONTPYE/MOTIONDIRECTIONTYPES];store=[BOOLEAN];action=[BOOLEAN/CAST/CASTINSTEAD]}</b>
+:::checks in which direction the target is moving<br /><b>example:</b> - motiondirection{directions=FORWARD;store=false;action=true}
+<br />
 :<b>- movespeed{range=[VALUE/VALUE-RANGE]}</b>
 :::checks the movementspeed of the targeted living entity<br /><b>example:</b> - movespeed{range=>0.1}
 <br />
