@@ -35,6 +35,9 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 :<b>- hasvehicle{types=[SINGLE/ARRAY/ANY];action=[BOOLEAN/CAST/CASTINSTEAD]}</b>
 ::: checks if the MythicMob has a vehicle<br /><b>example:</b> - hasvehicle{types=BOAT;action=true}
 <br />
+:<b>- health{p=[NUMERIC];action=[BOOLEAN/CAST/CASTINSTEAD]}</b>
+::: checks the targets health in percent from 1 to 100<br /><b>example:</b> - health{p=>50;action=true}
+<br />
 :<b>- infaction{faction=[STRING/ARRAY];action=[BOOLEAN/CAST/CASTINSTEAD]}</b>
 :::checks if the caster is in the faction or one of the factions<br /><b><i>NOTE:</i></b> only works on a MythicMob<br /><b>example:</b> - infaction{faction=MyFaction;action=true}
 <br />
