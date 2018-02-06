@@ -36,66 +36,66 @@ List of available conditions:
           <td>hasSpawner</td>
           <td>hasTarget</td>
           <td>hasVehicle</td>
-          <td>inFaction</td>
+          <td>health</td>
         </tr>
         <tr>
+          <td>inFaction</td>
           <td>inFront</td>
           <td>inMobArena</td>
           <td>inMotion</td>
-          <td>inSolidBlock</td>
         </tr>
         <tr>
+          <td>inSolidBlock</td>
           <td>isBurning</td>
           <td>isGoggling</td>
           <td>isPresent</td>
-          <td>isSpinning</td>
         </tr>
         <tr>
+          <td>isSpinning</td>
           <td>isStunned</td>
           <td>isVehicle</td>
           <td>jumping</td>
-          <td>lastBowTension</td>
         </tr>
         <tr>
+          <td>lastBowTension</td>
           <td>lastDamageCause</td>
           <td>lastIndicator</td>
           <td>leir</td>
-          <td>lookAtMe<br />looksAtMe</td>
         </tr>
         <tr>
+          <td>lookAtMe<br />looksAtMe</td>
           <td>MobsInRadius</td>
           <td>motionDirection</td>
           <td>moveSpeed</td>
-          <td>onCooldown</td>
         </tr>
         <tr>
+          <td>onCooldown</td>
           <td>onSolidBlock</td>
           <td>ownerAlive</td>
           <td>ownsItem</td>
-          <td>ownsItemSimple</td>
         </tr>
         <tr>
+          <td>ownsItemSimple</td>
           <td>parsedStance</td>
           <td>pir</td>
           <td>playerTime</td>
-          <td>playerWeather</td>
         </tr>
         <tr>
+          <td>playerWeather</td>
           <td>relativeDirection</td>
           <td>running</td>
           <td>sameFaction</td>
-          <td>sameSpawner</td>
         </tr>
         <tr>
+          <td>sameSpawner</td>
           <td>sameWorld</td>
           <td>sleeping</td>
           <td>testfor</td>
-          <td>vDistance</td>
         </tr>
         <tr>
+          <td>vDistance</td>
           <td>WGDenySpawnFlag</td>
           <td>WGStateFlag</td>
-          <td></td>
           <td></td>
         </tr>
     </tbody>
