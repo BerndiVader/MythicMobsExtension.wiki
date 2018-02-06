@@ -1,6 +1,8 @@
 Use this mechanic to show a border warning screen for the targeted player.
 <br /><br />
 Looks like bloody screen edges.
+<br /><br />
+<i><b>Note:</b> Optifine users have to turn on <b>Settings>Details>Vignette</b> and vanilla minecraft users need to set <b>Graphics: Fancy</b> to be able to see it!</i>
 
 === Attributes ===
 <table>
