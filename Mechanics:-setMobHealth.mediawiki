@@ -20,7 +20,7 @@ Use this mechanic to set or modify the caster MythicMobs max health.
         <tr>
           <td>amount</td>
           <td>a | health | h</td>
-          <td>amount to modify<br /><i>can be ranged</i></td>
+          <td>amount to modify<br /><i>can be ranged 1to5</i></td>
           <td>20</td>
         </tr>
         <tr>
