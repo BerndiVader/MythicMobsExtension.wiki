@@ -150,7 +150,7 @@ Use the listed conditions the same way it is discribed on the <b><a href="http:/
 :::checks if the targeted entity or location is on a solid block<br /><b>example:</b> - onsolidblock{action=true}
 <br />
 :<b>- ownsitem{list="where=[ANY/HAND/ARMOR/INVENTORY];material=[ANY/MATERIALTYPE];amount=[VALUE/VALUE-RANGE];lore=[LORETEXT]";action=[BOOLEAN/CAST/CASTINSTEAD]}</b>
-:::checks one or multiple slots (seperated by && for AND or || for OR)<br />of the target if it has an item or material<br /><b>example:</b> - ownsitem{list="where=HAND;material=DIAMOND_SWORD;amount=1 && where=INVENTORY;material=DIAMOND_SWORD;amount=1to2";action=true}
+:::checks one or multiple slots (seperated by && for AND or || for OR)<br />of the target if it has an item or material<br /><b>example:</b> - ownsitem{list="where=HAND;material=DIAMOND_SWORD;amount=1"&&"where=INVENTORY;material=DIAMOND_SWORD;amount=1to2";action=true}
 <br />
 :<b>- ownsitemsimple{where=[ANY/HAND/ARMOR/INVENTORY];material=[ANY/MATERIALTYPE];amount=[VALUE/VALUE-RANGE];lore=[LORETEXT];action=[BOOLEAN/CAST/CASTINSTEAD]}</b>
 :::same as ownsitem but can only check 1 slot<br /><b>example:</b> - ownsitemsimple{where=HAND;material=SAND;amount=1;action=true}
